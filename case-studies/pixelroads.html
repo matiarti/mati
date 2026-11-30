@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PixelRoads — Case Study | Matheus Martins</title>
+<meta name="description" content="An audit-first redesign of PixelRoads, an advertising platform, with a new design system and coded prototype." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css" />
+<link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="case-study.css" />
+</head>
+<body class="antialiased">
+
+  <nav class="nav nav--solid">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-name" aria-label="Home">
+        <img src="../assets/logo-light.png" alt="" class="nav-logo nav-logo--light" width="223" height="102" />
+        <img src="../assets/logo-dark.png" alt="" class="nav-logo nav-logo--dark" width="223" height="102" />
+      </a>
+      <div class="nav-right">
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-btn" data-dropdown-trigger aria-expanded="false">
+            <span>Work</span>
+            <svg width="8" height="5" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu" data-dropdown-menu>
+            <a class="dropdown-item" href="gotherapy.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
+            <a class="dropdown-item" href="forkeen.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
+            <a class="dropdown-item" href="certta.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
+            <a class="dropdown-item" href="pixelroads.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
+            <a class="dropdown-item" href="console.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
+            <a class="dropdown-item" href="finbold.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
+            <a class="dropdown-item" href="origin.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
+            <a class="dropdown-item" href="zigloo.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
+            <a class="dropdown-item" href="combine.html"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
+          </div>
+        </div>
+        <a href="../about.html" class="nav-btn">About</a>
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-btn" data-dropdown-trigger aria-expanded="false">
+            <span>Contact</span>
+            <svg width="8" height="5" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu dropdown-menu--right" data-dropdown-menu>
+            <a class="dropdown-item" href="mailto:hello@example.com"><span class="dropdown-icon dropdown-icon--mail"></span>Email</a>
+            <a class="dropdown-item" href="#"><span class="dropdown-icon dropdown-icon--a"></span>Twitter</a>
+            <a class="dropdown-item" href="#"><span class="dropdown-icon dropdown-icon--c"></span>Github</a>
+            <a class="dropdown-item" href="#"><span class="dropdown-icon dropdown-icon--b"></span>LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="cs-hero">
+    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/PixelRoads-2.svg" alt="pixelroads logo" width="72" height="72" /></div>
+    <h1 class="cs-title">PixelRoads</h1>
+    <p class="cs-subtitle" data-letters>An audit-first redesign of an ad platform.</p>
+  </section>
+  <dl class="cs-meta">
+    <div><dt>Role</dt><dd>Product Designer, Consultant</dd></div>
+    <div><dt>Timeline</dt><dd>Oct – Nov 2026</dd></div>
+    <div><dt>Team</dt><dd>PM, Tech Lead, Dev, Designer</dd></div>
+    <div><dt>Scope</dt><dd>Audit · Design system · Redesign</dd></div>
+    <div><dt>Output</dt><dd>Figma + coded prototype</dd></div>
+  </dl>
+  <div class="cs-description">
+    <p>PixelRoads helps businesses run display, video, native, Meta and Google campaigns from one place: advertisers, campaigns, tracking pixels, budgets and reports.</p>
+    <p>It was a short consulting contract with a small team, which made it fast: I plugged into the company, worked directly with the PM, tech lead, a developer and another designer, and delivered the redesign in Figma and as a coded prototype.</p>
+  </div>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal"><img src="../assets/pixelroads/dashboard-lg.webp" alt="Redesigned PixelRoads dashboard" loading="lazy" /></figure>
+    <p class="cs-caption">The redesigned reports dashboard.</p>
+  </div>
+  <p class="cs-label">Key decisions</p>
+  <article class="decision reveal">
+    <p class="decision-num">01</p>
+    <h2 class="decision-title">Audit before pixels</h2>
+    <dl>
+      <div><dt>Problem</dt><dd>The product had grown fast, and nobody had a full picture of every page and path.</dd></div>
+      <div><dt>Options</dt><dd>Start redesigning the main screens · Audit the whole product first</dd></div>
+      <div><dt>Call</dt><dd>I audited every page and path, mapped the flows, and turned what I found into a list of pains and opportunities, backed by their analytics and session recordings.</dd></div>
+      <div><dt>Tradeoff</dt><dd>Slower to show new screens in week one, in exchange for a redesign aimed at the real problems.</dd></div>
+    </dl>
+  </article>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal"><img src="../assets/pixelroads/old-home.webp" alt="PixelRoads before the redesign" loading="lazy" /></figure>
+    <p class="cs-caption">Before: the starting point of the audit.</p>
+  </div>
+  <article class="decision reveal">
+    <p class="decision-num">02</p>
+    <h2 class="decision-title">Start the design system from shadcn</h2>
+    <dl>
+      <div><dt>Problem</dt><dd>The new system had to exist in days and match what developers could build.</dd></div>
+      <div><dt>Options</dt><dd>Design a system from scratch · Build on a proven open-source base</dd></div>
+      <div><dt>Call</dt><dd>I built PixelRoads' own design system on top of a shadcn Figma kit, so every component already had a code counterpart.</dd></div>
+      <div><dt>Tradeoff</dt><dd>Less visual uniqueness at the component level, in exchange for speed and design–dev parity.</dd></div>
+    </dl>
+  </article>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal wide-shot--bleed"><img src="../assets/pixelroads/shells.webp" alt="App shell across breakpoints" loading="lazy" /></figure>
+    <p class="cs-caption">One app shell from mobile to wide desktop.</p>
+  </div>
+  <article class="decision reveal">
+    <p class="decision-num">03</p>
+    <h2 class="decision-title">Make the home a to-do list</h2>
+    <dl>
+      <div><dt>Problem</dt><dd>Advertisers had to dig to find what needed attention: low balances, broken pixels, unpaid invoices.</dd></div>
+      <div><dt>Options</dt><dd>A static overview · A home that surfaces problems first</dd></div>
+      <div><dt>Call</dt><dd>Balances and active campaigns at the top, then cards for anything blocking delivery, each with a single action.</dd></div>
+      <div><dt>Tradeoff</dt><dd>Alerts need careful rules, or the home turns into noise.</dd></div>
+    </dl>
+  </article>
+  <div class="screenshot-section">
+    <div class="screenshot-row">
+      <figure class="shot reveal"><img src="../assets/pixelroads/home-sm.webp" alt="PixelRoads home on mobile" loading="lazy" /></figure>
+      <figure class="shot reveal"><img src="../assets/pixelroads/campaign-sm.webp" alt="Campaign detail on mobile" loading="lazy" /></figure>
+    </div>
+    <p class="cs-caption">The home flags what blocks delivery; campaigns show spend against budget.</p>
+  </div>
+  <article class="decision reveal">
+    <p class="decision-num">04</p>
+    <h2 class="decision-title">Ready for white label</h2>
+    <dl>
+      <div><dt>Problem</dt><dd>PixelRoads wanted new brands to run on the same product.</dd></div>
+      <div><dt>Options</dt><dd>Theme it later · Build branding into the system now</dd></div>
+      <div><dt>Call</dt><dd>Brand colors and logos live in tokens, so a new brand can be slotted in without redesigning screens. Theme follows the system setting until the user picks one.</dd></div>
+      <div><dt>Tradeoff</dt><dd>More token discipline up front.</dd></div>
+    </dl>
+  </article>
+  <p class="cs-label">Outcomes</p>
+  <ul class="signals">
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong><mark class="todo">Full product audit</mark></strong><span><mark class="todo">e.g. every page and path mapped, with prioritized pains and opportunities.</mark></span></div></li>
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong><mark class="todo">New design system and redesign</mark></strong><span><mark class="todo">e.g. all pages in Figma, plus a coded prototype for the team.</mark></span></div></li>
+    <li class="reveal"><span class="signal-arrow">→</span><div><strong><mark class="todo">What happened next</mark></strong><span><mark class="todo">e.g. the team started building from the prototype.</mark></span></div></li>
+  </ul>
+  <div class="cs-description">
+    <p><mark class="todo">Reflection: 2–3 sentences.</mark></p>
+  </div>
+  <a class="next-case reveal" href="console.html">
+    <span class="next-case-label">Next case</span>
+    <span class="next-case-title">Console →</span>
+  </a>
+
+  <section class="footer">
+    <div class="footer-inner">
+      <div class="footer-3d-tile" id="footer3d">
+        <canvas id="footerCanvas"></canvas>
+        <span class="footer-3d-label">Get in touch</span>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-row">
+          <span>Copyright</span>
+          <span id="year">© 2026</span>
+        </div>
+        <div class="footer-row">
+          <span>Made in São Paulo</span>
+          <span>Instrument Sans</span>
+        </div>
+        <div class="footer-row">
+          <span>Get in touch with me</span>
+          <span class="footer-links">
+            <a href="#">Twitter</a>
+            <a href="#">Github</a>
+            <a href="#">Figma</a>
+            <a href="#">LinkedIn</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="../script.js"></script>
+  <script src="case-study.js"></script>
+</body>
+</html>

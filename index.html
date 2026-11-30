@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Matheus Martins — Portfolio</title>
+<meta name="description" content="Founder at Forkeen, Head of Design at GoTherapy. Product designer with 15+ years of experience." />
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+  <link rel="preload" as="image" href="assets/mati.webp" type="image/webp" media="(min-width: 861px)" />
+  <link rel="preload" as="image" href="assets/mati-640.webp" type="image/webp" media="(max-width: 860px)" />
+</head>
+<body class="antialiased">
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-name" aria-label="Home">
+        <img src="assets/logo-light.png" alt="" class="nav-logo nav-logo--light" width="223" height="102" />
+        <img src="assets/logo-dark.png" alt="" class="nav-logo nav-logo--dark" width="223" height="102" />
+      </a>
+      <div class="nav-right">
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-btn" data-dropdown-trigger aria-expanded="false">
+            <span>Work</span>
+            <svg width="8" height="5" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu" data-dropdown-menu>
+            <a class="dropdown-item" href="case-studies/gotherapy.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
+            <a class="dropdown-item" href="case-studies/forkeen.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
+            <a class="dropdown-item" href="case-studies/certta.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
+            <a class="dropdown-item" href="case-studies/pixelroads.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
+            <a class="dropdown-item" href="case-studies/console.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
+            <a class="dropdown-item" href="case-studies/finbold.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
+            <a class="dropdown-item" href="case-studies/origin.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
+            <a class="dropdown-item" href="case-studies/zigloo.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
+            <a class="dropdown-item" href="case-studies/combine.html"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-btn">About</a>
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-btn" data-dropdown-trigger aria-expanded="false">
+            <span>Contact</span>
+            <svg width="8" height="5" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu dropdown-menu--right" data-dropdown-menu>
+            <a class="dropdown-item" href="mailto:hello@example.com"><span class="dropdown-icon dropdown-icon--mail"></span>Email</a>
+            <a class="dropdown-item" href="#"><span class="dropdown-icon dropdown-icon--a"></span>Twitter</a>
+            <a class="dropdown-item" href="#"><span class="dropdown-icon dropdown-icon--c"></span>Github</a>
+            <a class="dropdown-item" href="#"><span class="dropdown-icon dropdown-icon--b"></span>LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-grid">
+
+      <div class="hero-card hero-card--left">
+        <button class="theme-toggle glass-pill" id="themeToggle" aria-label="Toggle theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8L6 18M18 6l1.8-1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <div class="glass-card bio-card">
+          <p class="bio-text">Mati is a product designer and founder with 15+ years of experience, based in São Paulo, Brazil.</p>
+          <div class="bio-footer">
+            <span>Forkeen &amp; GoTherapy</span>
+            <span id="localTime">—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card hero-card--right">
+        <div class="gradient-blob"></div>
+        <div class="hero-right-content">
+          <a href="about.html" class="about-button">
+            <span class="glass-pill about-btn">Learn about me</span>
+            <span class="glass-pill arrow-btn" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="work" class="work-grid">
+    <div class="grid bento-grid">
+
+      <div class="card bento-item bento-item--lg reveal" id="work-gotherapy">
+        <a class="case-link" href="case-studies/gotherapy.html">
+          <div class="flat-tile">
+            <div class="phone-mock">
+              <div class="phone-notch"></div>
+              <div class="phone-screen phone-screen--a"></div>
+            </div>
+            <div class="tile-info">
+              <span class="tile-dot tile-dot--a"></span>
+              <h3>GoTherapy</h3>
+            </div>
+            <div class="case-study-pill"><span>GoTherapy</span></div>
+          </div>
+        </a>
+      </div>
+
+      <div class="card bento-item bento-item--lg reveal" id="work-origin">
+        <a class="case-link" href="#">
+          <div class="flat-tile">
+            <div class="phone-mock">
+              <div class="phone-notch"></div>
+              <div class="phone-screen phone-screen--b"></div>
+            </div>
+            <div class="tile-info">
+              <span class="tile-dot tile-dot--b"></span>
+              <h3>Origin</h3>
+            </div>
+            <div class="case-study-pill"><span>Origin</span></div>
+          </div>
+        </a>
+      </div>
+
+      <a class="three-card bento-item bento-item--sm reveal" href="#" id="work-stocklytics">
+        <div class="three-content three-content--c"></div>
+        <div class="pill-label">Stocklytics</div>
+      </a>
+      <a class="three-card bento-item bento-item--sm reveal" href="#" id="work-certta">
+        <div class="three-content three-content--d"></div>
+        <div class="pill-label">Certta Pro</div>
+      </a>
+      <a class="three-card bento-item bento-item--sm reveal" href="#" id="work-forkeen">
+        <div class="three-content three-content--forkeen">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6">
+            <path d="M12 3l9 16H3L12 3Z" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="pill-label">Forkeen</div>
+      </a>
+
+      <div class="card bento-item bento-item--lg reveal" id="work-memorisely">
+        <a class="case-link" href="#">
+          <div class="flat-tile">
+            <div class="phone-mock">
+              <div class="phone-notch"></div>
+              <div class="phone-screen phone-screen--e"></div>
+            </div>
+            <div class="tile-info">
+              <span class="tile-dot tile-dot--e"></span>
+              <h3>Memorisely</h3>
+            </div>
+            <div class="case-study-pill"><span>Memorisely</span></div>
+          </div>
+        </a>
+      </div>
+
+      <div class="card bento-item bento-item--lg reveal" id="work-redacre">
+        <a class="case-link" href="#">
+          <div class="flat-tile">
+            <div class="phone-mock">
+              <div class="phone-notch"></div>
+              <div class="phone-screen phone-screen--f"></div>
+            </div>
+            <div class="tile-info">
+              <span class="tile-dot tile-dot--f"></span>
+              <h3>Red Acre Ltd</h3>
+            </div>
+            <div class="case-study-pill"><span>Red Acre Ltd</span></div>
+          </div>
+        </a>
+      </div>
+
+      <div class="media-tile bento-item bento-item--wide reveal" id="recent-work" style="--bg:#ffffff">
+        <div class="media-placeholder grad-a"></div>
+      </div>
+      <div class="media-tile bento-item bento-item--narrow reveal" style="--bg:#ffffff">
+        <div class="media-placeholder grad-b"></div>
+      </div>
+
+      <div class="media-tile bento-item bento-item--narrow reveal" style="--bg:#F9FBFC">
+        <div class="media-placeholder grad-c"></div>
+      </div>
+      <div class="media-tile bento-item bento-item--wide reveal" style="--bg:#ffffff">
+        <div class="media-placeholder grad-d"></div>
+      </div>
+
+      <div class="media-tile bento-item bento-item--sm reveal" style="--bg:#ffffff">
+        <div class="media-placeholder grad-e"></div>
+      </div>
+      <div class="media-tile bento-item bento-item--sm reveal" style="--bg:#ffffff">
+        <div class="media-placeholder grad-f"></div>
+      </div>
+      <div class="media-tile bento-item bento-item--sm reveal" style="--bg:#ffffff">
+        <div class="media-placeholder grad-g"></div>
+      </div>
+
+      <div class="media-tile bento-item bento-item--wide bento-item--feature reveal" style="--bg:#ffffff">
+        <div class="media-placeholder grad-c"></div>
+      </div>
+      <div class="media-tile bento-item bento-item--narrow bento-item--tall reveal" style="--bg:#ffffff">
+        <div class="media-placeholder media-placeholder--phone grad-e"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about" class="footer">
+    <div class="footer-inner">
+      <div class="footer-3d-tile" id="footer3d">
+        <canvas id="footerCanvas"></canvas>
+        <span class="footer-3d-label">Get in touch</span>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-row">
+          <span>Copyright</span>
+          <span id="year">© 2026</span>
+        </div>
+        <div class="footer-row">
+          <span>Made in São Paulo</span>
+          <span>Instrument Sans</span>
+        </div>
+        <div class="footer-row">
+          <span>Get in touch with me</span>
+          <span class="footer-links">
+            <a href="#">Twitter</a>
+            <a href="#">Github</a>
+            <a href="#">Figma</a>
+            <a href="#">LinkedIn</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
