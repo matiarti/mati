@@ -1,10 +1,10 @@
-# Matheus Martins — Portfolio (static)
+# Matheus Martins — Portfolio
 
-Static portfolio site for [Matheus Martins](https://matheusmartins.com) — product designer, founder of Forkeen, Head of Design at GoTherapy.
+Personal site for [Matheus Martins](https://matheusmartins.com) — product designer, founder of Forkeen, Head of Design at GoTherapy.
 
 Layout and motion are inspired by [Daniel Destefanis](https://www.danield.design/) (hero glass card, 6-column bento work grid, case-study tiles). No build step: plain HTML, CSS, and a small amount of vanilla JS.
 
-This branch (`portfolio-static`) lives in the same repo as the [Next.js production site](https://github.com/matiarti/mati) on `main`. Use this version for static hosting or as a reference when porting pieces into the Next app.
+The previous Next.js site remains on the [`portfolio-static`](https://github.com/matiarti/mati/tree/portfolio-static) branch (same static files) and the old app history on GitHub under that branch’s merge-base with the former `main` — recover from Git if you need the Meridian/Next codebase.
 
 ## Stack
 
@@ -44,7 +44,9 @@ Open [http://localhost:8765](http://localhost:8765) (or `http://127.0.0.1:8765`)
 
 Upload the repository root to any static host (GitHub Pages, Netlify, Cloudflare Pages, S3, etc.). Entry point is `index.html`.
 
-If deploying to GitHub Pages from this branch, set the site root to `/` and ensure case-study links resolve (`case-studies/*.html`).
+On GitHub Pages, set the site root to `/` and ensure case-study links resolve (`case-studies/*.html`).
+
+**Vercel:** remove or replace the Next.js project settings; this repo no longer has `package.json`. Use a static deployment with output directory `.` and no build command.
 
 ## License
 
