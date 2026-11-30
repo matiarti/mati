@@ -4,7 +4,7 @@ Personal site for [Matheus Martins](https://matheusmartins.com) — product desi
 
 Layout and motion are inspired by [Daniel Destefanis](https://www.danield.design/) (hero glass card, 6-column bento work grid, case-study tiles). No build step: plain HTML, CSS, and a small amount of vanilla JS.
 
-The previous Next.js site remains on the [`portfolio-static`](https://github.com/matiarti/mati/tree/portfolio-static) branch (same static files) and the old app history on GitHub under that branch’s merge-base with the former `main` — recover from Git if you need the Meridian/Next codebase.
+The former Next.js (Meridian) app is no longer on `main`. Recover it from Git with commit [`104678f`](https://github.com/matiarti/mati/commit/104678f) if needed.
 
 ## Stack
 
