@@ -46,7 +46,7 @@ Upload the repository root to any static host (GitHub Pages, Netlify, Cloudflare
 
 On GitHub Pages, set the site root to `/` and ensure case-study links resolve (`case-studies/*.html`).
 
-**Vercel:** remove or replace the Next.js project settings; this repo no longer has `package.json`. Use a static deployment with output directory `.` and no build command.
+**Vercel:** [`vercel.json`](./vercel.json) forces a static deploy (no Next.js). In the project **Settings → General**, set **Framework Preset** to **Other**, clear **Build Command** and **Install Command**, set **Output Directory** to `.` or leave empty, then **Redeploy** latest `main`.
 
 ## License
 
