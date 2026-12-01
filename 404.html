@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script src="prefs.js"></script>
+<title>Page not found | Matheus Martins</title>
+<meta name="description" content="This page could not be found." />
+<meta name="robots" content="noindex, nofollow" />
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=archivo@400,500,600,700,400i&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .not-found {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: var(--page-gutter);
+    gap: var(--space-lg);
+  }
+  .not-found h1 {
+    margin: 0;
+    font-size: clamp(3rem, 12vw, 6rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+  }
+  .not-found p {
+    margin: 0;
+    max-width: 28ch;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .not-found a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-lg);
+    border-radius: var(--pill-radius);
+    background: var(--control-bg);
+    color: var(--fg);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s ease;
+  }
+  .not-found a:hover { background: var(--control-bg-hover); }
+</style>
+</head>
+<body class="antialiased">
+  <main class="not-found">
+    <h1>404</h1>
+    <p>The page you’re looking for doesn’t exist or may have moved.</p>
+    <a href="index.html">← Back to home</a>
+  </main>
+</body>
+</html>

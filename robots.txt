@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /case-studies/_backup/
+Disallow: /vendor/codevember-2026/
+
+Sitemap: https://matheusmartins.com/sitemap.xml

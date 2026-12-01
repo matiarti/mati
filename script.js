@@ -1,3 +1,26 @@
+// Nav: hide on scroll down, show on scroll up (after leaving the top)
+const nav = document.querySelector('.nav');
+if (nav) {
+  let lastScrollY = window.scrollY;
+  const topOffset = 72;
+
+  const onScroll = () => {
+    const y = window.scrollY;
+    nav.classList.toggle('is-scrolled', y > topOffset);
+    if (y <= topOffset) {
+      nav.classList.remove('is-hidden');
+    } else if (y > lastScrollY) {
+      nav.classList.add('is-hidden');
+    } else if (y < lastScrollY) {
+      nav.classList.remove('is-hidden');
+    }
+    lastScrollY = y;
+  };
+
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+}
+
 // Nav dropdowns
 const dropdowns = document.querySelectorAll('[data-dropdown]');
 
@@ -31,25 +54,51 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closeAllDropdowns();
 });
 
-// Theme toggle
-const themeToggle = document.getElementById('themeToggle');
-const root = document.documentElement;
+const getTheme = () => (document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
 
-function applyStoredTheme() {
+const setTheme = (theme) => {
   try {
-    const stored = localStorage.getItem('theme');
-    if (stored) root.setAttribute('data-theme', stored);
-  } catch (e) { /* storage unavailable, ignore */ }
-}
-applyStoredTheme();
+    if (theme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      localStorage.setItem('theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+      localStorage.removeItem('theme');
+    }
+  } catch (e) { /* storage unavailable */ }
+};
 
-if (themeToggle) {
-  themeToggle.addEventListener('click', () => {
-    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
+const themeToggle = document.querySelector('[data-theme-toggle]');
+themeToggle?.addEventListener('click', () => {
+  setTheme(getTheme() === 'dark' ? 'light' : 'dark');
+});
+
+const langSwitch = document.querySelector('[data-lang-switch]');
+
+const setLocale = (locale) => {
+  const lang = locale === 'pt' ? 'pt-BR' : 'en';
+  document.documentElement.setAttribute('data-lang', locale);
+  document.documentElement.lang = lang;
+  try {
+    localStorage.setItem('locale', locale);
+  } catch (e) { /* ignore */ }
+
+  if (langSwitch) {
+    langSwitch.setAttribute('data-active', locale);
+    langSwitch.querySelectorAll('[data-lang-option]').forEach((btn) => {
+      const active = btn.getAttribute('data-lang-option') === locale;
+      btn.setAttribute('aria-pressed', String(active));
+    });
+  }
+};
+
+setLocale(document.documentElement.getAttribute('data-lang') || 'en');
+
+langSwitch?.querySelectorAll('[data-lang-option]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    setLocale(btn.getAttribute('data-lang-option'));
   });
-}
+});
 
 // Local time
 const localTimeEl = document.getElementById('localTime');
@@ -82,67 +131,56 @@ const observer = new IntersectionObserver((entries) => {
 
 revealEls.forEach((el) => observer.observe(el));
 
-// Footer tile: soft parallax dot field reacting to pointer, as a light
-// stand-in for a WebGL scene.
-const canvas = document.getElementById('footerCanvas');
-const ctx = canvas.getContext('2d');
-const tile = document.getElementById('footer3d');
+const nftCardVideos = document.querySelectorAll('.nft-card-video');
+const editorialLottie = document.querySelector('#work-editorial dotlottie-player');
+const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-let dots = [];
-let pointer = { x: 0.5, y: 0.5 };
+const syncMotionMedia = () => {
+  const reduce = motionQuery.matches;
 
-function resizeCanvas() {
-  const rect = tile.getBoundingClientRect();
-  canvas.width = rect.width * devicePixelRatio;
-  canvas.height = rect.height * devicePixelRatio;
-  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+  nftCardVideos.forEach((video) => {
+    if (reduce) {
+      video.removeAttribute('autoplay');
+      video.pause();
+    } else if (!video.hasAttribute('autoplay')) {
+      video.setAttribute('autoplay', '');
+      video.play().catch(() => {});
+    }
+  });
 
-  const cols = 14;
-  const rows = 6;
-  dots = [];
-  for (let y = 0; y < rows; y++) {
-    for (let x = 0; x < cols; x++) {
-      dots.push({
-        x: (x + 0.5) / cols,
-        y: (y + 0.5) / rows,
-      });
+  if (editorialLottie) {
+    if (reduce) {
+      editorialLottie.setAttribute('autoplay', 'false');
+      editorialLottie.pause();
+    } else {
+      editorialLottie.setAttribute('autoplay', 'true');
+      editorialLottie.play();
+    }
+  }
+};
+
+const fitEditorialLottie = () => {
+  if (!editorialLottie) return;
+  const animation = editorialLottie.getLottie?.();
+  if (!animation?.resize) return;
+  const w = editorialLottie.clientWidth;
+  const h = editorialLottie.clientHeight;
+  if (w > 0 && h > 0) animation.resize(w, h);
+};
+
+if (nftCardVideos.length || editorialLottie) {
+  syncMotionMedia();
+  motionQuery.addEventListener('change', syncMotionMedia);
+  if (editorialLottie) {
+    const onEditorialLottieReady = () => {
+      syncMotionMedia();
+      fitEditorialLottie();
+    };
+    editorialLottie.addEventListener('ready', onEditorialLottieReady);
+    const lottieShell = document.querySelector('#work-editorial .three-content--lottie');
+    if (lottieShell && 'ResizeObserver' in window) {
+      new ResizeObserver(fitEditorialLottie).observe(lottieShell);
     }
   }
 }
 
-function draw() {
-  const rect = tile.getBoundingClientRect();
-  ctx.clearRect(0, 0, rect.width, rect.height);
-
-  dots.forEach((d) => {
-    const dx = (d.x - pointer.x);
-    const dy = (d.y - pointer.y);
-    const dist = Math.sqrt(dx * dx + dy * dy);
-    const push = Math.max(0, 0.22 - dist) * 60;
-
-    const px = d.x * rect.width + dx * push;
-    const py = d.y * rect.height + dy * push;
-    const r = 2 + Math.max(0, 0.22 - dist) * 14;
-
-    ctx.beginPath();
-    ctx.arc(px, py, r, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(60, 60, 60, 0.12)';
-    ctx.fill();
-  });
-
-  requestAnimationFrame(draw);
-}
-
-tile.addEventListener('pointermove', (e) => {
-  const rect = tile.getBoundingClientRect();
-  pointer.x = (e.clientX - rect.left) / rect.width;
-  pointer.y = (e.clientY - rect.top) / rect.height;
-});
-
-tile.addEventListener('pointerleave', () => {
-  pointer = { x: 0.5, y: 0.5 };
-});
-
-window.addEventListener('resize', resizeCanvas);
-resizeCanvas();
-draw();

@@ -1,0 +1,5 @@
+node_modules
+case-studies/_backup
+.remote-mati-check
+.claude
+.DS_Store

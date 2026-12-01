@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-embed="about">
+  <head>
+    <title>Hollow sculpture (embed)</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#d6d3cd" />
+    <link rel="stylesheet" type="text/css" href="../css/styles.css" />
+    <link rel="stylesheet" type="text/css" href="../css/gui.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "maf": "../modules/maf.js",
+          "guspira": "../third_party/guspira.js",
+          "common": "../modules/common.js",
+          "easings": "../modules/easings.js",
+          "three": "../third_party/three.module.js",
+          "three/": "../third_party/",
+          "third_party/": "../third_party/",
+          "shaders/": "../shaders/",
+          "modules/": "../modules/"
+        }
+      }
+    </script>
+    <script type="module" src="main.js"></script>
+    <style>
+      /* Portfolio embed: sculpture only (orbit + light), no Codevember chrome. */
+      html[data-embed="about"] #main-gui,
+      html[data-embed="about"] #info,
+      html[data-embed="about"] #status,
+      html[data-embed="about"] #auto-change,
+      html[data-embed="about"] #loading.hint,
+      html[data-embed="about"] body > .button,
+      html[data-embed="about"] body > a.button {
+        display: none !important;
+        pointer-events: none !important;
+        visibility: hidden !important;
+      }
+    </style>
+  </head>
+  <body class="hide-ui">
+    <div id="loading" style="--loading-background: #d6d3cd"><span>Hollowing…</span></div>
+    <div id="status" aria-hidden="true"></div>
+    <div id="main-gui" aria-hidden="true" hidden>
+      <div id="randomize-button" class="button" title="Randomize">
+        <img src="../assets/randomize.svg" alt="" />
+      </div>
+      <div id="pause-button" class="button action" title="Pause">
+        <img src="../assets/pause.svg" alt="" />
+      </div>
+      <div id="gui-container"></div>
+    </div>
+  </body>
+</html>

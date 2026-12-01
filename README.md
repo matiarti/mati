@@ -1,6 +1,6 @@
-# Matheus Martins — Portfolio
+# Matheus Martins | Portfolio
 
-Personal site for [Matheus Martins](https://matheusmartins.com) — product designer, founder of Forkeen, Head of Design at GoTherapy.
+Personal site for [Matheus Martins](https://matheusmartins.com): product designer, Head of Design at GoTherapy, former founder of Forkeen.
 
 Layout and motion are inspired by [Daniel Destefanis](https://www.danield.design/) (hero glass card, 6-column bento work grid, case-study tiles). No build step: plain HTML, CSS, and a small amount of vanilla JS.
 
@@ -10,8 +10,8 @@ The former Next.js (Meridian) app is no longer on `main`. Recover it from Git wi
 
 - HTML5
 - CSS (custom properties, grid, glassmorphism)
-- Vanilla JavaScript (`script.js` — theme toggle, nav dropdowns, scroll reveal, local time)
-- [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans) (Google Fonts)
+- Vanilla JavaScript (`script.js`: theme toggle, nav dropdowns, scroll reveal, local time)
+- [Archivo](https://www.fontshare.com/fonts/archivo) (Fontshare)
 
 ## Develop locally
 
@@ -27,13 +27,16 @@ Open [http://localhost:8765](http://localhost:8765) (or `http://127.0.0.1:8765`)
 
 | Path | Purpose |
 |------|---------|
-| `index.html` | Home — hero + work bento grid |
+| `index.html` | Home: hero + work bento grid |
 | `about.html` | About page |
 | `styles.css` | Global styles, bento grid tokens |
 | `about.css` | About-specific styles |
+| `about-hollow.js` | About hero embed loader (respects reduced motion) |
+| `vendor/codevember-2026/` | Vendored [Codevember #7 Hollow](https://spite.github.io/codevember-2026/7/) (pruned; day `7/` + shared modules) |
 | `script.js` | Shared interactions |
 | `case-studies/` | Per-project case study pages + `case-study.css` / `case-study.js` |
 | `assets/` | Logos, hero imagery, case-study screenshots |
+| `assets/about/` | About page portraits (WebP + JPEG, 640w / 960w) |
 
 ## Theming
 
@@ -44,9 +47,20 @@ Open [http://localhost:8765](http://localhost:8765) (or `http://127.0.0.1:8765`)
 
 Upload the repository root to any static host (GitHub Pages, Netlify, Cloudflare Pages, S3, etc.). Entry point is `index.html`.
 
+Production domain: **https://matheusmartins.com** (canonical URLs, `sitemap.xml`, and Open Graph tags assume this host).
+
 On GitHub Pages, set the site root to `/` and ensure case-study links resolve (`case-studies/*.html`).
 
-**Vercel:** [`vercel.json`](./vercel.json) forces a static deploy (no Next.js). In the project **Settings → General**, set **Framework Preset** to **Other**, clear **Build Command** and **Install Command**, set **Output Directory** to `.` or leave empty, then **Redeploy** latest `main`.
+**Vercel:** [`vercel.json`](./vercel.json) forces a static deploy (no Next.js). In the project **Settings → General**, set **Framework Preset** to **Other**, clear **Build Command** and **Install Command**, set **Output Directory** to `.` or leave empty, then **Redeploy** latest `main`. [`/.vercelignore`](./.vercelignore) keeps `node_modules` and draft backups off the deployment.
+
+### Launch checklist
+
+| Item | Location |
+|------|----------|
+| SEO + social meta | `index.html`, `about.html`, `case-studies/*.html` |
+| `robots.txt` + `sitemap.xml` | repo root |
+| Custom 404 | `404.html` (Vercel/GitHub Pages) |
+| Security / cache headers | `vercel.json` |
 
 ## License
 
