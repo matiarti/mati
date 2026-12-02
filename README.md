@@ -55,7 +55,7 @@ Open [http://localhost:8765](http://localhost:8765) (or `http://127.0.0.1:8765`)
 
 Upload the repository root to any static host (GitHub Pages, Netlify, Cloudflare Pages, S3, etc.). Entry point is `index.html`.
 
-Production domain: **https://matheusmartins.com** (canonical URLs, `sitemap.xml`, and Open Graph tags assume this host).
+Production domain: **https://matheusmartins.com** (canonical URLs, `sitemap.xml`, and Open Graph tags use extensionless paths; Vercel `cleanUrls` serves `*.html` without `.html`).
 
 On GitHub Pages, set the site root to `/` and ensure case-study links resolve (`case-studies/*.html`).
 
