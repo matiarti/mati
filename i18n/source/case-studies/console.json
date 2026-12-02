@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Console | Case Study | Matheus Martins"
+  },
+  "content.subtitle": "From brand to code, inside a fund's product team.",
+  "content.meta.role": "Design Engineer",
+  "content.meta.timeline": "2023 – Oct 2026",
+  "content.meta.team": "CEO, CTO, 2 developers",
+  "content.meta.scope": "Brand · Website · Portal · AI tools",
+  "content.desc.0": "Console started as a brand and a website for an investment fund, and grew into the team's internal platform. I was there for the whole arc, alongside the CEO, the CTO and two developers.",
+  "content.desc.1": "I created the brand first, then shaped the website, then designed a portal for fund managers. Over time the portal became a coding environment, and so did my role: I took requests from the team and built them straight into code.",
+  "content.caption.1": "The website in dark and light themes.",
+  "content.caption.2": "Type and color foundations.",
+  "content.decision.title.3": "A brand that feels established from day one",
+  "content.decision.title.8": "Design in code, not just in Figma",
+  "content.decision.title.13": "Bring AI into the team's workflow",
+  "content.decision.problem.4": "A young fund needed to look as credible as institutions many times its size.",
+  "content.decision.options.5": "A typical fintech look · A classical identity",
+  "content.decision.call.6": "A classical serif paired with a muted gold, an emblem built from the fund's initial, and dark and light themes from the start.",
+  "content.decision.tradeoff.7": "A quieter, more formal look that trades some of fintech's energy for trust.",
+  "content.decision.problem.8": "Once the portal existed, waiting for handoff slowed every small change.",
+  "content.decision.options.9": "Keep a strict design → dev handoff · Design and build in the codebase",
+  "content.decision.call.10": "I moved into the codebase: understanding requests, then shipping them myself, from UI changes to whole features.",
+  "content.decision.tradeoff.11": "Less time for polished Figma files, in exchange for changes shipping the same day.",
+  "content.decision.problem.12": "The team needed its data (news, prices, orders) where they already worked.",
+  "content.decision.options.13": "Build more screens · Connect the data to AI tools",
+  "content.decision.call.14": "I built Claude plugins, connectors and automations on top of Console, many of them things I had never built before.",
+  "content.decision.tradeoff.15": "A steep learning curve, and new security and authentication work."
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "Console | Estudo de caso | Matheus Martins"
+  },
+  "content.subtitle": "Da marca ao código, dentro do time de produto de um fundo.",
+  "content.meta.role": "Design engineer",
+  "content.meta.timeline": "2023 – out. 2026",
+  "content.meta.team": "CEO, CTO, 2 desenvolvedores",
+  "content.meta.scope": "Marca · Site · Portal · Ferramentas de IA",
+  "content.desc.0": "A Console começou como marca e site de um fundo de investimento e virou a plataforma interna do time. Estive lá em toda a jornada, ao lado do CEO, do CTO e de dois desenvolvedores.",
+  "content.desc.1": "Criei a marca primeiro, depois modelei o site e desenhei um portal para gestores do fundo. Com o tempo o portal virou ambiente de código, e meu papel também: recebia pedidos do time e colocava direto no código.",
+  "content.caption.1": "O site nos temas escuro e claro.",
+  "content.caption.2": "Fundamentos de tipografia e cor.",
+  "content.decision.title.3": "Uma marca que parece estabelecida desde o primeiro dia",
+  "content.decision.title.8": "Desenhar em código, não só no Figma",
+  "content.decision.title.13": "Trazer IA para o fluxo do time",
+  "content.decision.problem.4": "Um fundo jovem precisava parecer tão credível quanto instituições muito maiores.",
+  "content.decision.options.5": "Visual típico de fintech · Identidade clássica",
+  "content.decision.call.6": "Serif clássica com dourado suave, emblema feito da inicial do fundo e temas escuro e claro desde o início.",
+  "content.decision.tradeoff.7": "Um visual mais quieto e formal que troca parte da energia das fintechs por confiança.",
+  "content.decision.problem.8": "Com o portal no ar, esperar handoff atrasava cada mudança pequena.",
+  "content.decision.options.9": "Manter handoff rígido design → dev · Desenhar e construir no codebase",
+  "content.decision.call.10": "Entrei no codebase: entendi os pedidos e entreguei eu mesmo, de mudanças de UI a funcionalidades inteiras.",
+  "content.decision.tradeoff.11": "Menos tempo para arquivos polidos no Figma, em troca de mudanças no ar no mesmo dia.",
+  "content.decision.problem.12": "O time precisava dos dados (notícias, preços, ordens) onde já trabalhava.",
+  "content.decision.options.13": "Construir mais telas · Conectar os dados às ferramentas de IA",
+  "content.decision.call.14": "Construí plugins, conectores e automações do Claude em cima da Console, muitas coisas que eu nunca tinha feito antes.",
+  "content.decision.tradeoff.15": "Curva de aprendizado íngreme e trabalho novo de segurança e autenticação."
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Finbold | Case Study | Matheus Martins"
+  },
+  "content.subtitle": "Brand, product and story for a finance news platform.",
+  "content.meta.role": "Brand &amp; Product Designer",
+  "content.meta.timeline": "2020 – Nov 2026",
+  "content.meta.team": "1 dev, 5 writers, marketing, sales",
+  "content.meta.scope": "Brand · Website · Web app",
+  "content.desc.0": "Finbold is a finance and crypto news platform with market data and tools for retail investors. I worked on it for six years, with a lean team: one developer, five writers, a marketing manager and a sales manager.",
+  "content.desc.1": "My job was to understand what the market wanted and turn it into a brand, a product and a story that attracted readers, while keeping it simple.",
+  "content.caption.1": "News first, with tools one click away.",
+  "content.caption.2": "Price alerts and asset pages, built for mobile first.",
+  "content.caption.3": "Search with an AI summary and quick actions.",
+  "content.decision.title.3": "Keep the news first",
+  "content.decision.title.8": "Turn readers into users",
+  "content.decision.title.13": "Search that answers",
+  "content.decision.problem.4": "A news site can easily drown its own content under ads and features.",
+  "content.decision.options.5": "Lead with tools · Lead with news, surface tools beside it",
+  "content.decision.call.6": "A clean news layout, with the product's tools (alerts, watchlists, signals, AI predictions) one click away in the hero.",
+  "content.decision.tradeoff.7": "Less room to promote paid tools on the homepage, in exchange for keeping readers' trust.",
+  "content.decision.problem.8": "Readers came for an article and left.",
+  "content.decision.options.9": "More content · Tools worth signing up for",
+  "content.decision.call.10": "A web app with price alerts, watchlists, asset pages and trading signals, plus a paid tier, Finbold+.",
+  "content.decision.tradeoff.11": "A much bigger product for a one-developer team, so every feature had to be simple to build.",
+  "content.decision.problem.12": "Searching for a ticker returned a list of articles.",
+  "content.decision.options.13": "Better filters · An answer at the top",
+  "content.decision.call.14": "Search returns an AI summary of the asset with quick actions (signals, alerts, watchlist) next to the latest news.",
+  "content.decision.tradeoff.15": "Summaries need a reliable data source behind them, which added work to every search result."
+}

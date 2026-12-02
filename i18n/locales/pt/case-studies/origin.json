@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Origin | Estudo de caso | Matheus Martins"
+  },
+  "content.subtitle": "Fazer um plano financeiro parecer uma conversa.",
+  "content.meta.role": "Product designer, onboarding",
+  "content.meta.team": "3 devs, 2 designers / pesquisadores",
+  "content.meta.company": "Startup americana de porte médio",
+  "content.desc.0": "A Origin é uma startup americana de planejamento financeiro. Trabalhei no time de onboarding, onde novos usuários compartilham dados pessoais, domésticos e financeiros para a Origin montar o plano deles.",
+  "content.desc.1": "Atuei em várias frentes, mas principalmente com um grupo pequeno de três desenvolvedores e dois designers que também faziam pesquisa, e direto com o CEO no fluxo de onboarding.",
+  "content.caption.1": "Quatro capítulos curtos: pessoal, lar, finanças, aposentadoria.",
+  "content.caption.2": "Match do empregador, com o impacto de longo prazo mostrado enquanto você digita.",
+  "content.decision.title.3": "Devolver algo a cada passo",
+  "content.decision.title.8": "Validar com usuários, não com opiniões",
+  "content.decision.problem.4": "O onboarding pedia muitos dados financeiros pessoais antes de mostrar qualquer valor.",
+  "content.decision.options.5": "Perguntar tudo e depois mostrar o plano · Mostrar valor conforme as respostas",
+  "content.decision.call.6": "Cada passo termina com um insight pequeno, como anos até a aposentadoria ou o impacto do match do empregador, para cada resposta valer na hora.",
+  "content.decision.tradeoff.7": "Cada passo precisava de cálculos em tempo real, o que acrescentou trabalho de engenharia em cada tela.",
+  "content.decision.problem.8": "O time tinha opiniões fortes sobre o que perguntar e quando.",
+  "content.decision.options.9": "Debater internamente · Entrevistar usuários e testar hipóteses",
+  "content.decision.call.10": "Entrevistei muitos usuários para coletar feedback e validar hipóteses e levei os achados direto para revisões com o CEO.",
+  "content.decision.tradeoff.11": "A pesquisa consumiu tempo no início, em troca de decisões que o time podia defender."
+}

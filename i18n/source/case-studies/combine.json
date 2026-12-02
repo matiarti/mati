@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "title": "Combine | Case Study | Matheus Martins"
+  },
+  "content.subtitle": "A new digital presence for LATAM hiring.",
+  "content.meta.role": "Web Designer &amp; Developer",
+  "content.meta.team": "Luis + a creative team of 3",
+  "content.meta.scope": "Website · Templates · Code",
+  "content.desc.0": "Combine connects US companies with talent from Latin America. I worked alongside Luis and his creative team to redesign and rebuild their digital presence.",
+  "content.caption.1": "Navigation built around how companies search: by role and by city.",
+  "content.caption.2": "Share image and mobile navigation.",
+  "content.decision.title.3": "Templates over one-off pages",
+  "content.decision.title.8": "Don't lose what search already found",
+  "content.decision.problem.4": "Combine needed pages for every role, country and service.",
+  "content.decision.options.5": "Design each page · Design templates that scale",
+  "content.decision.call.6": "Reusable templates for roles, countries, services, blog and forms, so the team can publish new pages without design work.",
+  "content.decision.tradeoff.7": "More up-front design and setup, in exchange for pages the team can publish on its own.",
+  "content.decision.problem.8": "A new site can wipe out years of search rankings.",
+  "content.decision.options.9": "Start fresh · Migrate carefully",
+  "content.decision.call.10": "I mapped every existing URL and kept the structure through the migration.",
+  "content.decision.tradeoff.11": "Less freedom in the new information architecture."
+}

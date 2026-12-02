@@ -42,6 +42,12 @@
   color: var(--muted);
   max-width: 560px;
   margin: 0;
+  text-wrap: balance;
+}
+
+.cs-subtitle .word {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 .cs-subtitle .letter {

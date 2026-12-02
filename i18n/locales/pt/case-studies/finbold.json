@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Finbold | Estudo de caso | Matheus Martins"
+  },
+  "content.subtitle": "Marca, produto e narrativa para uma plataforma de notícias de finanças.",
+  "content.meta.role": "Brand &amp; product designer",
+  "content.meta.timeline": "2020 – nov. 2026",
+  "content.meta.team": "1 dev, 5 redatores, marketing, vendas",
+  "content.meta.scope": "Marca · Site · Web app",
+  "content.desc.0": "O Finbold é uma plataforma de notícias de finanças e cripto com dados de mercado e ferramentas para investidores de varejo. Trabalhei nele por seis anos, com time enxuto: um desenvolvedor, cinco redatores, um gerente de marketing e um gerente de vendas.",
+  "content.desc.1": "Meu trabalho era entender o que o mercado queria e transformar isso em marca, produto e história que atraísse leitores, mantendo tudo simples.",
+  "content.caption.1": "Notícias em primeiro lugar, com ferramentas a um clique.",
+  "content.caption.2": "Alertas de preço e páginas de ativos, mobile first.",
+  "content.caption.3": "Busca com resumo de IA e ações rápidas.",
+  "content.decision.title.3": "Manter as notícias em primeiro",
+  "content.decision.title.8": "Transformar leitores em usuários",
+  "content.decision.title.13": "Busca que responde",
+  "content.decision.problem.4": "Um site de notícias pode afogar o próprio conteúdo em anúncios e funcionalidades.",
+  "content.decision.options.5": "Liderar com ferramentas · Liderar com notícias e expor ferramentas ao lado",
+  "content.decision.call.6": "Layout limpo de notícias, com as ferramentas do produto (alertas, watchlists, sinais, previsões de IA) a um clique no hero.",
+  "content.decision.tradeoff.7": "Menos espaço para promover ferramentas pagas na home, em troca de manter a confiança dos leitores.",
+  "content.decision.problem.8": "Os leitores vinham por um artigo e iam embora.",
+  "content.decision.options.9": "Mais conteúdo · Ferramentas que valem cadastro",
+  "content.decision.call.10": "Um web app com alertas de preço, watchlists, páginas de ativos e sinais de trading, mais um plano pago, Finbold+.",
+  "content.decision.tradeoff.11": "Produto bem maior para um time de um desenvolvedor, então cada funcionalidade tinha que ser simples de construir.",
+  "content.decision.problem.12": "Buscar um ticker devolvia uma lista de artigos.",
+  "content.decision.options.13": "Filtros melhores · Uma resposta no topo",
+  "content.decision.call.14": "A busca devolve um resumo de IA do ativo com ações rápidas (sinais, alertas, watchlist) ao lado das notícias mais recentes.",
+  "content.decision.tradeoff.15": "Resumos precisam de fonte de dados confiável por trás, o que acrescentou trabalho em cada resultado de busca."
+}

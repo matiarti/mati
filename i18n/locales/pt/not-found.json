@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Página não encontrada | Matheus Martins"
+  },
+  "notFound": {
+    "message": "A página que você procura não existe ou foi movida.",
+    "back": "← Voltar ao início"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Origin | Case Study | Matheus Martins"
+  },
+  "content.subtitle": "Making a financial plan feel like a conversation.",
+  "content.meta.role": "Product Designer, Onboarding",
+  "content.meta.team": "3 devs, 2 designers / researchers",
+  "content.meta.company": "Mid-size US startup",
+  "content.desc.0": "Origin is a US financial planning startup. I worked on the onboarding team, where new users share their personal, household and financial details so Origin can build their plan.",
+  "content.desc.1": "I worked on many fronts, but mostly with a small group of three developers and two designers who also ran research, and directly with the CEO on the onboarding flow.",
+  "content.caption.1": "Four short chapters: personal, household, finances, retirement.",
+  "content.caption.2": "Employer match, with its long-term impact shown as you type.",
+  "content.decision.title.3": "Give something back at every step",
+  "content.decision.title.8": "Validate with users, not opinions",
+  "content.decision.problem.4": "Onboarding asked for a lot of personal financial data before showing any value.",
+  "content.decision.options.5": "Ask everything, then show the plan · Show value as people answer",
+  "content.decision.call.6": "Every step ends with a small insight, like years until retirement or the impact of an employer match, so each answer pays off right away.",
+  "content.decision.tradeoff.7": "Each step needed live calculations, which added engineering work to every screen.",
+  "content.decision.problem.8": "The team had strong opinions about what to ask and when.",
+  "content.decision.options.9": "Debate internally · Interview users and test hypotheses",
+  "content.decision.call.10": "I interviewed many users to gather feedback and validate hypotheses, then took the findings straight into reviews with the CEO.",
+  "content.decision.tradeoff.11": "Research took time up front, in exchange for decisions the team could stand behind."
+}

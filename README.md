@@ -43,6 +43,14 @@ Open [http://localhost:8765](http://localhost:8765) (or `http://127.0.0.1:8765`)
 - Light/dark mode via `data-theme` on `<html>` (toggle in the hero).
 - Logo swaps between `assets/logo-light.png` and `assets/logo-dark.png` in the nav.
 
+## Language (EN default, pt-BR)
+
+- **English** is the source of truth in HTML (SEO: `lang="en"`, meta, canonical, crawled copy).
+- **pt-BR** loads from `i18n/locales/pt/*.json` when the visitor chooses **PT** in the nav (saved in `localStorage` as `locale`).
+- Markup uses `data-i18n` keys; `i18n/i18n.js` swaps visible copy client-side.
+- Case study English strings for tooling live in `i18n/source/case-studies/` (not loaded at runtime).
+- Helper scripts: `tools/i18n-extract-case-studies.py`, `tools/i18n-annotate-case-studies.py`.
+
 ## Deploy
 
 Upload the repository root to any static host (GitHub Pages, Netlify, Cloudflare Pages, S3, etc.). Entry point is `index.html`.

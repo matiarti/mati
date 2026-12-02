@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "title": "Combine | Estudo de caso | Matheus Martins"
+  },
+  "content.subtitle": "Uma nova presença digital para contratação na LATAM.",
+  "content.meta.role": "Web designer &amp; desenvolvedor",
+  "content.meta.team": "Luis + time criativo de 3",
+  "content.meta.scope": "Site · Templates · Código",
+  "content.desc.0": "A Combine conecta empresas dos EUA com talento da América Latina. Trabalhei com o Luis e o time criativo dele para redesenhar e reconstruir a presença digital.",
+  "content.caption.1": "Navegação em torno de como as empresas buscam: por cargo e por cidade.",
+  "content.caption.2": "Imagem de compartilhamento e navegação mobile.",
+  "content.decision.title.3": "Templates em vez de páginas únicas",
+  "content.decision.title.8": "Não perder o que a busca já encontrou",
+  "content.decision.problem.4": "A Combine precisava de páginas para cada cargo, país e serviço.",
+  "content.decision.options.5": "Desenhar cada página · Desenhar templates que escalam",
+  "content.decision.call.6": "Templates reutilizáveis para cargos, países, serviços, blog e formulários, para o time publicar páginas novas sem trabalho de design.",
+  "content.decision.tradeoff.7": "Mais design e configuração no início, em troca de páginas que o time publica sozinho.",
+  "content.decision.problem.8": "Um site novo pode apagar anos de posicionamento em busca.",
+  "content.decision.options.9": "Começar do zero · Migrar com cuidado",
+  "content.decision.call.10": "Mapeei cada URL existente e mantive a estrutura na migração.",
+  "content.decision.tradeoff.11": "Menos liberdade na nova arquitetura de informação."
+}

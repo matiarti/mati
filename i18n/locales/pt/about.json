@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "Sobre | Matheus Martins"
+  },
+  "about": {
+    "hero": {
+      "sectionAria": "Introdução",
+      "iframeTitle": "Escultura Hollow: arraste para orbitar, role para zoom, a luz segue o ponteiro",
+      "text": "Fora do trabalho, você me encontra prototipando ideias de produto, lançando apps pequenos ou com a família em São Paulo.",
+      "credit": "Escultura do herói · <a href=\"https://spite.github.io/codevember-2026/7/\" target=\"_blank\" rel=\"noopener noreferrer\">Hollow</a> por Jaume Sanchez",
+      "backHome": "Voltar ao início"
+    },
+    "portraits": {
+      "vestAlt": "Matheus sentado em uma varanda cercado por plantas tropicais",
+      "teamAlt": "Matheus e a filha com fantasias de Homem-Aranha em um terraço",
+      "tableAlt": "Matheus apoiado em uma mesa ao ar livre em São Paulo"
+    },
+    "tiles": {
+      "building": {
+        "heading": "Adoro criar coisas para outras pessoas.",
+        "p1": "Sou Matheus, Mati para a maioria. Fundei a Forkeen em 2025 em São Paulo e conduzi o estúdio até novembro de 2026, quando fechei para focar em um caminho de crescimento diferente.",
+        "p2": "No primeiro ano a agência se pagou: a receita de serviços cobriu contratados e custos fixos, não tivemos dívida, e fechamos o ano no positivo, com caixa e trabalho ainda na fila.",
+        "p3": "Hoje sou Head of Design na GoTherapy e ainda aceito trabalhos de produto e marca quando o encaixe é bom. A maior parte da minha energia vai para desenhar e construir produtos de verdade, não demos por demos."
+      },
+      "teamSport": {
+        "heading": "Design é esporte de equipe.",
+        "p1": "Em paralelo sou Head of Design da GoTherapy Lietuva, moldando identidade, UX de produto e as métricas por trás das experiências de terapeutas e empregadores na Europa.",
+        "p2": "Já liderei times de design antes, inclusive na Webbiz.ie em 232 projetos para clientes. Gosto de voltar ao trabalho de IC quando posso ficar perto do craft enquanto oriento outras pessoas."
+      },
+      "learning": {
+        "heading": "Sigo aprendendo.",
+        "p1": "No tempo livre aprendo construindo: protótipos, apps pequenos e o brinquedo iOS de vez em quando. A mesma curiosidade que me levou do design gráfico em São Paulo à liderança de produto em Dublin e a clientes nos EUA e na Europa.",
+        "p2": "Abaixo estão trabalhos para clientes e projetos paralelos. Fora isso, compartilho progresso no <a href=\"https://www.linkedin.com/in/himati\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn</a>."
+      }
+    },
+    "archive": {
+      "types": {
+        "clientContract": "Contrato com cliente",
+        "sideProject": "Projeto paralelo"
+      },
+      "work": {
+        "title": "Arquivo de trabalhos",
+        "columns": {
+          "project": "Projeto",
+          "client": "Cliente",
+          "type": "Tipo",
+          "date": "Data"
+        },
+        "items": {
+          "therapistMatch": {
+            "project": "Match e agendamento de terapeutas",
+            "date": "junho de 2026"
+          },
+          "forkeenBrand": {
+            "project": "Marca e site Forkeen",
+            "date": "maio de 2026"
+          },
+          "assetDashboard": {
+            "project": "Painel de inteligência de ativos",
+            "date": "setembro de 2025"
+          },
+          "commerceSprint": {
+            "project": "Sprint de prototipagem de commerce",
+            "date": "maio de 2025"
+          },
+          "gotherapyIdentity": {
+            "project": "Sistema de identidade GoTherapy",
+            "date": "maio de 2025"
+          },
+          "marketResearch": {
+            "project": "Workspace de pesquisa de mercado",
+            "date": "maio de 2025"
+          },
+          "kycFlow": {
+            "project": "Fluxo de verificação KYC",
+            "date": "maio de 2025"
+          },
+          "financialHub": {
+            "project": "Hub de bem-estar financeiro",
+            "date": "novembro de 2024"
+          },
+          "growthExperiments": {
+            "project": "Experimentos de crescimento e monetização",
+            "date": "maio de 2024"
+          },
+          "bootcampVisuals": {
+            "project": "Visuais do Design Bootcamp",
+            "date": "maio de 2024"
+          },
+          "designSystem": {
+            "project": "Rollout de design system",
+            "date": "agosto de 2024"
+          },
+          "onboardingBenefits": {
+            "project": "UI de onboarding e benefícios",
+            "date": "julho de 2024"
+          },
+          "portfolioAnalytics": {
+            "project": "Analytics de portfólio",
+            "date": "maio de 2024"
+          },
+          "agencyRebrand": {
+            "project": "Rebrand da agência",
+            "date": "novembro de 2023"
+          },
+          "mati": {
+            "project": "mati",
+            "date": "dezembro de 2026"
+          },
+          "pixelroads": {
+            "project": "pixelroads",
+            "date": "novembro de 2026"
+          },
+          "ryanpio": {
+            "project": "ryanpio",
+            "date": "outubro de 2025"
+          },
+          "forkeenLaravel": {
+            "project": "forkeen-laravel",
+            "date": "outubro de 2025"
+          },
+          "instacione": {
+            "project": "instacione",
+            "date": "setembro de 2025"
+          },
+          "windItUp": {
+            "project": "wind-it-up",
+            "date": "abril de 2025"
+          }
+        }
+      }
+    },
+    "experience": {
+      "title": "Experiência",
+      "types": {
+        "fullTime": "Tempo integral",
+        "contract": "Contrato"
+      },
+      "columns": {
+        "role": "Cargo",
+        "company": "Empresa",
+        "type": "Tipo",
+        "date": "Data"
+      },
+      "items": {
+        "forkeenFounder": {
+          "role": "Fundador e diretor-gerente",
+          "date": "jan. 2025 – nov. 2026"
+        },
+        "gotherapyHod": {
+          "role": "Head of Design",
+          "date": "jan. 2025 – Atual"
+        },
+        "consiliencePrincipal": {
+          "role": "Designer de produto principal",
+          "date": "jan. 2023 – mar. 2025"
+        },
+        "memoriselyAdvocate": {
+          "role": "Embaixador de design",
+          "date": "dez. 2021 – mar. 2025"
+        },
+        "originSenior": {
+          "role": "Designer de produto sênior",
+          "date": "mar. 2022 – fev. 2023"
+        },
+        "redAcreSenior": {
+          "role": "Designer de produto sênior",
+          "date": "jun. 2020 – mar. 2022"
+        },
+        "webbizHod": {
+          "role": "Head of Design",
+          "date": "fev. 2016 – jun. 2020"
+        },
+        "foxUx": {
+          "role": "Designer UX / UI",
+          "date": "jan. 2013 – dez. 2015"
+        },
+        "serverGreenGraphic": {
+          "role": "Designer gráfico",
+          "date": "jun. 2011 – jun. 2012"
+        }
+      }
+    }
+  }
+}

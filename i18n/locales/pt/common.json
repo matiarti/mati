@@ -1,0 +1,44 @@
+{
+  "nav": {
+    "homeAria": "Início",
+    "work": "Trabalho",
+    "about": "Sobre",
+    "contact": "Contato",
+    "email": "E-mail",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn",
+    "discord": "Discord · himati",
+    "discordTitle": "Adicione no Discord: himati",
+    "langSwitchAria": "Idioma",
+    "themeAria": "Alternar tema claro/escuro"
+  },
+  "footer": {
+    "copyright": "Copyright",
+    "madeInSP": "Feito em São Paulo",
+    "madeInSPAbout": "São Paulo, Brasil",
+    "getInTouch": "Fale comigo",
+    "getInTouchSr": "Fale comigo",
+    "email": "E-mail",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn",
+    "discord": "Discord",
+    "discordTitle": "Discord: himati"
+  },
+  "meta": {
+    "labels": {
+      "role": "Papel",
+      "timeline": "Cronograma",
+      "team": "Time",
+      "market": "Mercado",
+      "scope": "Escopo",
+      "problem": "Problema",
+      "options": "Opções",
+      "call": "Decisão",
+      "tradeoff": "Trade-off"
+    },
+    "keyDecisions": "Decisões-chave"
+  },
+  "time": {
+    "localSuffix": "horário local"
+  }
+}

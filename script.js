@@ -90,9 +90,12 @@ const setLocale = (locale) => {
       btn.setAttribute('aria-pressed', String(active));
     });
   }
+
+  window.I18n?.apply(locale);
 };
 
-setLocale(document.documentElement.getAttribute('data-lang') || 'en');
+const initLocale = document.documentElement.getAttribute('data-lang') || 'en';
+setLocale(initLocale);
 
 langSwitch?.querySelectorAll('[data-lang-option]').forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -109,10 +112,15 @@ if (localTimeEl) {
     const minutes = now.getMinutes().toString().padStart(2, '0');
     const ampm = hours >= 12 ? 'PM' : 'AM';
     hours = hours % 12 || 12;
-    localTimeEl.textContent = `${hours}:${minutes}${ampm} Local`;
+    const isPt = document.documentElement.getAttribute('data-lang') === 'pt';
+    const suffix = isPt
+      ? (window.I18n?.get('time.localSuffix') || 'horário local')
+      : 'Local';
+    localTimeEl.textContent = `${hours}:${minutes}${ampm} ${suffix}`;
   };
   updateTime();
   setInterval(updateTime, 30000);
+  document.addEventListener('i18n:applied', updateTime);
 }
 
 // Year
