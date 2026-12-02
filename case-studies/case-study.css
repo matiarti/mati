@@ -517,6 +517,12 @@
   height: auto;
   display: block;
 }
+.decision-media--crop img {
+  width: 100%;
+  height: min(460px, 62vw);
+  object-fit: cover;
+  object-position: bottom center;
+}
 .decision-media__caption {
   margin: 0;
   padding: var(--space-sm) var(--space-md);
@@ -970,6 +976,38 @@ figure.brand-cell { margin: 0; overflow: hidden; }
   object-fit: contain;
 }
 .stack-logo img[src*="flux"] { height: 16px; }
+
+/* ---------- VRIB spotlight (Forkeen) ---------- */
+.vrib-spotlight__media {
+  padding-top: 0;
+}
+
+.vrib-spotlight__actions {
+  margin: var(--space-lg) 0 0;
+  text-align: center;
+}
+
+.vrib-spotlight .wide-shot--vrib {
+  --vrib-frame-padding: clamp(10px, 1.5vw, 16px);
+  --vrib-frame-radius: var(--card-radius);
+  max-width: min(1440px, calc(100vw - 2 * var(--page-gutter)));
+  aspect-ratio: 16 / 9;
+  padding: var(--vrib-frame-padding);
+  border-radius: var(--vrib-frame-radius);
+}
+
+.vrib-spotlight .wide-shot--vrib video {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border-radius: max(4px, calc(var(--vrib-frame-radius) - var(--vrib-frame-padding)));
+  box-shadow: none;
+}
+
 .wide-shot--bleed { max-width: 760px; }
 .full-width-section .wide-shot--bleed:has(img[src*="family"]),
 .full-width-section .wide-shot--bleed:has(img[src*="menu-lg"]),
@@ -1078,8 +1116,13 @@ figure.brand-cell { margin: 0; overflow: hidden; }
   cursor: grabbing;
 }
 
-[data-theme='dark'] .cs-icon--logo {
+[data-theme='dark'] .cs-icon--logo:not(.cs-icon--logo-3d):not(.cs-icon--logo-3d-pending) {
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.35),
     0 8px 28px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme='dark'] .cs-icon--logo.cs-icon--logo-3d,
+[data-theme='dark'] .cs-icon--logo.cs-icon--logo-3d-pending {
+  box-shadow: none;
 }

@@ -10,14 +10,17 @@
     "discord": "Discord · himati",
     "discordTitle": "Adicione no Discord: himati",
     "langSwitchAria": "Idioma",
-    "themeAria": "Alternar tema claro/escuro"
+    "themeAria": "Alternar tema claro/escuro",
+    "menuOpenAria": "Abrir menu",
+    "menuCloseAria": "Fechar menu"
   },
   "footer": {
     "copyright": "Copyright",
     "madeInSP": "Feito em São Paulo",
     "madeInSPAbout": "São Paulo, Brasil",
+    "ctaMark": "Me chama",
     "getInTouch": "Fale comigo",
-    "getInTouchSr": "Fale comigo",
+    "getInTouchSr": "Me chama no WhatsApp",
     "email": "E-mail",
     "whatsapp": "WhatsApp",
     "linkedin": "LinkedIn",

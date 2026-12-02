@@ -51,8 +51,148 @@ dropdowns.forEach((dd) => {
 
 document.addEventListener('click', () => closeAllDropdowns());
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') closeAllDropdowns();
+  if (e.key === 'Escape') {
+    closeAllDropdowns();
+    closeMobileNavMenu();
+  }
 });
+
+const closeMobileNavMenu = () => {
+  const toggle = document.querySelector('[data-nav-menu-toggle]');
+  const panel = document.getElementById('nav-panel');
+  if (!document.body.classList.contains('is-nav-menu-open')) return;
+  document.body.classList.remove('is-nav-menu-open');
+  if (panel) panel.inert = window.matchMedia('(max-width: 640px)').matches;
+  toggle?.setAttribute('aria-expanded', 'false');
+  const openLabel = toggle?.dataset.menuOpenLabel || 'Open menu';
+  toggle?.setAttribute('aria-label', openLabel);
+};
+
+(function initMobileNav() {
+  const navEl = document.querySelector('.nav');
+  const navRight = document.querySelector('.nav-right');
+  const utilities = navRight?.querySelector('.nav-utilities');
+  if (!navEl || !navRight || !utilities || document.querySelector('[data-nav-menu-toggle]')) return;
+
+  const panel = document.createElement('div');
+  panel.className = 'nav-panel';
+  panel.id = 'nav-panel';
+
+  const fab = document.createElement('div');
+  fab.className = 'nav-fab';
+
+  const backdrop = document.createElement('button');
+  backdrop.type = 'button';
+  backdrop.className = 'nav-fab__backdrop';
+  backdrop.setAttribute('aria-hidden', 'true');
+  backdrop.tabIndex = -1;
+
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'nav-menu-toggle nav-fab__toggle nav-fab-glass';
+  toggle.setAttribute('data-nav-menu-toggle', '');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.setAttribute('aria-controls', 'nav-panel');
+  toggle.setAttribute('aria-label', 'Open menu');
+  toggle.setAttribute('data-i18n-attr', 'aria-label:nav.menuOpenAria');
+  toggle.dataset.menuOpenLabel = 'Open menu';
+  toggle.dataset.menuCloseLabel = 'Close menu';
+  toggle.innerHTML = `<svg class="nav-menu-toggle__icon nav-menu-toggle__icon--open" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="nav-menu-toggle__icon nav-menu-toggle__icon--close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
+
+  while (navRight.firstChild && navRight.firstChild !== utilities) {
+    panel.appendChild(navRight.firstChild);
+  }
+  navRight.insertBefore(panel, utilities);
+
+  fab.appendChild(toggle);
+  document.body.append(backdrop, fab);
+
+  const isMobileNav = () => window.matchMedia('(max-width: 640px)').matches;
+  const mobileMq = window.matchMedia('(max-width: 640px)');
+
+  const placePanel = () => {
+    if (mobileMq.matches) {
+      if (panel.parentElement !== document.body) {
+        document.body.insertBefore(panel, fab);
+      }
+      return;
+    }
+    if (panel.parentElement !== navRight) {
+      navRight.insertBefore(panel, utilities);
+    }
+  };
+
+  const syncPanelInert = () => {
+    if (!isMobileNav()) {
+      panel.inert = false;
+      return;
+    }
+    panel.inert = !document.body.classList.contains('is-nav-menu-open');
+  };
+
+  const setMenuOpen = (open) => {
+    if (!isMobileNav()) return;
+    document.body.classList.toggle('is-nav-menu-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute(
+      'aria-label',
+      open ? (toggle.dataset.menuCloseLabel || 'Close menu') : (toggle.dataset.menuOpenLabel || 'Open menu'),
+    );
+    syncPanelInert();
+    if (!open) closeAllDropdowns();
+  };
+
+  const resetMobileNavForDesktop = () => {
+    if (isMobileNav()) return;
+    document.body.classList.remove('is-nav-menu-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', toggle.dataset.menuOpenLabel || 'Open menu');
+    syncPanelInert();
+    closeAllDropdowns();
+  };
+
+  syncPanelInert();
+
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setMenuOpen(!document.body.classList.contains('is-nav-menu-open'));
+  });
+
+  backdrop.addEventListener('click', () => setMenuOpen(false));
+
+  document.addEventListener('click', (e) => {
+    if (!document.body.classList.contains('is-nav-menu-open')) return;
+    if (fab.contains(e.target) || panel.contains(e.target)) return;
+    setMenuOpen(false);
+  });
+
+  panel.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => setMenuOpen(false));
+  });
+
+  mobileMq.addEventListener('change', () => {
+    placePanel();
+    if (mobileMq.matches) {
+      syncPanelInert();
+    } else {
+      resetMobileNavForDesktop();
+    }
+  });
+  placePanel();
+  resetMobileNavForDesktop();
+
+  const syncMenuToggleLabels = () => {
+    const open = window.I18n?.get('nav.menuOpenAria');
+    const close = window.I18n?.get('nav.menuCloseAria');
+    if (open) toggle.dataset.menuOpenLabel = open;
+    if (close) toggle.dataset.menuCloseLabel = close;
+    if (!document.body.classList.contains('is-nav-menu-open')) {
+      toggle.setAttribute('aria-label', toggle.dataset.menuOpenLabel || 'Open menu');
+    }
+  };
+
+  document.addEventListener('i18n:applied', syncMenuToggleLabels);
+})();
 
 const getTheme = () => (document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
 

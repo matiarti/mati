@@ -8,7 +8,8 @@
   if (!panel || !pondCanvas || !markCanvas || !createPond || !AsciiMark) return;
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const TEXT = "Get in Touch";
+  const textEl = document.getElementById("footerCtaText");
+  const ctaText = () => (textEl?.textContent?.trim() || "Give me a ring");
   const display = '"Archivo", system-ui, sans-serif';
   const panelW = () => panel.getBoundingClientRect().width;
   const narrow = () => panelW() < 520;
@@ -53,7 +54,7 @@
   const mark = AsciiMark(
     markCanvas,
     () => ({
-      text: TEXT,
+      text: ctaText(),
       font: `700 ${narrow() ? 56 : 72}px ${display}`,
       cw: narrow() ? 4 : 5,
       ch: narrow() ? 5 : 6,
@@ -126,4 +127,6 @@
     pond.colors();
     return build();
   });
+
+  document.addEventListener("i18n:applied", () => build());
 })();

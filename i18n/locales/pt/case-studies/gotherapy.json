@@ -32,6 +32,8 @@
   "content.decision.options.5": "Repaginar o produto existente · Repensar a partir dos contratos de negócio e dos modelos de dados",
   "content.decision.call.6": "Começar pelos contratos de negócio e modelos de dados e deixar que moldem cada tela, até mercados e taxas no perfil do terapeuta.",
   "content.decision.tradeoff.7": "Mais fundação antes de algo visível ir para produção, em troca de uma estrutura que aguentou o crescimento do produto para três públicos.",
+  "content.decision.media.0.alt": "Quadros no FigJam com contratos do GoTherapy, ciclos de pedido, fluxos de carteira e jornadas do cliente",
+  "content.decision.media.0.caption": "Contratos de negócio e modelos de dados mapeados primeiro: arquitetura, fluxos de pedido e carteira, caminhos B2B e ciclos de vida do cliente antes da UI.",
   "content.decision.problem.8": "Uma vitrine dava pouco motivo para o terapeuta voltar depois de listado.",
   "content.decision.options.9": "Continuar marketplace · Dar ao terapeuta ferramentas para rodar o consultório",
   "content.decision.call.10": "Um workspace completo: agenda, sessões, clientes, faturas e pagamentos. A home também mostra ao terapeuta como ele se compara à média da plataforma e o que mudar para receber mais reservas.",

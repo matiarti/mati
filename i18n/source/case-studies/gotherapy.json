@@ -32,6 +32,8 @@
   "content.decision.options.5": "Reskin the existing product · Rethink it from the business contracts and data models",
   "content.decision.call.6": "Start from the business contracts and data models, and let them shape every screen, down to the markets and fees in a therapist's profile.",
   "content.decision.tradeoff.7": "More groundwork before anything visible shipped, in exchange for a structure that held as the product grew to three audiences.",
+  "content.decision.media.0.alt": "FigJam boards mapping GoTherapy contracts, order lifecycles, wallet flows, and customer journeys",
+  "content.decision.media.0.caption": "Business contracts and data models mapped first: system architecture, order and wallet flows, B2B paths and customer lifecycles before UI.",
   "content.decision.problem.8": "A showcase gave therapists little reason to come back after they were listed.",
   "content.decision.options.9": "Stay a marketplace · Give therapists the tools to run their practice",
   "content.decision.call.10": "A full workspace: calendar, sessions, customers, invoices and payouts. The home screen also tells therapists how they compare to the platform average, and what to change to get booked more.",
