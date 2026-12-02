@@ -38,7 +38,7 @@
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
 <link href="https://api.fontshare.com/v2/css?f[]=archivo@400,500,600,700,400i&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="styles.css?v=20261202-device" />
   <link rel="preload" as="image" href="assets/mati-640.webp" type="image/webp" fetchpriority="high" />
 </head>
 <body class="antialiased" data-i18n-page="home">
@@ -140,73 +140,56 @@
   <section id="work" class="work-grid">
     <div class="grid bento-grid">
 
-      <div class="card bento-item bento-item--lg reveal" id="work-gotherapy">
-        <a class="case-link" href="/case-studies/gotherapy">
-          <div class="flat-tile flat-tile--nft">
-            <div class="tile-hover-label tile-hover-label--top"><span>GoTherapy benefit checkout</span></div>
-            <div class="nft-frame">
-            <video
-              class="nft-card-video nft-frame__video"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="metadata"
-              width="630"
-              height="918"
-              aria-label="Checkout benefit success animation"
-            >
-              <source
-                src="https://cdn.gotherapy.com/cdn-cgi/media/mode=video,audio=false,width=630/https://gotherapy.lt/videos/pages/business/checkout-benefit-success.mp4"
-                type="video/mp4"
-              />
-            </video>
+      <div class="card bento-item bento-item--lg bento-item--phone-showcase reveal" id="work-combine">
+        <a class="case-link" href="/case-studies/combine">
+          <div class="flat-tile flat-tile--phone-centered">
+            <div class="device-frame device-frame--light">
+              <span class="device-frame__notch" aria-hidden="true"></span>
+              <video
+                class="device-frame__media nft-card-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="assets/work/combine-trusted-poster.jpg"
+                width="374"
+                height="810"
+                aria-label="Combine calculator screen recording"
+              >
+                <source src="assets/work/combine-trusted.mp4" type="video/mp4" />
+              </video>
             </div>
+            <div class="tile-hover-label"><span>Combine Calculator</span></div>
           </div>
         </a>
       </div>
 
-      <div class="card bento-item bento-item--lg reveal" id="work-gotherapy-app">
+      <div class="card bento-item bento-item--lg bento-item--phone-showcase reveal" id="work-gotherapy-app">
         <a class="case-link" href="/case-studies/gotherapy">
           <div class="flat-tile flat-tile--phone-centered">
-            <div class="phone-mock phone-mock--slim phone-mock--light">
-              <div class="phone-notch"></div>
-              <div class="phone-screen">
-                <video
-                  class="phone-screen__video nft-card-video"
-                  autoplay
-                  muted
-                  loop
-                  playsinline
-                  preload="metadata"
-                  poster="assets/work/gotherapy-app-home-poster.jpg"
-                  width="400"
-                  height="880"
-                  aria-label="GoTherapy native app, client home and therapist booking"
-                >
-                  <source src="assets/work/gotherapy-app-home.mp4" type="video/mp4" />
-                </video>
-              </div>
+            <div class="device-frame device-frame--light">
+              <span class="device-frame__notch" aria-hidden="true"></span>
+              <video
+                class="device-frame__media nft-card-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="assets/work/gotherapy-app-home-poster.jpg"
+                width="400"
+                height="870"
+                aria-label="GoTherapy native app, client home and therapist booking"
+              >
+                <source src="assets/work/gotherapy-app-home.mp4?v=20261202" type="video/mp4" />
+              </video>
             </div>
             <div class="tile-hover-label"><span>GoTherapy app</span></div>
           </div>
         </a>
       </div>
 
-      <div class="three-card bento-item bento-item--sm reveal" id="work-learnsignal">
-        <div class="three-content three-content--media three-content--brand">
-          <img
-            class="three-content__media"
-            src="assets/work/learnsignal.gif"
-            alt="LearnSignal logo animation"
-            width="800"
-            height="600"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-        <div class="tile-hover-label"><span>LearnSignal</span></div>
-      </div>
       <div class="three-card bento-item bento-item--sm reveal" id="work-summa-brasil">
         <div class="three-content three-content--media three-content--summa-brasil">
           <img
@@ -220,6 +203,20 @@
           />
         </div>
         <div class="tile-hover-label"><span>Summa Brasil</span></div>
+      </div>
+      <div class="three-card bento-item bento-item--sm reveal" id="work-learnsignal">
+        <div class="three-content three-content--media three-content--brand">
+          <img
+            class="three-content__media"
+            src="assets/work/learnsignal.gif"
+            alt="LearnSignal logo animation"
+            width="800"
+            height="600"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="tile-hover-label"><span>LearnSignal</span></div>
       </div>
       <div class="three-card bento-item bento-item--sm reveal" id="work-forkeen">
         <div class="three-content three-content--video">
@@ -278,23 +275,23 @@
         <div class="tile-hover-label"><span>Stocklytics icons</span></div>
       </div>
 
-    </div>
-  </section>
+      <div class="home-vrib-band bento-item bento-item--full reveal" aria-label="VRIB project page on forkeen.com" data-i18n-attr="aria-label:home.vribVideoAria">
+        <video
+          class="nft-card-video home-vrib-band__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="assets/forkeen/vrib-work-poster.webp"
+          width="1920"
+          height="1080"
+        >
+          <source src="https://forkeen.com/storage/videos/vrib-1.mp4" type="video/mp4" />
+        </video>
+      </div>
 
-  <section class="home-vrib-band reveal" aria-label="VRIB project page on forkeen.com" data-i18n-attr="aria-label:home.vribVideoAria">
-    <video
-      class="nft-card-video home-vrib-band__video"
-      autoplay
-      muted
-      loop
-      playsinline
-      preload="metadata"
-      poster="assets/forkeen/vrib-work-poster.webp"
-      width="1920"
-      height="1080"
-    >
-      <source src="https://forkeen.com/storage/videos/vrib-1.mp4" type="video/mp4" />
-    </video>
+    </div>
   </section>
 
   <section id="about" class="footer">
