@@ -15,13 +15,15 @@ The former Next.js (Meridian) app is no longer on `main`. Recover it from Git wi
 
 ## Develop locally
 
-Serve the repo root (any static server works):
+Serve the repo root with **clean URLs** (same as Vercel: `/case-studies/gotherapy`, `/about`, no `.html`):
 
 ```bash
-python3 -m http.server 8765
+python3 tools/serve.py --port 5173
 ```
 
-Open [http://localhost:8765](http://localhost:8765) (or `http://127.0.0.1:8765`).
+Open [http://localhost:5173/case-studies/gotherapy](http://localhost:5173/case-studies/gotherapy).
+
+`python3 -m http.server` does not map extensionless paths; use `tools/serve.py` or open files with `.html` (e.g. `/case-studies/gotherapy.html`).
 
 ## Structure
 

@@ -74,7 +74,7 @@
   letter-spacing: -0.02em;
   margin: 0 0 var(--space-md);
   pointer-events: none;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 
 .back-home-btn {
