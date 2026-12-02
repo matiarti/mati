@@ -1,4 +1,4 @@
-/* Footer CTA — AsciiMark + pond water (no koi), same stack as hero (MIT) */
+/* Footer CTA: AsciiMark + pond water (no koi), same stack as hero (MIT) */
 (() => {
   "use strict";
   const { createPond, AsciiMark } = window.AsciiKoi ?? {};

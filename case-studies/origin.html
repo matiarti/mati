@@ -29,6 +29,14 @@
 <link rel="stylesheet" href="../styles.css" />
 <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="case-study.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "../vendor/codevember-2026/third_party/three.module.js",
+    "three/addons/environments/RoomEnvironment.js": "../vendor/codevember-2026/third_party/RoomEnvironment.js"
+  }
+}
+</script>
 </head>
 <body class="antialiased">
 
@@ -92,7 +100,7 @@
   </nav>
 
   <section class="cs-hero">
-    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/Origin.svg" alt="origin logo" width="72" height="72" /></div>
+    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/png/Origin.png" alt="origin logo" width="96" height="96" /></div>
     <h1 class="cs-title">Origin</h1>
     <p class="cs-subtitle" data-letters>Making a financial plan feel like a conversation.</p>
   </section>
@@ -105,13 +113,21 @@
     <p>Origin is a US financial planning startup. I worked on the onboarding team, where new users share their personal, household and financial details so Origin can build their plan.</p>
     <p>I worked on many fronts, but mostly with a small group of three developers and two designers who also ran research, and directly with the CEO on the onboarding flow.</p>
   </div>
-  <div class="screenshot-section">
-    <div class="screenshot-row">
-      <figure class="shot reveal"><img src="../assets/origin/personal-xs.webp" alt="Personal details step" loading="lazy" /></figure>
-      <figure class="shot reveal"><img src="../assets/origin/success-xs.webp" alt="Plan ready" loading="lazy" /></figure>
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/origin/personal-xs.webp" alt="Personal details step" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/origin/success-xs.webp" alt="Plan ready" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
     <p class="cs-caption">Four short chapters: personal, household, finances, retirement.</p>
-  </div>
+  </section>
   <p class="cs-label">Key decisions</p>
   <article class="decision reveal">
     <p class="decision-num">01</p>
@@ -123,12 +139,16 @@
       <div><dt>Tradeoff</dt><dd>Each step needed live calculations, which added engineering work to every screen.</dd></div>
     </dl>
   </article>
-  <div class="screenshot-section">
-    <div class="screenshot-row screenshot-row--single">
-      <figure class="shot reveal"><img src="../assets/origin/match-md.webp" alt="401(k) match step" loading="lazy" /></figure>
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container screenshot-layout__container--single">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/origin/match-md.webp" alt="401(k) match step" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
     <p class="cs-caption">Employer match, with its long-term impact shown as you type.</p>
-  </div>
+  </section>
   <article class="decision reveal">
     <p class="decision-num">02</p>
     <h2 class="decision-title">Validate with users, not opinions</h2>
@@ -184,6 +204,7 @@
   <script src="../vendor/ascii-koi/pond.js"></script>
   <script src="../footer-ascii-cta.js"></script>
 <script src="../script.js"></script>
+  <script type="module" src="case-study-logo-3d.js"></script>
   <script src="case-study.js"></script>
 </body>
 </html>

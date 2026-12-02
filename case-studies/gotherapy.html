@@ -29,6 +29,14 @@
 <link rel="stylesheet" href="../styles.css" />
 <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="case-study.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "../vendor/codevember-2026/third_party/three.module.js",
+    "three/addons/environments/RoomEnvironment.js": "../vendor/codevember-2026/third_party/RoomEnvironment.js"
+  }
+}
+</script>
 </head>
 <body class="antialiased">
 
@@ -92,7 +100,7 @@
   </nav>
 
   <section class="cs-hero">
-    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/GoTherapy-1.svg" alt="gotherapy logo" width="72" height="72" /></div>
+    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/png/GoTherapy.png" alt="gotherapy logo" width="96" height="96" /></div>
     <h1 class="cs-title">GoTherapy</h1>
     <p class="cs-subtitle" data-letters>From therapist directory to practice platform.</p>
   </section>
@@ -112,13 +120,21 @@
   </div>
 
   <!-- 2 · HERO -->
-  <div class="screenshot-section">
-    <div class="screenshot-row">
-      <figure class="shot reveal"><img src="../assets/gotherapy/provider-home-sm.webp" alt="Therapist home: next session, analytics and insights" loading="lazy" /></figure>
-      <figure class="shot reveal"><img src="../assets/gotherapy/profile-sm.webp" alt="Therapist profile setup with progress and AI fill" loading="lazy" /></figure>
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/provider-home-phone.webp" alt="Therapist home: next session, analytics and insights" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/profile-about-phone.webp" alt="Therapist profile setup with progress and AI fill" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
     <p class="cs-caption">A therapist's day at a glance, and the profile they build to get found.</p>
-  </div>
+  </section>
 
   <!-- 4 · MY ROLE + 5 · THE BET -->
   <div class="cs-description">
@@ -151,10 +167,50 @@
     </dl>
   </article>
 
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/gotherapy/menu-for-psychologists-poster.webp"
+        width="1280"
+        height="864"
+        aria-label="Therapist navigation and practice menu"
+      >
+        <source src="../assets/gotherapy/menu-for-psychologists.mp4" type="video/mp4" />
+      </video>
+    </figure>
+    <p class="cs-caption">Therapist navigation across sessions, customers and payouts.</p>
+  </div>
+
   <!-- M4 wide -->
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot reveal"><img src="../assets/gotherapy/provider-home-lg.webp" alt="Therapist workspace on desktop" loading="lazy" /></figure>
     <p class="cs-caption">Insights and profile visibility turn the dashboard into a coach, not just a report.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/gotherapy/login-dashboard-poster.webp"
+        width="1280"
+        height="864"
+        aria-label="Sign in through the therapist dashboard"
+      >
+        <source src="../assets/gotherapy/login-dashboard.mp4" type="video/mp4" />
+      </video>
+    </figure>
+    <p class="cs-caption">From sign-in to the therapist dashboard.</p>
   </div>
 
   <article class="decision reveal">
@@ -168,15 +224,27 @@
     </dl>
   </article>
 
-  <!-- M2 trio -->
-  <div class="screenshot-section">
-    <div class="screenshot-row screenshot-row--trio">
-      <figure class="shot reveal"><img src="../assets/gotherapy/ask-employer-sm.webp" alt="Employee asks their employer for therapy benefits" loading="lazy" /></figure>
-      <figure class="shot reveal"><img src="../assets/gotherapy/org-active-sm.webp" alt="Business dashboard with benefit plans" loading="lazy" /></figure>
-      <figure class="shot reveal"><img src="../assets/gotherapy/booking-sm.webp" alt="Client booking a session" loading="lazy" /></figure>
+  <!-- M2 trio · profile types -->
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container screenshot-layout__container--trio">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/user-profile-phone.webp" alt="Client profile: therapy preferences onboarding" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/provider-profile-phone.webp" alt="Therapist profile: identity verification onboarding" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/organization-profile-phone.webp" alt="Organization profile: benefit program launch" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
-    <p class="cs-caption">An employee asks, the business funds it, the client books.</p>
-  </div>
+    <p class="cs-caption">Three profile types (client, therapist and organization), each with its own onboarding path.</p>
+  </section>
 
   <article class="decision reveal">
     <p class="decision-num">04</p>
@@ -189,13 +257,45 @@
     </dl>
   </article>
 
-  <!-- M5 pair -->
-  <div class="screenshot-section">
-    <div class="screenshot-row">
-      <figure class="shot reveal"><img src="../assets/gotherapy/customer-empty-sm.webp" alt="New client home" loading="lazy" /></figure>
-      <figure class="shot reveal"><img src="../assets/gotherapy/customer-active-sm.webp" alt="Client home after first booking" loading="lazy" /></figure>
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container screenshot-layout__container--trio">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/provider-empty-dashboard-phone.webp" alt="Therapist home when the profile is still private and sessions cannot be booked" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/customers-meeting-instructions-phone.webp" alt="Customers workspace with meeting instructions missing banner" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/gotherapy/session-details-pending-phone.webp" alt="Session details with pending confirmation and unsettled payment" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
-    <p class="cs-caption">The same client home before and after their first booking.</p>
+    <p class="cs-caption">Empty dashboards, setup nudges, warnings and pending bookings: each state gets its own next step.</p>
+  </section>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/gotherapy/home-flow-poster.webp"
+        width="1280"
+        height="864"
+        aria-label="Client home from first visit through first booking"
+      >
+        <source src="../assets/gotherapy/home-flow.mp4" type="video/mp4" />
+      </video>
+    </figure>
+    <p class="cs-caption">Client home from empty state through first booking.</p>
   </div>
 
   <!-- 7 · SYSTEM LAYER -->
@@ -205,14 +305,69 @@
   </div>
 
   <div class="screenshot-section">
-    <div class="brand-grid">
-      <figure class="brand-cell reveal"><img src="../assets/gotherapy/brand-cover.webp" alt="GoTherapy logo" loading="lazy" /></figure>
-      <figure class="brand-cell reveal"><img src="../assets/gotherapy/brand-type.webp" alt="Web typography guidelines" loading="lazy" /></figure>
-      <figure class="brand-cell reveal"><img src="../assets/gotherapy/brand-benefits.webp" alt="Employer benefits campaign visual" loading="lazy" /></figure>
-      <figure class="brand-cell reveal brand-cell--contain"><img src="../assets/gotherapy/brand-expansion.webp" alt="GoTherapy expansion map" loading="lazy" /></figure>
+    <div class="brand-grid brand-grid--square">
+      <figure class="brand-cell reveal">
+        <img src="../assets/gotherapy/brand-sign.webp" alt="GoTherapy blade sign on a building façade" width="768" height="768" loading="lazy" decoding="async" />
+      </figure>
+      <figure class="brand-cell reveal">
+        <img src="../assets/gotherapy/brand-product-moments.webp" alt="Campaign cards: therapist search and after-session encouragement" width="768" height="768" loading="lazy" decoding="async" />
+      </figure>
+      <figure class="brand-cell reveal">
+        <img src="../assets/gotherapy/brand-match.webp" alt="Campaign visual: client matched with therapist Evelina and Aistė" width="768" height="768" loading="lazy" decoding="async" />
+      </figure>
+      <figure class="brand-cell reveal">
+        <img src="../assets/gotherapy/brand-org-benefits.webp" alt="Employer benefits campaign: team care and reimbursement rules" width="768" height="768" loading="lazy" decoding="async" />
+      </figure>
     </div>
-    <p class="cs-caption">Logo, web guidelines, campaign visuals and the expansion announcement.</p>
+    <p class="cs-caption">Launch and partner visuals: signage, product stories, matching and employer benefits, on the same Flux UI language as the app.</p>
   </div>
+
+  <!-- App Store -->
+  <section class="app-store-launch reveal" aria-labelledby="app-store-heading">
+    <p class="cs-label" id="app-store-heading">App Store</p>
+    <div class="cs-description">
+      <p>After years in the browser, we're shipping a native iOS client. I art-directed the App Store listing so each frame matches the product: the same Flux UI type, greens and calm photography as the web.</p>
+    </div>
+    <p class="app-store-launch__meta">
+      <span class="app-store-launch__pill">Native on iOS</span>
+      <span class="app-store-launch__note">Launching on the App Store</span>
+    </p>
+    <div class="app-store-strip">
+      <ul class="app-store-strip__track">
+        <li class="app-store-strip__item">
+          <figure class="app-store-strip__frame">
+            <img src="../assets/gotherapy/app-store/app-store-01.webp" alt="App Store screen: Find your therapist. Start feeling better." width="402" height="874" loading="lazy" decoding="async" />
+          </figure>
+        </li>
+        <li class="app-store-strip__item">
+          <figure class="app-store-strip__frame">
+            <img src="../assets/gotherapy/app-store/app-store-02.webp" alt="App Store screen: Get to know your therapist." width="402" height="874" loading="lazy" decoding="async" />
+          </figure>
+        </li>
+        <li class="app-store-strip__item">
+          <figure class="app-store-strip__frame">
+            <img src="../assets/gotherapy/app-store/app-store-03.webp" alt="App Store screen: Choose your session. Make it yours." width="402" height="874" loading="lazy" decoding="async" />
+          </figure>
+        </li>
+        <li class="app-store-strip__item">
+          <figure class="app-store-strip__frame">
+            <img src="../assets/gotherapy/app-store/app-store-04.webp" alt="App Store screen: Find a time that works for you." width="402" height="874" loading="lazy" decoding="async" />
+          </figure>
+        </li>
+        <li class="app-store-strip__item">
+          <figure class="app-store-strip__frame">
+            <img src="../assets/gotherapy/app-store/app-store-05.webp" alt="App Store screen: Review the details. Then book." width="402" height="874" loading="lazy" decoding="async" />
+          </figure>
+        </li>
+        <li class="app-store-strip__item">
+          <figure class="app-store-strip__frame">
+            <img src="../assets/gotherapy/app-store/app-store-06.webp" alt="App Store screen: Stay connected with your therapist." width="402" height="874" loading="lazy" decoding="async" />
+          </figure>
+        </li>
+      </ul>
+    </div>
+    <p class="cs-caption">Six listing screens from discovery through booking to staying in touch. Scroll to preview.</p>
+  </section>
 
   <!-- 8 · OUTCOMES -->
   <p class="cs-label">Outcomes</p>
@@ -267,6 +422,7 @@
   <script src="../vendor/ascii-koi/pond.js"></script>
   <script src="../footer-ascii-cta.js"></script>
 <script src="../script.js"></script>
+  <script type="module" src="case-study-logo-3d.js"></script>
   <script src="case-study.js"></script>
 </body>
 </html>

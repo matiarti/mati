@@ -29,6 +29,14 @@
 <link rel="stylesheet" href="../styles.css" />
 <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="case-study.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "../vendor/codevember-2026/third_party/three.module.js",
+    "three/addons/environments/RoomEnvironment.js": "../vendor/codevember-2026/third_party/RoomEnvironment.js"
+  }
+}
+</script>
 </head>
 <body class="antialiased">
 
@@ -92,7 +100,7 @@
   </nav>
 
   <section class="cs-hero">
-    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/Finbold.svg" alt="finbold logo" width="72" height="72" /></div>
+    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/png/Finbold.png" alt="finbold logo" width="96" height="96" /></div>
     <h1 class="cs-title">Finbold</h1>
     <p class="cs-subtitle" data-letters>Brand, product and story for a finance news platform.</p>
   </section>
@@ -131,13 +139,21 @@
       <div><dt>Tradeoff</dt><dd>A much bigger product for a one-developer team, so every feature had to be simple to build.</dd></div>
     </dl>
   </article>
-  <div class="screenshot-section">
-    <div class="screenshot-row">
-      <figure class="shot reveal"><img src="../assets/finbold/alerts-sm.webp" alt="Price alerts on mobile" loading="lazy" /></figure>
-      <figure class="shot reveal"><img src="../assets/finbold/stock-sm.webp" alt="Asset page on mobile" loading="lazy" /></figure>
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/finbold/alerts-sm.webp" alt="Price alerts on mobile" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/finbold/stock-sm.webp" alt="Asset page on mobile" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
     <p class="cs-caption">Price alerts and asset pages, built for mobile first.</p>
-  </div>
+  </section>
   <article class="decision reveal">
     <p class="decision-num">03</p>
     <h2 class="decision-title">Search that answers</h2>
@@ -198,6 +214,7 @@
   <script src="../vendor/ascii-koi/pond.js"></script>
   <script src="../footer-ascii-cta.js"></script>
 <script src="../script.js"></script>
+  <script type="module" src="case-study-logo-3d.js"></script>
   <script src="case-study.js"></script>
 </body>
 </html>

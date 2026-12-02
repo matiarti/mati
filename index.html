@@ -39,8 +39,7 @@
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
 <link href="https://api.fontshare.com/v2/css?f[]=archivo@400,500,600,700,400i&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
-  <link rel="preload" as="image" href="assets/mati.webp" type="image/webp" media="(min-width: 861px)" />
-  <link rel="preload" as="image" href="assets/mati-640.webp" type="image/webp" media="(max-width: 860px)" />
+  <link rel="preload" as="image" href="assets/mati-640.webp" type="image/webp" fetchpriority="high" />
 </head>
 <body class="antialiased">
 
@@ -167,8 +166,8 @@
         </a>
       </div>
 
-      <div class="card bento-item bento-item--lg reveal" id="work-combine">
-        <a class="case-link" href="case-studies/combine.html">
+      <div class="card bento-item bento-item--lg reveal" id="work-gotherapy-app">
+        <a class="case-link" href="case-studies/gotherapy.html">
           <div class="flat-tile flat-tile--phone-centered">
             <div class="phone-mock phone-mock--slim phone-mock--light">
               <div class="phone-notch"></div>
@@ -180,16 +179,16 @@
                   loop
                   playsinline
                   preload="metadata"
-                  poster="assets/work/combine-trusted-poster.jpg"
+                  poster="assets/work/gotherapy-app-home-poster.jpg"
                   width="400"
                   height="880"
-                  aria-label="Combine mobile website, trusted by section"
+                  aria-label="GoTherapy native app, client home and therapist booking"
                 >
-                  <source src="assets/work/combine-trusted.mp4" type="video/mp4" />
+                  <source src="assets/work/gotherapy-app-home.mp4" type="video/mp4" />
                 </video>
               </div>
             </div>
-            <div class="tile-hover-label"><span>Combine</span></div>
+            <div class="tile-hover-label"><span>GoTherapy app</span></div>
           </div>
         </a>
       </div>
@@ -208,25 +207,20 @@
         </div>
         <div class="tile-hover-label"><span>LearnSignal</span></div>
       </div>
-      <a class="three-card bento-item bento-item--sm reveal" href="case-studies/certta.html" id="work-certta">
-        <div class="three-content three-content--media three-content--certta">
-          <video
-            class="nft-card-video three-content__video three-content__video--certta"
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-            poster="assets/work/certta-home-poster.jpg"
-            width="960"
-            height="660"
-            aria-label="Certta Pro home cards"
-          >
-            <source src="assets/work/certta-home.mp4" type="video/mp4" />
-          </video>
+      <div class="three-card bento-item bento-item--sm reveal" id="work-summa-brasil">
+        <div class="three-content three-content--media three-content--summa-brasil">
+          <img
+            class="three-content__media three-content__media--summa-brasil"
+            src="assets/work/summa-brasil-home.gif"
+            alt="Summa Brasil"
+            width="800"
+            height="600"
+            loading="lazy"
+            decoding="async"
+          />
         </div>
-        <div class="tile-hover-label"><span>Certta Pro</span></div>
-      </a>
+        <div class="tile-hover-label"><span>Summa Brasil</span></div>
+      </div>
       <div class="three-card bento-item bento-item--sm reveal" id="work-forkeen">
         <div class="three-content three-content--video">
           <video

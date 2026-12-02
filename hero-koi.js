@@ -1,4 +1,4 @@
-/* ASCII Koi embed — https://github.com/pursurer/ascii-koi (MIT) */
+/* ASCII Koi embed: https://github.com/pursurer/ascii-koi (MIT) */
 (() => {
   "use strict";
   const { createPond, AsciiMark } = window.AsciiKoi ?? {};

@@ -1,0 +1,31 @@
+---
+description: Portfolio copy and captions. Avoid em dashes and other AI-ish punctuation habits.
+alwaysApply: true
+---
+
+# Content guidelines
+
+## Punctuation
+
+- Do **not** use the em dash (`—`) in user-facing copy, captions, meta descriptions, or case study prose.
+- It reads as generic AI writing. Use instead:
+  - a full stop and a new sentence
+  - a colon before a list or explanation
+  - parentheses for a short aside
+  - a comma where the pause is light
+  - the middle dot separator (` · `) only where the case study template already uses it (e.g. decision options lists)
+
+## Tone
+
+- Write in first person where the site already does ("I designed…").
+- Prefer plain, specific language over stacked abstractions.
+- Keep captions short; one idea per sentence.
+
+## Scope
+
+- Applies to HTML copy under `case-studies/`, `index.html`, `about.html`, and shared partials.
+- Do not rewrite third-party text in `vendor/`.
+
+## Checks
+
+- Before shipping copy changes, search the repo for `—` outside `vendor/`.

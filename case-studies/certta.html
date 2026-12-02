@@ -29,6 +29,14 @@
 <link rel="stylesheet" href="../styles.css" />
 <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="case-study.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "../vendor/codevember-2026/third_party/three.module.js",
+    "three/addons/environments/RoomEnvironment.js": "../vendor/codevember-2026/third_party/RoomEnvironment.js"
+  }
+}
+</script>
 </head>
 <body class="antialiased">
 
@@ -92,7 +100,7 @@
   </nav>
 
   <section class="cs-hero">
-    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/Certta.svg" alt="certta logo" width="72" height="72" /></div>
+    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/png/Certta.png" alt="certta logo" width="96" height="96" /></div>
     <h1 class="cs-title">Certta Pro</h1>
     <p class="cs-subtitle" data-letters>Redesigning an identity platform on top of its own design system.</p>
   </section>
@@ -149,13 +157,21 @@
       <div><dt>Tradeoff</dt><dd>More screens to design and review, in exchange for fewer surprises in production.</dd></div>
     </dl>
   </article>
-  <div class="screenshot-section">
-    <div class="screenshot-row">
-      <figure class="shot reveal"><img src="../assets/certta/home-sm.webp" alt="Home loaded" loading="lazy" /></figure>
-      <figure class="shot reveal"><img src="../assets/certta/error-sm.webp" alt="Home with partial failure" loading="lazy" /></figure>
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/certta/home-sm.webp" alt="Home loaded" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/certta/error-sm.webp" alt="Home with partial failure" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
     <p class="cs-caption">The same home on mobile, loaded and with a partial failure.</p>
-  </div>
+  </section>
   <article class="decision reveal">
     <p class="decision-num">04</p>
     <h2 class="decision-title">Put the assistant where the problem is</h2>
@@ -166,12 +182,16 @@
       <div><dt>Tradeoff</dt><dd>Extra design work to define when the assistant answers and when it hands off to a person.</dd></div>
     </dl>
   </article>
-  <div class="screenshot-section">
-    <div class="screenshot-row screenshot-row--single">
-      <figure class="shot reveal"><img src="../assets/certta/hubby.webp" alt="Hubby assistant" loading="lazy" /></figure>
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container screenshot-layout__container--single">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/certta/hubby.webp" alt="Hubby assistant" width="528" height="1146" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
     <p class="cs-caption">Hubby hands off to support when it can't find a reliable answer.</p>
-  </div>
+  </section>
   <p class="cs-label">Outcomes</p>
   <ul class="signals">
     <li class="reveal"><span class="signal-arrow">✓</span><div><strong>One redesign across three product teams</strong><span>from foundations to screens, with same-day feedback from a daily call.</span></div></li>
@@ -218,6 +238,7 @@
   <script src="../vendor/ascii-koi/pond.js"></script>
   <script src="../footer-ascii-cta.js"></script>
 <script src="../script.js"></script>
+  <script type="module" src="case-study-logo-3d.js"></script>
   <script src="case-study.js"></script>
 </body>
 </html>

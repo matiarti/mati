@@ -29,6 +29,14 @@
 <link rel="stylesheet" href="../styles.css" />
 <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="case-study.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "../vendor/codevember-2026/third_party/three.module.js",
+    "three/addons/environments/RoomEnvironment.js": "../vendor/codevember-2026/third_party/RoomEnvironment.js"
+  }
+}
+</script>
 </head>
 <body class="antialiased">
 
@@ -92,7 +100,7 @@
   </nav>
 
   <section class="cs-hero">
-    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/Combine-2.svg" alt="combine logo" width="72" height="72" /></div>
+    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/png/Combine.png" alt="combine logo" width="96" height="96" /></div>
     <h1 class="cs-title">Combine</h1>
     <p class="cs-subtitle" data-letters>A new digital presence for LATAM hiring.</p>
   </section>
@@ -130,9 +138,9 @@
     </dl>
   </article>
   <div class="screenshot-section">
-    <div class="brand-grid">
-      <figure class="brand-cell reveal"><img src="../assets/combine/og.webp" alt="Social share image" loading="lazy" /></figure>
-      <figure class="brand-cell reveal brand-cell--contain"><img src="../assets/combine/menu-sm.webp" alt="Mobile menu" loading="lazy" /></figure>
+    <div class="brand-grid brand-grid--square">
+      <figure class="brand-cell reveal"><img src="../assets/combine/og.webp" alt="Social share image" width="768" height="768" loading="lazy" decoding="async" /></figure>
+      <figure class="brand-cell reveal"><img src="../assets/combine/menu-sm.webp" alt="Mobile menu" width="768" height="768" loading="lazy" decoding="async" /></figure>
     </div>
     <p class="cs-caption">Share image and mobile navigation.</p>
   </div>
@@ -181,6 +189,7 @@
   <script src="../vendor/ascii-koi/pond.js"></script>
   <script src="../footer-ascii-cta.js"></script>
 <script src="../script.js"></script>
+  <script type="module" src="case-study-logo-3d.js"></script>
   <script src="case-study.js"></script>
 </body>
 </html>
