@@ -235,7 +235,28 @@ let sculpture = null;
 
 camera.near = 0.1;
 camera.far = 60;
-Object.assign(controls, { enablePan: false, minDistance: 1.6, maxDistance: 4.4, minPolarAngle: Math.PI * 0.12, maxPolarAngle: Math.PI * 0.53, enableDamping: true });
+const isAboutEmbed = document.documentElement.getAttribute("data-embed") === "about";
+Object.assign(controls, {
+  enablePan: false,
+  minDistance: 1.6,
+  maxDistance: 4.4,
+  minPolarAngle: Math.PI * 0.12,
+  maxPolarAngle: Math.PI * 0.53,
+  enableDamping: true,
+  ...(isAboutEmbed ? { enableZoom: false } : {}),
+});
+if (isAboutEmbed) {
+  controls.domElement.addEventListener(
+    "wheel",
+    (event) => {
+      window.parent.postMessage(
+        { type: "about-hollow-wheel", deltaY: event.deltaY, deltaX: event.deltaX },
+        "*",
+      );
+    },
+    { passive: true },
+  );
+}
 
 // The tumble keeps the long axis (x) roughly level, so a long shape is framed by its reach about that axis, plus
 // the tilt the tumble gives it.
@@ -1215,7 +1236,11 @@ let exposureSet = null;
 let exposureBoost = 1;
 let envSet = null;
 let envScale = 1;
-showHint("Drag to orbit · scroll to zoom · the light follows the mouse · R for a new sculpture", "Drag to orbit · pinch to zoom · tap to move the light · tap {randomize} for a new sculpture");
+if (isAboutEmbed) {
+  showHint("Drag to orbit · the light follows the mouse", "Drag to orbit · tap to move the light");
+} else {
+  showHint("Drag to orbit · scroll to zoom · the light follows the mouse · R for a new sculpture", "Drag to orbit · pinch to zoom · tap to move the light · tap {randomize} for a new sculpture");
+}
 render(({ dt }) => {
   autoChange.update(dt);
   clock += dt;

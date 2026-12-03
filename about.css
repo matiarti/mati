@@ -45,26 +45,6 @@
   );
 }
 
-.about-hero-credit {
-  position: relative;
-  z-index: 2;
-  margin: 0 0 var(--space-sm);
-  align-self: flex-start;
-  font-size: 12px;
-  letter-spacing: -0.01em;
-  color: rgba(26, 26, 26, 0.62);
-  pointer-events: auto;
-}
-
-.about-hero-credit a {
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.about-hero-credit a:hover {
-  color: #0a0a0a;
-}
-
 .about-hero-text {
   position: relative;
   z-index: 2;

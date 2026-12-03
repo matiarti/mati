@@ -5,9 +5,8 @@
   "about": {
     "hero": {
       "sectionAria": "Introdução",
-      "iframeTitle": "Escultura Hollow: arraste para orbitar, role para zoom, a luz segue o ponteiro",
+      "iframeTitle": "Escultura Hollow: arraste para orbitar, a luz segue o ponteiro",
       "text": "Fora do trabalho, você me encontra prototipando ideias de produto, lançando apps pequenos ou com a família em São Paulo.",
-      "credit": "Escultura do herói · <a href=\"https://spite.github.io/codevember-2026/7/\" target=\"_blank\" rel=\"noopener noreferrer\">Hollow</a> por Jaume Sanchez",
       "backHome": "Voltar ao início"
     },
     "portraits": {
