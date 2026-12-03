@@ -100,7 +100,7 @@
   </nav>
 
   <section class="cs-hero">
-    <div class="cs-icon cs-icon--logo"><img src="../assets/logos/png/Certta.png" alt="certta logo" width="96" height="96" /></div>
+    <div class="cs-icon cs-icon--logo" data-logo-3d style="width:96px;height:96px;visibility:hidden"><img data-texture-src="../assets/logos/png/Certta.png" alt="certta logo" width="96" height="96" decoding="async" /></div>
     <h1 class="cs-title">Certta Pro</h1>
     <p class="cs-subtitle" data-letters data-i18n="content.subtitle">Redesigning an identity platform on top of its own design system.</p>
     <div class="cs-hero-actions">
@@ -120,15 +120,63 @@
   <div class="cs-description">
     <p data-i18n="content.desc.0">Certta Pro is the console businesses use to verify identities: document checks, background checks, onboarding links, face authentication and proof of life. The product had grown screen by screen, and its home was a grid of links.</p>
   </div>
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal"><img src="../assets/certta/home-lg.webp" alt="Redesigned Certta Pro home" loading="lazy" /></figure>
-    <p class="cs-caption" data-i18n="content.caption.1">The redesigned home: what is pending, what is processing, and what needs a decision.</p>
-  </div>
+
+  <section class="screenshot-layout">
+    <div class="screenshot-layout__container">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img
+            class="screenshot-layout__tall-image"
+            src="../assets/certta/home-sm.webp"
+            alt="Certta Pro home on mobile with status counts and recent queries"
+            width="528"
+            height="1146"
+            loading="lazy"
+            decoding="async"
+            data-i18n-attr="alt:content.media.homeSm.alt"
+          />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img
+            class="screenshot-layout__tall-image"
+            src="../assets/certta/consultas-sm.webp"
+            alt="Certta Pro queries list on mobile"
+            width="528"
+            height="1146"
+            loading="lazy"
+            decoding="async"
+            data-i18n-attr="alt:content.media.consultasSm.alt"
+          />
+        </div>
+      </div>
+    </div>
+    <p class="cs-caption" data-i18n="content.caption.5">The working home on mobile, and the query list operators open most often.</p>
+  </section>
+
   <div class="cs-description">
     <p data-i18n="content.desc.1">I joined as a consultant on a short, hands-on contract, working across three product teams with their PMs, designers, developers and stakeholders, with a daily call for same-day feedback.</p>
     <p data-i18n="content.desc.2">The brief: redesign the console end to end, inside the company's existing design system, Safe DS.</p>
   </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal">
+      <img
+        src="../assets/certta/home-lg.webp"
+        alt="Redesigned Certta Pro home on desktop"
+        width="1440"
+        height="1007"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.media.homeLg.alt"
+      />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.1">The redesigned home: what is pending, what is processing, and what needs a decision.</p>
+  </div>
+
   <p class="cs-label" data-i18n="meta.keyDecisions">Key decisions</p>
+
   <article class="decision reveal">
     <p class="decision-num">01</p>
     <h2 class="decision-title" data-i18n="content.decision.title.3">Extend Safe DS, don't replace it</h2>
@@ -139,6 +187,22 @@
       <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.7">Working within existing tokens and naming, in exchange for adoption without a migration.</dd></div>
     </dl>
   </article>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img
+        src="../assets/certta/safe-ds-components.webp"
+        alt="Safe DS components: home modules, tables, Hubby forms and navigation patterns"
+        width="806"
+        height="555"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.decision.media.0.alt"
+      />
+    </figure>
+    <p class="cs-caption" data-i18n="content.decision.media.0.caption">New and revamped components lived in Safe DS so squads shipped from one catalog.</p>
+  </div>
+
   <article class="decision reveal">
     <p class="decision-num">02</p>
     <h2 class="decision-title" data-i18n="content.decision.title.8">A home that answers "what needs me now?"</h2>
@@ -150,9 +214,35 @@
     </dl>
   </article>
   <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal"><img src="../assets/certta/old-home.webp" alt="Old Certta Pro home" loading="lazy" /></figure>
+    <figure class="wide-shot reveal">
+      <img
+        src="../assets/certta/old-home.webp"
+        alt="Previous Certta Pro home: six navigation cards"
+        width="1440"
+        height="900"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.media.oldHome.alt"
+      />
+    </figure>
     <p class="cs-caption" data-i18n="content.caption.2">Before: the old home, a menu of links.</p>
   </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img
+        src="../assets/certta/loading-lg.webp"
+        alt="Certta Pro home in a loading state with skeleton placeholders"
+        width="1440"
+        height="900"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.media.loadingLg.alt"
+      />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.6">Home while data is still loading: skeletons instead of blank cards.</p>
+  </div>
+
   <article class="decision reveal">
     <p class="decision-num">03</p>
     <h2 class="decision-title" data-i18n="content.decision.title.13">Design for failure, not just success</h2>
@@ -164,20 +254,68 @@
     </dl>
   </article>
   <section class="screenshot-layout">
-    <div class="screenshot-layout__container">
+    <div class="screenshot-layout__container screenshot-layout__container--trio">
       <div class="screenshot-layout__column">
         <div class="screenshot-layout__tall-tile reveal">
-          <img class="screenshot-layout__tall-image" src="../assets/certta/home-sm.webp" alt="Home loaded" width="528" height="1146" loading="lazy" decoding="async" />
+          <img
+            class="screenshot-layout__tall-image"
+            src="../assets/certta/loading-sm.webp"
+            alt="Mobile home loading state"
+            width="528"
+            height="1146"
+            loading="lazy"
+            decoding="async"
+            data-i18n-attr="alt:content.media.loadingSm.alt"
+          />
         </div>
       </div>
       <div class="screenshot-layout__column">
         <div class="screenshot-layout__tall-tile reveal">
-          <img class="screenshot-layout__tall-image" src="../assets/certta/error-sm.webp" alt="Home with partial failure" width="528" height="1146" loading="lazy" decoding="async" />
+          <img
+            class="screenshot-layout__tall-image"
+            src="../assets/certta/empty-sm.webp"
+            alt="Mobile home empty state"
+            width="528"
+            height="1146"
+            loading="lazy"
+            decoding="async"
+            data-i18n-attr="alt:content.media.emptySm.alt"
+          />
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img
+            class="screenshot-layout__tall-image"
+            src="../assets/certta/error-sm.webp"
+            alt="Mobile home with partial data failure"
+            width="528"
+            height="1146"
+            loading="lazy"
+            decoding="async"
+            data-i18n-attr="alt:content.media.errorSm.alt"
+          />
         </div>
       </div>
     </div>
-    <p class="cs-caption" data-i18n="content.caption.3">The same home on mobile, loaded and with a partial failure.</p>
+    <p class="cs-caption" data-i18n="content.caption.3">Loading, empty and partial failure on mobile: each state points to one next step.</p>
   </section>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img
+        src="../assets/certta/error-template-lg.webp"
+        alt="Certta Pro reusable error page template with recovery actions"
+        width="1440"
+        height="900"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.media.errorTemplate.alt"
+      />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.7">Reusable error templates: structured recovery paths instead of dead ends.</p>
+  </div>
+
   <article class="decision reveal">
     <p class="decision-num">04</p>
     <h2 class="decision-title" data-i18n="content.decision.title.18">Put the assistant where the problem is</h2>
@@ -188,20 +326,81 @@
       <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.19">Extra design work to define when the assistant answers and when it hands off to a person.</dd></div>
     </dl>
   </article>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img
+        src="../assets/certta/consultas-lg.webp"
+        alt="Certta Pro queries workspace with search and filters"
+        width="1440"
+        height="820"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.media.consultasLg.alt"
+      />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.8">Queries on desktop: search, filters and bulk actions in one view.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img
+        src="../assets/certta/query-ocr-lg.webp"
+        alt="Single verification detail with OCR results and risk signals"
+        width="1440"
+        height="1015"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.media.queryOcr.alt"
+      />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.9">Inside a verification: OCR results, risk signals and Hubby on the same page.</p>
+  </div>
+
   <section class="screenshot-layout">
     <div class="screenshot-layout__container screenshot-layout__container--single">
       <div class="screenshot-layout__column">
         <div class="screenshot-layout__tall-tile reveal">
-          <img class="screenshot-layout__tall-image" src="../assets/certta/hubby.webp" alt="Hubby assistant" width="528" height="1146" loading="lazy" decoding="async" />
+          <img
+            class="screenshot-layout__tall-image"
+            src="../assets/certta/hubby.webp"
+            alt="Hubby assistant handing off to human support"
+            width="528"
+            height="1146"
+            loading="lazy"
+            decoding="async"
+            data-i18n-attr="alt:content.media.hubbySm.alt"
+          />
         </div>
       </div>
     </div>
     <p class="cs-caption" data-i18n="content.caption.4">Hubby hands off to support when it can't find a reliable answer.</p>
   </section>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img
+        src="../assets/certta/hubby-lg.webp"
+        alt="Hubby chat open beside the Certta Pro console on desktop"
+        width="1440"
+        height="818"
+        loading="lazy"
+        decoding="async"
+        data-i18n-attr="alt:content.media.hubbyLg.alt"
+      />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.10">Hubby on desktop: chat beside the console, not in a separate tab.</p>
+  </div>
+
+  <p class="cs-label">Design system</p>
+  <div class="cs-description">
+    <p data-i18n="content.desc.3">The Figma file and Safe DS stayed the source of truth: tokens, component specs and page templates shipped together so three squads could review the same states before code.</p>
+  </div>
+
   <p class="cs-label">Outcomes</p>
   <ul class="signals">
-    <li class="reveal"><span class="signal-arrow">✓</span><div><strong>One redesign across three product teams</strong><span>from foundations to screens, with same-day feedback from a daily call.</span></div></li>
-    <li class="reveal"><span class="signal-arrow">↑</span><div><strong>A stronger Safe DS</strong><span>with new and revamped components every team can build on.</span></div></li>
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.outcome.0.title">One redesign across three product teams</strong><span data-i18n="content.outcome.0.body">from foundations to screens, with same-day feedback from a daily call.</span></div></li>
+    <li class="reveal"><span class="signal-arrow">↑</span><div><strong data-i18n="content.outcome.1.title">A stronger Safe DS</strong><span data-i18n="content.outcome.1.body">with new and revamped components every team can build on.</span></div></li>
+    <li class="reveal"><span class="signal-arrow">→</span><div><strong data-i18n="content.outcome.2.title">Page templates for every failure mode</strong><span data-i18n="content.outcome.2.body">so loading, permission and outage states read as part of one product, not one-off fixes.</span></div></li>
   </ul>
   <a class="next-case reveal" href="/case-studies/pixelroads">
     <span class="next-case-label">Next case</span>

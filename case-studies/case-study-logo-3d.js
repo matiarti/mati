@@ -13,11 +13,10 @@ const DPR_CAP = 1.5;
 const REST_VIEW_PADDING = 1.0;
 const ROTATION_HEADROOM = 1.06;
 const ROTATION_SAMPLE = { x: 0.65, y: 1.0 };
-const MAX_REST_SCALE = 1.1;
+const MAX_REST_SCALE = 1;
 const TEX_SIZE = 512;
 const DEFAULT_ALBEDO_SATURATION = 1;
 const DEFAULT_ALBEDO_CONTRAST = 0.8;
-const REVEAL_MS = 520;
 const timer = new THREE.Timer();
 timer.connect(document);
 
@@ -82,7 +81,7 @@ function fitIconToCamera(camera, pivot, mesh, baseRotation) {
   }
 
   pivot.scale.setScalar(scale);
-  pivot.rotation.set(0, 0, 0);
+  pivot.rotation.set(baseRotation.x, baseRotation.y, 0);
 
   camera.position.set(0, 0, dist);
   camera.near = 0.1;
@@ -176,44 +175,45 @@ function enhanceAlbedo(ctx, width, height, saturation, contrast) {
   ctx.putImageData(imageData, 0, 0);
 }
 
-function finalizeIconReveal(iconRoot, img, stage, reducedMotion) {
-  const cleanup = () => {
-    img.remove();
-    iconRoot.classList.remove('cs-icon--logo-3d-pending', 'cs-icon--logo-3d-ready');
-    iconRoot.classList.add('cs-icon--logo-3d');
-  };
-
-  if (reducedMotion) {
-    cleanup();
-    return;
-  }
-
-  let done = false;
-  const finish = () => {
-    if (done) return;
-    done = true;
-    cleanup();
-  };
-
-  stage.addEventListener(
-    'transitionend',
-    (e) => {
-      if (e.target !== stage || e.propertyName !== 'opacity') return;
-      finish();
-    },
-    { once: true },
-  );
-  window.setTimeout(finish, REVEAL_MS + 80);
+function ensureTextureSrc(img) {
+  const dataSrc = img.dataset.textureSrc;
+  if (dataSrc && !img.getAttribute('src')) img.src = dataSrc;
+  return img.currentSrc || img.src || dataSrc || '';
 }
 
-function revealLogo3d(iconRoot, img, stage, renderer, scene, camera, reducedMotion) {
-  const paint = () => renderer.render(scene, camera);
-  paint();
-  requestAnimationFrame(() => {
-    paint();
-    iconRoot.classList.add('cs-icon--logo-3d-ready');
-    finalizeIconReveal(iconRoot, img, stage, reducedMotion);
-  });
+function nextFrame() {
+  return new Promise((resolve) => requestAnimationFrame(resolve));
+}
+
+async function warmLogoRenderer(renderer, scene, camera) {
+  renderer.render(scene, camera);
+  await nextFrame();
+  renderer.render(scene, camera);
+  await nextFrame();
+  renderer.render(scene, camera);
+  if (typeof renderer.compileAsync === 'function') {
+    await renderer.compileAsync(scene, camera);
+    renderer.render(scene, camera);
+  }
+}
+
+function settleLogoRoot(iconRoot, img, onSettled) {
+  img.remove();
+  iconRoot.classList.remove('cs-icon--logo-3d-pending', 'cs-icon--logo-3d-loading');
+  iconRoot.classList.add('cs-icon--logo-3d');
+  onSettled?.();
+}
+
+function markLogoVisible(iconRoot) {
+  iconRoot.style.removeProperty('visibility');
+}
+
+async function revealLogo3d(iconRoot, img, stage, renderer, scene, camera, onSettled) {
+  await warmLogoRenderer(renderer, scene, camera);
+  iconRoot.classList.remove('cs-icon--logo-3d-loading');
+  markLogoVisible(iconRoot);
+  iconRoot.classList.add('cs-icon--logo-3d-ready');
+  settleLogoRoot(iconRoot, img, onSettled);
 }
 
 function textureFromImage(image, tune = {}) {
@@ -289,15 +289,23 @@ function createStudioEnvironment(renderer, scene) {
   return env;
 }
 
+function waitForLazyImage(img) {
+  ensureTextureSrc(img);
+  if (img.complete && img.naturalWidth > 0) return decodeImage(img);
+  return new Promise((resolve, reject) => {
+    img.addEventListener('load', () => decodeImage(img).then(resolve, resolve), { once: true });
+    img.addEventListener('error', reject, { once: true });
+  });
+}
+
 async function initLogo3d(iconRoot, img) {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const label = img.getAttribute('alt') || 'Project logo';
   const preset = iconRoot.dataset.iconPreset || 'ceramic';
 
-  await decodeImage(img);
+  iconRoot.classList.add('cs-icon--logo-3d-pending', 'cs-icon--logo-3d-loading');
 
-  img.classList.add('cs-icon-3d__fallback');
-  iconRoot.classList.add('cs-icon--logo-3d-pending');
+  await waitForLazyImage(img);
 
   const stage = document.createElement('div');
   stage.className = 'cs-icon-3d__stage';
@@ -305,7 +313,6 @@ async function initLogo3d(iconRoot, img) {
   const canvas = document.createElement('canvas');
   canvas.className = 'cs-icon-3d__canvas';
   stage.appendChild(canvas);
-  iconRoot.appendChild(stage);
 
   let texture;
   let sampledEdge;
@@ -314,8 +321,14 @@ async function initLogo3d(iconRoot, img) {
   } catch (err) {
     console.warn('[case-study-logo-3d] logo load failed', err);
     stage.remove();
-    iconRoot.classList.remove('cs-icon--logo-3d-pending');
-    img.classList.remove('cs-icon-3d__fallback');
+    iconRoot.classList.remove(
+      'cs-icon--logo-3d-pending',
+      'cs-icon--logo-3d-loading',
+      'cs-icon--logo-3d-ready',
+    );
+    ensureTextureSrc(img);
+    markLogoVisible(iconRoot);
+    iconRoot.classList.add('cs-icon--logo-3d-failed');
     return;
   }
 
@@ -350,8 +363,11 @@ async function initLogo3d(iconRoot, img) {
     antialias: true,
     powerPreference: 'high-performance',
   });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, DPR_CAP));
-  renderer.setSize(CANVAS_SIZE, CANVAS_SIZE, false);
+  const pixelRatio = Math.min(window.devicePixelRatio || 1, DPR_CAP);
+  renderer.setPixelRatio(pixelRatio);
+  renderer.setSize(CANVAS_SIZE, CANVAS_SIZE, true);
+  canvas.style.width = `${CANVAS_SIZE}px`;
+  canvas.style.height = `${CANVAS_SIZE}px`;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 0.9;
@@ -360,7 +376,6 @@ async function initLogo3d(iconRoot, img) {
   const env = createStudioEnvironment(renderer, scene);
 
   const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 20);
-  fitIconToCamera(camera, pivot, mesh, INITIAL_ROTATION);
 
   scene.add(new THREE.AmbientLight(0xffffff, 0.55));
   const key = new THREE.DirectionalLight(0xffffff, 1.65);
@@ -383,7 +398,10 @@ async function initLogo3d(iconRoot, img) {
     pivot.rotation.set(rotation.x, rotation.y, 0);
   };
   applyRotation();
-  revealLogo3d(iconRoot, img, stage, renderer, scene, camera, reducedMotion);
+  fitIconToCamera(camera, pivot, mesh, INITIAL_ROTATION);
+  applyRotation();
+
+  iconRoot.appendChild(stage);
 
   const onPointerDown = (e) => {
     if (reducedMotion) return;
@@ -460,14 +478,25 @@ async function initLogo3d(iconRoot, img) {
     else stop();
   });
 
-  start();
+  await revealLogo3d(iconRoot, img, stage, renderer, scene, camera, () => {
+    start();
+  });
 }
 
 function boot() {
-  if (!canUseWebGL()) return;
-  const iconRoot = document.querySelector('.cs-icon--logo');
+  const iconRoot = document.querySelector('.cs-icon--logo[data-logo-3d]');
   const img = iconRoot?.querySelector('img');
   if (!iconRoot || !img) return;
+
+  if (!canUseWebGL()) {
+    ensureTextureSrc(img);
+    markLogoVisible(iconRoot);
+    iconRoot.classList.add('cs-icon--logo-3d-failed');
+    return;
+  }
+
+  if (!img.decoding) img.decoding = 'async';
+
   initLogo3d(iconRoot, img).catch((err) => console.warn('[case-study-logo-3d]', err));
 }
 

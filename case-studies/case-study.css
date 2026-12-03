@@ -1,3 +1,20 @@
+/* 3D hero logos: 96px layout slot; stay hidden until WebGL is ready */
+.cs-icon--logo[data-logo-3d] {
+  --logo-display-size: 96px;
+  --logo-stage-bleed: 14px;
+  width: 96px;
+  height: 96px;
+  visibility: hidden;
+  box-shadow: none;
+}
+
+.cs-icon--logo[data-logo-3d]:not(.cs-icon--logo-3d-failed) > img {
+  position: absolute;
+  width: 0;
+  height: 0;
+  visibility: hidden;
+}
+
 /* ---------- Hero ---------- */
 
 .cs-hero {
@@ -1018,93 +1035,86 @@ figure.brand-cell { margin: 0; overflow: hidden; }
 /* ---------- Project logos ---------- */
 .cs-icon--logo {
   animation: none;
-  width: 96px;
-  height: 96px;
+  --logo-display-size: 96px;
+  --logo-stage-size: var(--logo-display-size);
+  width: var(--logo-stage-size);
+  height: var(--logo-stage-size);
   border-radius: 22px;
   background: none;
   overflow: visible;
   display: grid;
   place-items: center;
-  --logo-fallback-scale: 0.92;
+  --logo-raster-scale: 0.92;
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.06),
     0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
-.cs-icon--logo img,
-.cs-icon--logo .cs-icon-3d__fallback {
-  width: calc(100% * var(--logo-fallback-scale));
-  height: calc(100% * var(--logo-fallback-scale));
-  display: block;
-}
-
-.cs-icon--logo.cs-icon--logo-3d-pending {
-  position: relative;
-  overflow: visible;
-}
-
-.cs-icon--logo-3d-pending .cs-icon-3d__stage {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 124px;
-  height: 124px;
-  transform: translate(-50%, -50%);
-  opacity: 0;
-  pointer-events: none;
-  filter: none;
-  transition: opacity 0.52s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.cs-icon--logo-3d-pending .cs-icon-3d__fallback,
-.cs-icon--logo-3d-pending > img {
-  transition: opacity 0.48s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.cs-icon--logo-3d-pending.cs-icon--logo-3d-ready .cs-icon-3d__stage {
-  opacity: 1;
-  pointer-events: auto;
-  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.11));
-}
-
-.cs-icon--logo-3d-pending.cs-icon--logo-3d-ready .cs-icon-3d__fallback,
-.cs-icon--logo-3d-pending.cs-icon--logo-3d-ready > img {
-  opacity: 0;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cs-icon--logo-3d-pending .cs-icon-3d__stage,
-  .cs-icon--logo-3d-pending .cs-icon-3d__fallback,
-  .cs-icon--logo-3d-pending > img {
-    transition: none;
-  }
-}
-
-.cs-icon--logo.cs-icon--logo-3d {
+.cs-icon--logo[data-logo-3d] {
   position: relative;
   border-radius: 0;
-  overflow: visible;
-  background: transparent;
   box-shadow: none;
 }
 
+.cs-icon--logo[data-logo-3d].cs-icon--logo-3d-ready,
+.cs-icon--logo[data-logo-3d].cs-icon--logo-3d,
+.cs-icon--logo[data-logo-3d].cs-icon--logo-3d-failed {
+  visibility: visible;
+}
+
+.cs-icon--logo[data-logo-3d].cs-icon--logo-3d-failed {
+  --logo-stage-size: var(--logo-display-size);
+  border-radius: 22px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.06),
+    0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.cs-icon--logo img {
+  width: calc(var(--logo-display-size) * var(--logo-raster-scale));
+  height: calc(var(--logo-display-size) * var(--logo-raster-scale));
+  display: block;
+}
+
+.cs-icon--logo[data-logo-3d]:not(.cs-icon--logo-3d-failed) > img {
+  position: absolute;
+  width: 0;
+  height: 0;
+  visibility: hidden;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cs-icon--logo-3d-pending .cs-icon-3d__stage,
 .cs-icon--logo-3d .cs-icon-3d__stage {
-  width: 124px;
-  height: 124px;
   position: absolute;
   left: 50%;
   top: 50%;
+  width: calc(var(--logo-display-size) + var(--logo-stage-bleed) * 2);
+  height: calc(var(--logo-display-size) + var(--logo-stage-bleed) * 2);
   transform: translate(-50%, -50%);
   overflow: visible;
+  visibility: hidden;
+  pointer-events: none;
   filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.11));
+}
+
+.cs-icon--logo-3d-pending.cs-icon--logo-3d-ready .cs-icon-3d__stage,
+.cs-icon--logo-3d .cs-icon-3d__stage {
+  visibility: visible;
   pointer-events: auto;
+}
+
+.cs-icon--logo.cs-icon--logo-3d {
+  overflow: visible;
+  background: transparent;
 }
 
 .cs-icon--logo-3d .cs-icon-3d__canvas {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: calc(var(--logo-display-size) + var(--logo-stage-bleed) * 2);
+  height: calc(var(--logo-display-size) + var(--logo-stage-bleed) * 2);
   cursor: grab;
   touch-action: none;
   user-select: none;
@@ -1116,13 +1126,10 @@ figure.brand-cell { margin: 0; overflow: hidden; }
   cursor: grabbing;
 }
 
-[data-theme='dark'] .cs-icon--logo:not(.cs-icon--logo-3d):not(.cs-icon--logo-3d-pending) {
+[data-theme='dark'] .cs-icon--logo:not([data-logo-3d]),
+[data-theme='dark'] .cs-icon--logo[data-logo-3d].cs-icon--logo-3d-failed {
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.35),
     0 8px 28px rgba(0, 0, 0, 0.45);
 }
 
-[data-theme='dark'] .cs-icon--logo.cs-icon--logo-3d,
-[data-theme='dark'] .cs-icon--logo.cs-icon--logo-3d-pending {
-  box-shadow: none;
-}
