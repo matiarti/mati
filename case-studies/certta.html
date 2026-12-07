@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script src="../prefs.js"></script>
 <title>Certta Pro | Case Study | Matheus Martins</title>
-<meta name="description" content="Redesigning Certta Pro, an identity verification console, inside its existing design system." />
+<meta name="description" content="A new visual layer for Certta Pro, an identity verification console: audit, key screens and a design system delta." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://matheusmartins.com/case-studies/certta" />
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
@@ -14,12 +14,12 @@
 <meta property="og:site_name" content="Matheus Martins" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:title" content="Certta Pro | Case Study | Matheus Martins" />
-<meta property="og:description" content="Redesigning Certta Pro, an identity verification console, inside its existing design system." />
+<meta property="og:description" content="A new visual layer for Certta Pro, an identity verification console: audit, key screens and a design system delta." />
 <meta property="og:url" content="https://matheusmartins.com/case-studies/certta" />
 <meta property="og:image" content="https://matheusmartins.com/assets/mati.webp" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Certta Pro | Case Study | Matheus Martins" />
-<meta name="twitter:description" content="Redesigning Certta Pro, an identity verification console, inside its existing design system." />
+<meta name="twitter:description" content="A new visual layer for Certta Pro, an identity verification console: audit, key screens and a design system delta." />
 <meta name="twitter:image" content="https://matheusmartins.com/assets/mati.webp" />
 <link rel="apple-touch-icon" href="../assets/logo-light.png" />
 
@@ -102,7 +102,7 @@
   <section class="cs-hero">
     <div class="cs-icon cs-icon--logo" data-logo-3d style="width:96px;height:96px;visibility:hidden"><img data-texture-src="../assets/logos/png/Certta.png" alt="certta logo" width="96" height="96" decoding="async" /></div>
     <h1 class="cs-title">Certta Pro</h1>
-    <p class="cs-subtitle" data-letters data-i18n="content.subtitle">Redesigning an identity platform on top of its own design system.</p>
+    <p class="cs-subtitle" data-letters data-i18n="content.subtitle">A new visual layer for an identity platform, built on its own design system.</p>
     <div class="cs-hero-actions">
       <a class="cs-site-link" href="https://www.certta.ai/" target="_blank" rel="noopener noreferrer">
         <span data-i18n="meta.visitWebsite">Visit website</span>
@@ -111,296 +111,494 @@
     </div>
   </section>
   <dl class="cs-meta">
-    <div><dt data-i18n="meta.labels.role">Role</dt><dd data-i18n="content.meta.role">Product Designer, Consultant</dd></div>
+    <div><dt data-i18n="meta.labels.role">Role</dt><dd data-i18n="content.meta.role">Product Design Consultant</dd></div>
     <div><dt data-i18n="meta.labels.timeline">Timeline</dt><dd data-i18n="content.meta.timeline">Sep – Nov 2026</dd></div>
     <div><dt>Teams</dt><dd data-i18n="content.meta.teams">3 squads of 4–6 people</dd></div>
     <div><dt>Worked with</dt><dd data-i18n="content.meta.worked with">PMs, designers, devs, stakeholders</dd></div>
-    <div><dt data-i18n="meta.labels.scope">Scope</dt><dd data-i18n="content.meta.scope">Redesign · Design system</dd></div>
+    <div><dt data-i18n="meta.labels.scope">Scope</dt><dd data-i18n="content.meta.scope">Audit · Visual redesign · Design system</dd></div>
   </dl>
+
   <div class="cs-description">
-    <p data-i18n="content.desc.0">Certta Pro is the console businesses use to verify identities: document checks, background checks, onboarding links, face authentication and proof of life. The product had grown screen by screen, and its home was a grid of links.</p>
+
+    <p data-i18n="content.intro.0">Certta Pro is the console businesses use to verify identities: document checks, background checks, onboarding links, face authentication and proof of life. It grew area by area, never as a system. Navigation, header and layout repeated on almost every page, but each area had solved the same problem its own way.</p>
+
   </div>
 
   <section class="screenshot-layout">
+
     <div class="screenshot-layout__container">
+
       <div class="screenshot-layout__column">
         <div class="screenshot-layout__tall-tile reveal">
-          <img
+          <video
             class="screenshot-layout__tall-image"
-            src="../assets/certta/home-sm.webp"
-            alt="Certta Pro home on mobile with status counts and recent queries"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="../assets/certta/home-sm-poster.webp"
             width="528"
             height="1146"
-            loading="lazy"
-            decoding="async"
-            data-i18n-attr="alt:content.media.homeSm.alt"
-          />
+            data-i18n-attr="aria-label:content.media.homeSm.alt"
+          >
+            <source src="../assets/certta/home-sm.mp4" type="video/mp4" />
+          </video>
         </div>
       </div>
+
       <div class="screenshot-layout__column">
         <div class="screenshot-layout__tall-tile reveal">
-          <img
+          <video
             class="screenshot-layout__tall-image"
-            src="../assets/certta/consultas-sm.webp"
-            alt="Certta Pro queries list on mobile"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="../assets/certta/consultas-sm-poster.webp"
             width="528"
             height="1146"
-            loading="lazy"
-            decoding="async"
-            data-i18n-attr="alt:content.media.consultasSm.alt"
-          />
+            data-i18n-attr="aria-label:content.media.consultasSm.alt"
+          >
+            <source src="../assets/certta/consultas-sm.mp4" type="video/mp4" />
+          </video>
         </div>
       </div>
+
     </div>
-    <p class="cs-caption" data-i18n="content.caption.5">The working home on mobile, and the query list operators open most often.</p>
+
+    <p class="cs-caption" data-i18n="content.caption.hero">The redesigned home and query list: same product, one visual language across desktop and mobile.</p>
+
   </section>
 
+  <p class="cs-label" data-i18n="content.label.brief">The brief</p>
+
   <div class="cs-description">
-    <p data-i18n="content.desc.1">I joined as a consultant on a short, hands-on contract, working across three product teams with their PMs, designers, developers and stakeholders, with a daily call for same-day feedback.</p>
-    <p data-i18n="content.desc.2">The brief: redesign the console end to end, inside the company's existing design system, Safe DS.</p>
+
+    <p data-i18n="content.brief.0">I joined through my studio, Forkeen, on a short, hands-on contract, working across three product squads with their PMs, designers, developers and stakeholders, and a daily call for same-day feedback.</p>
+
+    <p data-i18n="content.brief.1">The scope was deliberately narrow: a new visual layer. No business rules changed, no flow steps removed, no new features. The redesign updates how the product presents itself, not what it does.</p>
+
+  </div>
+
+  <div class="hats">
+
+    <div class="hat reveal"><strong data-i18n="content.phase.0.title">01 · Research &amp; audit</strong><span data-i18n="content.phase.0.body">Product audit, visual inventory, WCAG check and market benchmark.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.phase.1.title">02 · Key screens</strong><span data-i18n="content.phase.1.body">UI and UX experiments on the screens that carry the operation.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.phase.2.title">03 · Design system</strong><span data-i18n="content.phase.2.body">Redirected: a delta on top of Safe DS instead of a new library.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.phase.3.title">04 · Consolidation</strong><span data-i18n="content.phase.3.body">Roll the new layer out to every page, with metrics instrumented first.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.phase.4.title">05 · Front-end</strong><span data-i18n="content.phase.4.body">Implementation with the squads, on the same tokens and components.</span></div>
+
   </div>
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot reveal">
-      <img
-        src="../assets/certta/home-lg.webp"
-        alt="Redesigned Certta Pro home on desktop"
-        width="1440"
-        height="1007"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.media.homeLg.alt"
-      />
+      <img src="../assets/certta/old-home.webp" alt="Previous Certta Pro home: six navigation cards" width="1440" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.oldHome.alt" />
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.1">The redesigned home: what is pending, what is processing, and what needs a decision.</p>
+    <p class="cs-caption" data-i18n="content.caption.oldHome">Where we started: a home made of six identical link cards.</p>
   </div>
 
-  <p class="cs-label" data-i18n="meta.keyDecisions">Key decisions</p>
+  <p class="cs-label" data-i18n="content.label.research">Phase 1 · What we investigated</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.research.0">Four lines of investigation, one map: a product audit of Home, Chatbot, Help Center, Accounts, Users and the whole Query Models flow; an inventory of every button, input, card, table and badge with its variants; a WCAG AA check on contrast, focus, touch targets and states; and a benchmark of Unico, IDwall, Serasa Experian and Veriff.</p>
+
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img src="../assets/certta/audit-inventory.webp" alt="Visual inventory of Certta Pro UI components and their variants across product areas" width="1617" height="922" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.auditInventory.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.audit">The visual inventory: the same component with four different treatments across areas.</p>
+  </div>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.diagnosis.intro">The audit came down to five findings, each with a cost the user was paying:</p>
+
+  </div>
+
+  <ul class="signals">
+
+    <li class="reveal"><span class="signal-arrow">01</span><div><strong data-i18n="content.finding.0.title">The shell changed from area to area</strong><span data-i18n="content.finding.0.body">Header, navigation and breadcrumb designed per section. Cost: reorienting on every screen change.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">02</span><div><strong data-i18n="content.finding.1.title">Color without a job</strong><span data-i18n="content.finding.1.body">Chrome blue competed with action blue, and status was small text. Cost: what's clickable looked like a warning.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">03</span><div><strong data-i18n="content.finding.2.title">Everything had the same weight</strong><span data-i18n="content.finding.2.body">Grids of identical items with no grouping or reading anchor. Cost: reading everything to find one thing.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">04</span><div><strong data-i18n="content.finding.3.title">Flows didn't show where you were</strong><span data-i18n="content.finding.3.body">Nine creation screens without a stepper or a summary of past choices. Cost: reviewing from the start before confirming.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">05</span><div><strong data-i18n="content.finding.4.title">Exceptions were never designed</strong><span data-i18n="content.finding.4.body">Empty, error, loading and in-review handled case by case. Cost: it's where operations spend most of their time.</span></div></li>
+
+  </ul>
+
+  <p class="cs-label" data-i18n="content.label.thesis">The thesis</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.thesis.0">UI isn't finishing. It's the price of every decision.</p>
+
+    <p data-i18n="content.thesis.1">A visual redesign is not a new skin. Every interface choice turns into time, errors or doubt on the other side of the screen, so I anchored the work on four principles.</p>
+
+  </div>
+
+  <div class="hats">
+
+    <div class="hat reveal"><strong data-i18n="content.principle.0.title">Hierarchy</strong><span data-i18n="content.principle.0.body">When it fails, people scan the whole screen before finding the task.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.principle.1.title">Grouping</strong><span data-i18n="content.principle.1.body">Fifteen loose items are fifteen decisions. Three families are three.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.principle.2.title">Consistency</strong><span data-i18n="content.principle.2.body">When every section has its own pattern, nothing learned transfers.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.principle.3.title">Feedback &amp; state</strong><span data-i18n="content.principle.3.body">Without visible progress, selection and status, confirmation happens outside the product.</span></div>
+
+  </div>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.visual.0">Certta's brand was already modern; the product didn't speak the same language. The new layer uses the brand's navy for chrome so the frame steps back and the data steps forward. Green is only for action and success, amber and red only for status. Every screen gets three reading levels (what, how much, the detail), one radius, one shadow and one spacing scale, on desktop and mobile alike.</p>
+
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img src="../assets/certta/visual-language.svg" alt="Before and after the Certta Pro visual language, with color roles defined" width="1267" height="768" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.visualLanguage.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.visual">Before and after the visual language, with a single role for each color.</p>
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.decisions">Phase 2 · Key decisions</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.decisions.intro">Auth, app shell, home, query models, onboarding and support were designed as one system, desktop and mobile in the same pass. I prioritized the opportunities with high impact, contained effort, and no change to business rules.</p>
+
+  </div>
 
   <article class="decision reveal">
     <p class="decision-num">01</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.3">Extend Safe DS, don't replace it</h2>
+    <h2 class="decision-title" data-i18n="content.decision.shell.title">One shell, and color with a job</h2>
     <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.4">The redesign needed components Safe DS didn't have, and some it had no longer fit.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.5">Build a new system for the redesign · Revamp and extend the one teams already use</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.6">I revamped existing components and built the missing ones inside Safe DS, so every team could keep shipping on one system. This was the hardest part of the project.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.7">Working within existing tokens and naming, in exchange for adoption without a migration.</dd></div>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.shell.problem">Every area had its own header, navigation and breadcrumb, and the same blue meant frame, link and action.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.shell.options">Polish each area separately · Unify the shell and give every color one role</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.shell.call">A single app shell with the same navigation, header, breadcrumb and density everywhere, in brand navy. Green only for action and success, amber and red only for status.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.shell.tradeoff">Some areas lost custom touches their teams were used to, in exchange for skills that transfer between screens.</dd></div>
     </dl>
   </article>
-
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <img
-        src="../assets/certta/safe-ds-components.webp"
-        alt="Safe DS components: home modules, tables, Hubby forms and navigation patterns"
-        width="806"
-        height="555"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.decision.media.0.alt"
-      />
-    </figure>
-    <p class="cs-caption" data-i18n="content.decision.media.0.caption">New and revamped components lived in Safe DS so squads shipped from one catalog.</p>
-  </div>
 
   <article class="decision reveal">
     <p class="decision-num">02</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.8">A home that answers "what needs me now?"</h2>
+    <h2 class="decision-title" data-i18n="content.decision.home.title">A home that answers "what needs me now?"</h2>
     <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.8">The old home was a menu: six cards linking to other pages, with no information of its own.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.9">Refresh the visuals · Rethink what the home is for</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.10">A working dashboard: verification counts by status, recent queries, the most-used actions and product news, with "New verification" always one click away.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.11">A heavier first screen that depends on live data, which made states critical (next decision).</dd></div>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.home.problem">The old home was a menu: identical cards linking to other pages, with no information of its own.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.home.options">Refresh the visuals · Rethink what the home is for</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.home.call">A working dashboard where urgency has visual weight: "Awaiting review" gets an amber fill and border, so priority doesn't depend on reading the label. Shortcuts adapt to each user's most-used actions, and product news moved from email into the home, answering a recurring complaint.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.home.tradeoff">A heavier first screen that depends on live data, which made loading, empty and error states critical.</dd></div>
     </dl>
   </article>
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal">
-      <img
-        src="../assets/certta/old-home.webp"
-        alt="Previous Certta Pro home: six navigation cards"
-        width="1440"
-        height="900"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.media.oldHome.alt"
-      />
-    </figure>
-    <p class="cs-caption" data-i18n="content.caption.2">Before: the old home, a menu of links.</p>
-  </div>
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot wide-shot--desktop reveal">
-      <img
-        src="../assets/certta/loading-lg.webp"
-        alt="Certta Pro home in a loading state with skeleton placeholders"
-        width="1440"
-        height="900"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.media.loadingLg.alt"
-      />
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/certta/home-before-after-poster.webp"
+        width="2608"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.homeBA.alt"
+      >
+        <source src="../assets/certta/home-before-after.mp4" type="video/mp4" />
+      </video>
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.6">Home while data is still loading: skeletons instead of blank cards.</p>
+    <p class="cs-caption" data-i18n="content.caption.homeBA">Before and after: one section carries the urgency; the rest is context and status.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal">
+      <img src="../assets/certta/home-lg.webp" alt="Redesigned Certta Pro home on desktop" width="1440" height="1007" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.homeLg.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.homeLg">The new home: what is pending, what is processing, and what needs a decision.</p>
   </div>
 
   <article class="decision reveal">
     <p class="decision-num">03</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.13">Design for failure, not just success</h2>
+    <h2 class="decision-title" data-i18n="content.decision.flow.title">Same steps, less time to finish</h2>
     <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.12">A data-heavy console fails in many ways: slow sources, partial outages, missing permissions.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.13">Handle errors case by case in dev · Design every state up front</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.14">Loading, empty, partial failure, limited access, no permission, unstable services and 404, all turned into reusable page templates.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.15">More screens to design and review, in exchange for fewer surprises in production.</dd></div>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.flow.problem">Creating a query model took nine screens with no stepper: a dense table, a grid of fifteen services, a tree of checkboxes with a paragraph per row, rules hidden on an almost empty page, and a success screen with no next step.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.flow.options">Merge and cut steps · Keep every step and lower what each screen asks of the user</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.flow.call">No step was cut and no feature added. Services are grouped into three families with a selection counter and a running subtotal per record. Sources became a navigable list with sections on the left, one row per item and price in a fixed column. Rules sit in named blocks, the summary is in columns, and "Step 2 of 5" shows where you are. Success offers link, manual and API in one place.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.flow.tradeoff">Deliberately leaving the flow's structure alone, so all gains come from hierarchy, grouping and feedback rather than product changes.</dd></div>
     </dl>
   </article>
-  <section class="screenshot-layout">
-    <div class="screenshot-layout__container screenshot-layout__container--trio">
-      <div class="screenshot-layout__column">
-        <div class="screenshot-layout__tall-tile reveal">
-          <img
-            class="screenshot-layout__tall-image"
-            src="../assets/certta/loading-sm.webp"
-            alt="Mobile home loading state"
-            width="528"
-            height="1146"
-            loading="lazy"
-            decoding="async"
-            data-i18n-attr="alt:content.media.loadingSm.alt"
-          />
-        </div>
-      </div>
-      <div class="screenshot-layout__column">
-        <div class="screenshot-layout__tall-tile reveal">
-          <img
-            class="screenshot-layout__tall-image"
-            src="../assets/certta/empty-sm.webp"
-            alt="Mobile home empty state"
-            width="528"
-            height="1146"
-            loading="lazy"
-            decoding="async"
-            data-i18n-attr="alt:content.media.emptySm.alt"
-          />
-        </div>
-      </div>
-      <div class="screenshot-layout__column">
-        <div class="screenshot-layout__tall-tile reveal">
-          <img
-            class="screenshot-layout__tall-image"
-            src="../assets/certta/error-sm.webp"
-            alt="Mobile home with partial data failure"
-            width="528"
-            height="1146"
-            loading="lazy"
-            decoding="async"
-            data-i18n-attr="alt:content.media.errorSm.alt"
-          />
-        </div>
-      </div>
-    </div>
-    <p class="cs-caption" data-i18n="content.caption.3">Loading, empty and partial failure on mobile: each state points to one next step.</p>
-  </section>
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot wide-shot--desktop reveal">
-      <img
-        src="../assets/certta/error-template-lg.webp"
-        alt="Certta Pro reusable error page template with recovery actions"
-        width="1440"
-        height="900"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.media.errorTemplate.alt"
-      />
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/certta/query-flow-before-after-poster.webp"
+        width="2608"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.flowBA.alt"
+      >
+        <source src="../assets/certta/query-flow-before-after.mp4" type="video/mp4" />
+      </video>
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.7">Reusable error templates: structured recovery paths instead of dead ends.</p>
+    <p class="cs-caption" data-i18n="content.caption.flowBA">The whole query model flow, before and after: seven screens, the same order.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/certta/services-before-after-poster.webp"
+        width="2608"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.servicesBA.alt"
+      >
+        <source src="../assets/certta/services-before-after.mp4" type="video/mp4" />
+      </video>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.services">Fifteen decisions become three: services grouped by family, with a counter and subtotal always visible.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/certta/sources-before-after-poster.webp"
+        width="2608"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.sourcesBA.alt"
+      >
+        <source src="../assets/certta/sources-before-after.mp4" type="video/mp4" />
+      </video>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.sources">The heaviest screen in the flow became a navigable list: one row, one item, price on the right.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img src="../assets/certta/consultas-lg.webp" alt="Certta Pro queries workspace with search and filters" width="1440" height="820" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.consultasLg.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.consultasLg">Queries on desktop: status with color and shape, actions within reach.</p>
   </div>
 
   <article class="decision reveal">
     <p class="decision-num">04</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.18">Put the assistant where the problem is</h2>
+    <h2 class="decision-title" data-i18n="content.decision.auth.title">A login that already shows value</h2>
     <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.16">Users hit integration errors and had to leave the console to understand them.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.17">A separate help center · An assistant in context</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.18">Hubby, an AI assistant that summarizes what went wrong on a query and suggests the next action, with a hand-off to human support when it isn't sure.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.19">Extra design work to define when the assistant answers and when it hands off to a person.</dd></div>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.auth.problem">The login was a generic form: gray primary button, a bordered "forgot password" link, and decorative space that said nothing.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.auth.options">Restyle the form · Use the whole screen to position the brand</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.auth.call">One solid green primary, with the secondary back to a link. The visual space now introduces the solutions in the Certta ecosystem, and Hubby, the AI assistant, is reachable before signing in.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.auth.tradeoff">More content to maintain on a screen nobody owned before.</dd></div>
     </dl>
   </article>
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <img
-        src="../assets/certta/consultas-lg.webp"
-        alt="Certta Pro queries workspace with search and filters"
-        width="1440"
-        height="820"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.media.consultasLg.alt"
-      />
-    </figure>
-    <p class="cs-caption" data-i18n="content.caption.8">Queries on desktop: search, filters and bulk actions in one view.</p>
-  </div>
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot wide-shot--desktop reveal">
-      <img
-        src="../assets/certta/query-ocr-lg.webp"
-        alt="Single verification detail with OCR results and risk signals"
-        width="1440"
-        height="1015"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.media.queryOcr.alt"
-      />
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/certta/auth-before-after-poster.webp"
+        width="2608"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.authBA.alt"
+      >
+        <source src="../assets/certta/auth-before-after.mp4" type="video/mp4" />
+      </video>
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.9">Inside a verification: OCR results, risk signals and Hubby on the same page.</p>
+    <p class="cs-caption" data-i18n="content.caption.auth">Login before and after: clear hierarchy, and a brand that positions itself.</p>
   </div>
+
+  <article class="decision reveal">
+    <p class="decision-num">05</p>
+    <h2 class="decision-title" data-i18n="content.decision.states.title">Design for failure, not just success</h2>
+    <dl>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.states.problem">A data-heavy console fails in many ways: slow sources, partial outages, missing permissions. Each one was solved case by case.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.states.options">Handle errors case by case in dev · Design every state up front</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.states.call">Loading, empty, partial failure, limited access, no permission, unstable services and 404, all turned into reusable page templates, each pointing to one next step.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.states.tradeoff">More screens to design and review, in exchange for fewer surprises in production.</dd></div>
+    </dl>
+  </article>
 
   <section class="screenshot-layout">
-    <div class="screenshot-layout__container screenshot-layout__container--single">
+
+    <div class="screenshot-layout__container screenshot-layout__container--trio">
+
       <div class="screenshot-layout__column">
         <div class="screenshot-layout__tall-tile reveal">
-          <img
-            class="screenshot-layout__tall-image"
-            src="../assets/certta/hubby.webp"
-            alt="Hubby assistant handing off to human support"
-            width="528"
-            height="1146"
-            loading="lazy"
-            decoding="async"
-            data-i18n-attr="alt:content.media.hubbySm.alt"
-          />
+          <img class="screenshot-layout__tall-image" src="../assets/certta/loading-sm.webp" alt="Mobile home loading state" width="1056" height="2199" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.loadingSm.alt" />
         </div>
       </div>
+
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/certta/empty-sm.webp" alt="Mobile home empty state" width="1056" height="2199" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.emptySm.alt" />
+        </div>
+      </div>
+
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/certta/error-sm.webp" alt="Mobile home with partial data failure" width="1056" height="2199" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.errorSm.alt" />
+        </div>
+      </div>
+
     </div>
-    <p class="cs-caption" data-i18n="content.caption.4">Hubby hands off to support when it can't find a reliable answer.</p>
+
+    <p class="cs-caption" data-i18n="content.caption.states">Loading, empty and partial failure on mobile: each state points to one next step.</p>
+
   </section>
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot wide-shot--desktop reveal">
-      <img
-        src="../assets/certta/hubby-lg.webp"
-        alt="Hubby chat open beside the Certta Pro console on desktop"
-        width="1440"
-        height="818"
-        loading="lazy"
-        decoding="async"
-        data-i18n-attr="alt:content.media.hubbyLg.alt"
-      />
+      <img src="../assets/certta/error-template-lg.webp" alt="Certta Pro reusable error page template with recovery actions" width="1440" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.errorTemplate.alt" />
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.10">Hubby on desktop: chat beside the console, not in a separate tab.</p>
+    <p class="cs-caption" data-i18n="content.caption.errorTemplate">Reusable error templates: recovery paths instead of dead ends.</p>
   </div>
 
-  <p class="cs-label">Design system</p>
+  <article class="decision reveal">
+    <p class="decision-num">06</p>
+    <h2 class="decision-title" data-i18n="content.decision.hubby.title">Put help where the problem is</h2>
+    <dl>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.hubby.problem">Users hit integration errors and had to leave the console, search the docs or open a ticket to understand them.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.hubby.options">A separate help center · An assistant in context, backed by the docs</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.hubby.call">A help portal guided by Hubby, Certta's AI assistant. It reads the actual failure, for example webhooks returning 401 right after an API key rotation, explains the cause, cites the docs it used, suggests the next action, and hands off to human support when it isn't sure.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.hubby.tradeoff">Extra design work to define when the assistant answers and when it hands off to a person.</dd></div>
+    </dl>
+  </article>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/certta/help-center-poster.webp"
+        width="2600"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.helpCenter.alt"
+      >
+        <source src="../assets/certta/help-center.mp4" type="video/mp4" />
+      </video>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.help">The new help center: Hubby diagnoses a webhook failure and links the exact docs.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img src="../assets/certta/hubby-lg.webp" alt="Hubby chat open beside the Certta Pro console on desktop" width="1440" height="818" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.hubbyLg.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.hubbyLg">Hubby beside the console, not in a separate tab.</p>
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.ds">Phase 3 · Design system</p>
+
+  <article class="decision reveal">
+    <p class="decision-num">07</p>
+    <h2 class="decision-title" data-i18n="content.decision.ds.title">Deliver a delta, not a parallel library</h2>
+    <dl>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.ds.problem">The redesign needed tokens and components Safe DS didn't have, and some it had no longer fit. The plan was a new design system.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.ds.options">Build a new library for the redesign · Extend the system the teams already own</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.ds.call">Certta asked to keep Safe DS, so I changed the deliverable: new and adjusted tokens with the old value alongside, components to create and to fix listed separately, an application guide for when to use each pattern, and an accessibility checklist per component. Certta stays the owner; I deliver what changes inside it, and why.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.ds.tradeoff">Working within existing tokens and naming, in exchange for adoption without a migration. To stop the delta from drifting, I proposed a DS owner at Certta and a review every two weeks during rollout.</dd></div>
+    </dl>
+  </article>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img src="../assets/certta/safe-ds-components.webp" alt="Safe DS components: home modules, tables, Hubby forms and navigation patterns" width="1914" height="1216" loading="lazy" decoding="async" data-i18n-attr="alt:content.decision.media.0.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.ds">New and revamped components live inside Safe DS, so every squad ships from one catalog.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/certta/onboarding-builder-poster.webp"
+        width="2608"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.onboardingBuilder.alt"
+      >
+        <source src="../assets/certta/onboarding-builder.mp4" type="video/mp4" />
+      </video>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.builder">The same system applied to the Onboarding Builder, where clients brand their own verification flow.</p>
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.measure">How we'll prove it</p>
+
   <div class="cs-description">
-    <p data-i18n="content.desc.3">The Figma file and Safe DS stayed the source of truth: tokens, component specs and page templates shipped together so three squads could review the same states before code.</p>
+
+    <p data-i18n="content.measure.0">None of these metrics existed when I joined, and without a baseline every gain is just opinion. So the first step of the rollout is instrumenting them, journey by journey:</p>
+
   </div>
 
-  <p class="cs-label">Outcomes</p>
   <ul class="signals">
-    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.outcome.0.title">One redesign across three product teams</strong><span data-i18n="content.outcome.0.body">from foundations to screens, with same-day feedback from a daily call.</span></div></li>
-    <li class="reveal"><span class="signal-arrow">↑</span><div><strong data-i18n="content.outcome.1.title">A stronger Safe DS</strong><span data-i18n="content.outcome.1.body">with new and revamped components every team can build on.</span></div></li>
-    <li class="reveal"><span class="signal-arrow">→</span><div><strong data-i18n="content.outcome.2.title">Page templates for every failure mode</strong><span data-i18n="content.outcome.2.body">so loading, permission and outage states read as part of one product, not one-off fixes.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↓</span><div><strong data-i18n="content.metric.0.title">Time to publish the first model</strong><span data-i18n="content.metric.0.body">From account creation to a model in production.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↓</span><div><strong data-i18n="content.metric.1.title">Rework after publishing</strong><span data-i18n="content.metric.1.body">Models edited within 24 hours of going live.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↓</span><div><strong data-i18n="content.metric.2.title">Time to the first query</strong><span data-i18n="content.metric.2.body">Via link, manual check or first API call.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↓</span><div><strong data-i18n="content.metric.3.title">Time per decision in the review queue</strong><span data-i18n="content.metric.3.body">From opening a query to approving or rejecting it.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↑</span><div><strong data-i18n="content.metric.4.title">Questions solved by Hubby without a ticket</strong><span data-i18n="content.metric.4.body">Conversations closed without escalating to a person.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↑</span><div><strong data-i18n="content.metric.5.title">Completion per main journey</strong><span data-i18n="content.metric.5.body">Where each flow loses people, step by step.</span></div></li>
+
+  </ul>
+
+  <p class="cs-label" data-i18n="content.label.outcomes">Outcomes</p>
+
+  <ul class="signals">
+
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.outcome.0.title">One visual language across the console</strong><span data-i18n="content.outcome.0.body">Auth, shell, home, query models, onboarding and support redesigned as one system, desktop and mobile.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↑</span><div><strong data-i18n="content.outcome.1.title">A stronger Safe DS, still Certta's</strong><span data-i18n="content.outcome.1.body">A documented delta of tokens and components, adopted without a migration.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">→</span><div><strong data-i18n="content.outcome.2.title">Every gain from interface, not product changes</strong><span data-i18n="content.outcome.2.body">No steps cut, no rules changed and no API contract touched, so the squads could ship it safely.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">→</span><div><strong data-i18n="content.outcome.3.title">A plan to measure it</strong><span data-i18n="content.outcome.3.body">Six journey metrics defined, with a baseline as the first step of the rollout.</span></div></li>
+
   </ul>
   <a class="next-case reveal" href="/case-studies/pixelroads">
     <span class="next-case-label">Next case</span>
