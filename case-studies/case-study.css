@@ -27,6 +27,10 @@
   margin-inline: auto;
 }
 
+.cs-hero:has(+ .cs-meta-panel) {
+  padding-bottom: var(--space-lg);
+}
+
 .cs-icon {
   width: 72px;
   height: 72px;
@@ -276,6 +280,7 @@
   .screenshot-layout__container--trio {
     grid-template-columns: 1fr;
     gap: var(--space-lg);
+    max-width: min(var(--shot-layout-max-duo), 100%);
   }
 
   .screenshot-layout__column {
@@ -284,13 +289,22 @@
 
   .screenshot-layout__tall-tile {
     border-radius: 24px;
-    padding: 32px;
+    padding: 0;
     min-height: unset;
+    overflow: hidden;
   }
 
-  .screenshot-layout__container:not(.screenshot-layout__container--trio) .screenshot-layout__tall-image {
+  .screenshot-layout__tall-image,
+  .screenshot-layout__tall-tile video.screenshot-layout__tall-image,
+  .screenshot-layout__container:not(.screenshot-layout__container--trio) .screenshot-layout__tall-image,
+  .screenshot-layout__container:not(.screenshot-layout__container--trio) video.screenshot-layout__tall-image {
     width: 100%;
+    max-width: none;
     max-height: none;
+    height: auto;
+    aspect-ratio: 528 / 1146;
+    border-radius: 24px;
+    object-fit: contain;
   }
 }
 
@@ -477,17 +491,50 @@
    Case study system blocks (meta, label, decision, signals…)
    ========================================================= */
 
-/* ---------- Meta strip ---------- */
-.cs-meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--space-lg) var(--space-2xl);
-  max-width: 760px;
+/* ---------- Meta panel ---------- */
+.cs-meta-panel {
+  max-width: min(520px, calc(100% - 2 * var(--page-gutter)));
   margin: 0 auto var(--space-2xl);
-  padding: 0 var(--page-gutter);
+  padding: var(--space-xl) var(--page-gutter);
 }
-.cs-meta div { text-align: center; }
+
+.cs-meta-panel__actions {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-lg);
+}
+
+.cs-meta-panel__actions .cs-site-link {
+  margin: 0;
+}
+
+.cs-meta-panel:not(:has(.cs-meta-panel__actions)) {
+  padding-top: var(--space-lg);
+}
+
+.cs-meta-panel .cs-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg) var(--space-md);
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cs-meta-panel .cs-meta > div {
+  text-align: center;
+  min-width: 0;
+}
+
+/* Odd counts > 2: first row is a pair; remaining rows are full width (Certta-style). */
+.cs-meta-panel .cs-meta > div:nth-child(n + 3) {
+  grid-column: 1 / -1;
+}
+
+.cs-meta-panel .cs-meta:has(> div:nth-child(4):last-child) > div:nth-child(n + 3) {
+  grid-column: auto;
+}
+
 .cs-meta dt {
   font-size: 12px;
   color: var(--muted);
@@ -495,7 +542,32 @@
   letter-spacing: 0.06em;
   margin-bottom: var(--space-2xs);
 }
-.cs-meta dd { margin: 0; font-size: 14px; font-weight: 500; }
+
+.cs-meta dd {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+@media (min-width: 769px) {
+  .cs-meta-panel {
+    max-width: min(760px, calc(100% - 2 * var(--page-gutter)));
+    padding: var(--space-xl) var(--space-2xl);
+  }
+
+  .cs-meta-panel .cs-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-lg) var(--space-2xl);
+  }
+
+  .cs-meta-panel .cs-meta > div:nth-child(n + 3) {
+    grid-column: auto;
+  }
+}
 
 /* ---------- Section label ---------- */
 .cs-label {
@@ -759,7 +831,7 @@ figure.brand-cell { margin: 0; overflow: hidden; }
   }
 }
 
-/* ---------- App Store disclosure (horizontal strip) ---------- */
+/* ---------- App Store listing (responsive grid) ---------- */
 .app-store-launch {
   margin: var(--space-3xl) 0;
 }
@@ -794,94 +866,79 @@ figure.brand-cell { margin: 0; overflow: hidden; }
   color: var(--muted);
 }
 
-.app-store-strip {
-  position: relative;
-  margin: 0 calc(-1 * var(--page-gutter));
-  padding: var(--space-sm) 0 var(--space-md);
-  mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 8%,
-    #000 92%,
-    transparent
-  );
+.app-store-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 var(--page-gutter);
 }
 
-.app-store-strip__track {
-  display: flex;
-  gap: 16px;
+.app-store-grid__frame {
   margin: 0;
-  padding: var(--space-xs) max(var(--page-gutter), calc((100vw - 1240px) / 2 + var(--page-gutter)));
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding-inline: max(var(--page-gutter), calc((100vw - 1240px) / 2 + var(--page-gutter)));
-  list-style: none;
-  scrollbar-width: thin;
-  scrollbar-color: var(--muted) transparent;
-}
-
-.app-store-strip__track::-webkit-scrollbar {
-  height: 6px;
-}
-
-.app-store-strip__track::-webkit-scrollbar-thumb {
-  background: color-mix(in srgb, var(--muted) 35%, transparent);
-  border-radius: 999px;
-}
-
-.app-store-strip__item {
-  flex: none;
-  scroll-snap-align: start;
-}
-
-.app-store-strip__frame {
-  margin: 0;
-  height: clamp(320px, 46vh, 480px);
-  aspect-ratio: 1206 / 2622;
-  border-radius: 20px;
+  border-radius: 16px;
   overflow: hidden;
   background: #f9f9f9;
   box-shadow:
-    0 21px 6px rgba(0, 0, 0, 0),
     0 14px 5px rgba(0, 0, 0, 0.03),
     0 8px 5px rgba(0, 0, 0, 0.05),
     0 3px 3px rgba(0, 0, 0, 0.09),
     0 1px 2px rgba(0, 0, 0, 0.1);
 }
 
-:root[data-theme="dark"] .app-store-strip__frame {
+:root[data-theme="dark"] .app-store-grid__frame {
   background: var(--surface-raised);
 }
 
-.app-store-strip__frame img {
+.app-store-grid__frame img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
+  height: auto;
+  aspect-ratio: 402 / 874;
+  object-fit: contain;
+  object-position: center top;
 }
 
-@media (max-width: 768px) {
-  .app-store-strip {
-    mask-image: none;
+@media (min-width: 640px) {
+  .app-store-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-lg);
   }
 
-  .app-store-strip__frame {
-    height: clamp(280px, 42vh, 400px);
-    border-radius: 16px;
-  }
-
-  .app-store-strip__track {
-    gap: 12px;
-    padding-inline: var(--page-gutter);
-    scroll-padding-inline: var(--page-gutter);
+  .app-store-grid__frame {
+    border-radius: 20px;
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .app-store-strip__track:focus-within {
-    scroll-behavior: smooth;
-  }
+/* GoTherapy case study: roomier rhythm and tighter copy blocks */
+body[data-i18n-page="case-studies/gotherapy"] .cs-label {
+  margin-top: clamp(72px, 11vw, 104px);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .cs-description {
+  padding: var(--space-2xl) var(--page-gutter);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision {
+  margin-block: var(--space-2xl);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout {
+  margin-block: var(--space-2xl) var(--space-3xl);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .full-width-section {
+  padding-bottom: clamp(56px, 9vw, 88px);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .app-store-launch {
+  margin-block: clamp(72px, 11vw, 104px);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .signals {
+  margin-top: var(--space-lg);
 }
 
 /* ---------- Project icons (letter) ---------- */
@@ -1199,3 +1256,9 @@ figure.brand-cell { margin: 0; overflow: hidden; }
   text-align: center;
 }
 .media-placeholder strong { color: inherit; font-weight: 600; }
+
+/* Sub-step label inside a chronological section (e.g. Foundations › Screens) */
+.cs-label--sub {
+  margin-top: var(--space-2xl);
+  opacity: 0.7;
+}

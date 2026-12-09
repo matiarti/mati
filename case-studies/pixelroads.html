@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script src="../prefs.js"></script>
 <title>PixelRoads | Case Study | Matheus Martins</title>
-<meta name="description" content="An audit-first redesign of PixelRoads, an advertising platform, with a new design system and coded prototype." />
+<meta name="description" content="PixelRoads: from product audit to design system, redesign and handoff in four weeks." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://matheusmartins.com/case-studies/pixelroads" />
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
@@ -14,13 +14,17 @@
 <meta property="og:site_name" content="Matheus Martins" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:title" content="PixelRoads | Case Study | Matheus Martins" />
-<meta property="og:description" content="An audit-first redesign of PixelRoads, an advertising platform, with a new design system and coded prototype." />
+<meta property="og:description" content="PixelRoads: from product audit to design system, redesign and handoff in four weeks." />
 <meta property="og:url" content="https://matheusmartins.com/case-studies/pixelroads" />
 <meta property="og:image" content="https://matheusmartins.com/assets/mati.webp" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Mati wordmark and icon over tropical plants, a breeze-block wall, and a laptop." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="PixelRoads | Case Study | Matheus Martins" />
-<meta name="twitter:description" content="An audit-first redesign of PixelRoads, an advertising platform, with a new design system and coded prototype." />
+<meta name="twitter:description" content="PixelRoads: from product audit to design system, redesign and handoff in four weeks." />
 <meta name="twitter:image" content="https://matheusmartins.com/assets/mati.webp" />
+<meta name="twitter:image:alt" content="Mati wordmark and icon over tropical plants, a breeze-block wall, and a laptop." />
 <link rel="apple-touch-icon" href="../assets/logo-light.png" />
 
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
@@ -29,6 +33,7 @@
 <link rel="stylesheet" href="../styles.css" />
 <link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="case-study.css" />
+<link rel="stylesheet" href="audit-board.css" />
 <script type="importmap">
 {
   "imports": {
@@ -102,97 +107,384 @@
   <section class="cs-hero">
     <div class="cs-icon cs-icon--logo" data-logo-3d style="width:96px;height:96px;visibility:hidden"><img data-texture-src="../assets/logos/png/PixelRoads.png" alt="pixelroads logo" width="96" height="96" decoding="async" /></div>
     <h1 class="cs-title">PixelRoads</h1>
-    <p class="cs-subtitle" data-letters data-i18n="content.subtitle">An audit-first redesign of an ad platform.</p>
-    <div class="cs-hero-actions">
+    <p class="cs-subtitle" data-letters data-i18n="content.subtitle">From audit to handoff in four weeks: an ad platform rebuilt on a new design system.</p>
+  </section>
+
+  <div class="cs-meta-panel">
+    <div class="cs-meta-panel__actions">
       <a class="cs-site-link" href="https://pixelroads.com.br/" target="_blank" rel="noopener noreferrer">
         <span data-i18n="meta.visitWebsite">Visit website</span>
         <svg class="cs-site-link__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
       </a>
     </div>
-  </section>
-  <dl class="cs-meta">
-    <div><dt data-i18n="meta.labels.role">Role</dt><dd data-i18n="content.meta.role">Product Designer, Consultant</dd></div>
-    <div><dt data-i18n="meta.labels.timeline">Timeline</dt><dd data-i18n="content.meta.timeline">Oct – Nov 2026</dd></div>
+    <dl class="cs-meta">
+    <div><dt data-i18n="meta.labels.role">Role</dt><dd data-i18n="content.meta.role">Product Design Consultant</dd></div>
+    <div><dt data-i18n="meta.labels.timeline">Timeline</dt><dd data-i18n="content.meta.timeline">Nov 2026 · 4 weeks</dd></div>
     <div><dt data-i18n="meta.labels.team">Team</dt><dd data-i18n="content.meta.team">PM, Tech Lead, Dev, Designer</dd></div>
-    <div><dt data-i18n="meta.labels.scope">Scope</dt><dd data-i18n="content.meta.scope">Audit · Design system · Redesign</dd></div>
+    <div><dt data-i18n="meta.labels.scope">Scope</dt><dd data-i18n="content.meta.scope">Audit · Design system · Redesign · Handoff</dd></div>
     <div><dt>Output</dt><dd data-i18n="content.meta.output">Figma + coded prototype</dd></div>
-  </dl>
+    </dl>
+  </div>
+
   <div class="cs-description">
-    <p data-i18n="content.desc.0">PixelRoads helps businesses run display, video, native, Meta and Google campaigns from one place: advertisers, campaigns, tracking pixels, budgets and reports.</p>
-    <p data-i18n="content.desc.1">It was a short consulting contract with a small team, which made it fast: I plugged into the company, worked directly with the PM, tech lead, a developer and another designer, and delivered the redesign in Figma and as a coded prototype.</p>
+
+    <p data-i18n="content.intro.0">PixelRoads helps businesses run display, video, native, Meta and Google campaigns from one place: advertisers, campaigns, tracking pixels, budgets and reports.</p>
+
+    <p data-i18n="content.intro.1">The brief, through my studio Forkeen: audit the whole product, build a new design system, redesign every page, and hand it all over to the team, in four weeks. I worked directly with the PM, the tech lead, a developer and another designer. The deal that made the timeline possible: one decision-maker and consolidated feedback within 24 hours.</p>
+
   </div>
+
   <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal"><img src="../assets/pixelroads/dashboard-lg.webp" alt="Redesigned PixelRoads dashboard" loading="lazy" /></figure>
-    <p class="cs-caption" data-i18n="content.caption.1">The redesigned reports dashboard.</p>
+    <figure class="wide-shot reveal">
+      <img src="../assets/pixelroads/dashboard-lg.webp" alt="Redesigned PixelRoads dashboard" width="1440" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.dashboardLg.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.hero">Where it ended: the redesigned reports dashboard.</p>
   </div>
-  <p class="cs-label" data-i18n="meta.keyDecisions">Key decisions</p>
+
+  <div class="hats">
+
+    <div class="hat reveal"><strong data-i18n="content.week.0.title">Week 1 · Audit</strong><span data-i18n="content.week.0.body">Every page, state and path; data, findings and the improvement plan.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.week.1.title">Week 2 · Foundations &amp; system</strong><span data-i18n="content.week.1.body">Tokens, themes and core components; first priority pages.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.week.2.title">Week 3 · Screens &amp; flows</strong><span data-i18n="content.week.2.body">Priority pages finished, campaign and budget flows designed.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.week.3.title">Week 4 · Templates &amp; handoff</strong><span data-i18n="content.week.3.body">Remaining pages as templates, measurement plan and recorded handoff.</span></div>
+
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.audit">01 · The audit</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.audit.0">Before drawing anything, I walked every page as a first-time user and crossed it with every source I could get: Google Analytics events and pages, Contentsquare session recordings and heatmaps, screenshots of every screen in staging on desktop and mobile, the company's 46-slide product guidelines and brandbook, and a round of questions with the client.</p>
+
+    <p data-i18n="content.audit.1">Everything lived in one Notion workspace: a page inventory with state coverage, a findings log, open questions, and a change log for every deviation from the guidelines.</p>
+
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal">
+      <img src="../assets/pixelroads/old-home.webp" alt="PixelRoads before the redesign" width="1430" height="806" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.oldHome.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.before">The starting point: the home before the redesign.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Notion: audit workspace (page inventory + findings log) → assets/pixelroads/audit-workspace.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/audit-workspace.webp">
+        <span><strong>assets/pixelroads/audit-workspace.webp</strong><br>Notion: audit workspace (page inventory + findings log)</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.workspace">The audit workspace: every page, its states and evidence, in one place.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Mermaid: current structure flowchart (10 journeys) → assets/pixelroads/journeys-current.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/journeys-current.webp">
+        <span><strong>assets/pixelroads/journeys-current.webp</strong><br>Mermaid: current structure flowchart (10 journeys)</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.journeys">All ten journeys as they worked, mapped from staging screens and analytics.</p>
+  </div>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.findings.intro">The headline: the platform worked, but it didn't measure what mattered. Here is what the audit found.</p>
+
+  </div>
+
+  <section class="audit-board" aria-label="Audit findings">
+<div class="ab-head"><p class="ab-eyebrow" data-i18n="content.ab.eyebrow">Audit summary</p><h3 class="ab-headline" data-i18n="content.ab.headline">The platform works, but it doesn't measure what matters.</h3></div>
+<div class="ab-grid ab-grid--4">
+<div class="ab-mini reveal"><strong data-i18n="content.ab.sum.0.t">Blind measurement</strong><span data-i18n="content.ab.sum.0.b">No event tracks a campaign created or a payment made.</span></div>
+<div class="ab-mini reveal"><strong data-i18n="content.ab.sum.1.t">Creation is the core</strong><span data-i18n="content.ab.sum.1.b">37.6% of key events happen in Create campaign, and its final flow isn't defined.</span></div>
+<div class="ab-mini reveal"><strong data-i18n="content.ab.sum.2.t">An interface without a system</strong><span data-i18n="content.ab.sum.2.b">5+ button styles, 3 creation patterns and tables without empty states.</span></div>
+<div class="ab-mini reveal"><strong data-i18n="content.ab.sum.3.t">Guidelines with gaps</strong><span data-i18n="content.ab.sum.3.b">Finance, account and responsive exist in the product, not in the guidelines.</span></div>
+</div>
+<div class="ab-grid ab-grid--4 ab-counts">
+<div class="ab-stat"><strong data-i18n="content.ab.count.0.n">54</strong><span data-i18n="content.ab.count.0.l">findings logged</span></div>
+<div class="ab-stat"><strong data-i18n="content.ab.count.1.n">19</strong><span data-i18n="content.ab.count.1.l">high impact</span></div>
+<div class="ab-stat"><strong data-i18n="content.ab.count.2.n">33</strong><span data-i18n="content.ab.count.2.l">pages inventoried</span></div>
+<div class="ab-stat"><strong data-i18n="content.ab.count.3.n">21</strong><span data-i18n="content.ab.count.3.l">questions for the client</span></div>
+</div>
+<div class="ab-section-title"><p class="ab-eyebrow" data-i18n="content.ab.data.kicker">01 · What the data shows</p><h3 class="ab-title" data-i18n="content.ab.data.title">Little of the traffic turns into real platform use</h3></div>
+<div class="ab-grid ab-grid--4">
+<div class="ab-stat"><strong data-i18n="content.ab.kpi.0.n">33.1%</strong><span data-i18n="content.ab.kpi.0.l">of views land on generic page titles; the biggest is the login</span></div>
+<div class="ab-stat"><strong data-i18n="content.ab.kpi.1.n">62.7%</strong><span data-i18n="content.ab.kpi.1.l">of sessions are mobile, but come from the website</span></div>
+<div class="ab-stat"><strong data-i18n="content.ab.kpi.2.n">11.6%</strong><span data-i18n="content.ab.kpi.2.l">of the year's users log in</span></div>
+<div class="ab-stat"><strong data-i18n="content.ab.kpi.3.n">60.7%</strong><span data-i18n="content.ab.kpi.3.l">of key events are an automatic form_start</span></div>
+</div>
+<div class="ab-grid ab-grid--2">
+<article class="ab-card reveal"><p class="ab-kicker" data-i18n="content.ab.views.kicker">Where people spend time</p><h3 class="ab-title" data-i18n="content.ab.views.title">Campaigns is the everyday screen</h3><div class="ab-bars"><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.0">Campaigns</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:100.0%"></span></span><span class="ab-bar__value">2,159</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.1">Home</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:91.6%"></span></span><span class="ab-bar__value">1,978</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.2">Create campaign</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:45.0%"></span></span><span class="ab-bar__value">971</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.3">Advertisers</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:31.3%"></span></span><span class="ab-bar__value">676</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.4">Edit strategy</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:20.0%"></span></span><span class="ab-bar__value">432</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.5">Edit campaign</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:15.1%"></span></span><span class="ab-bar__value">327</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.6">Dashboards</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:14.8%"></span></span><span class="ab-bar__value">319</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.views.row.7">Pixels</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:11.6%"></span></span><span class="ab-bar__value">251</span></div></div><p class="ab-note" data-i18n="content.ab.views.note">Page views, last 90 days.</p></article>
+<article class="ab-card reveal"><p class="ab-kicker" data-i18n="content.ab.funnel.kicker">Create campaign funnel</p><h3 class="ab-title" data-i18n="content.ab.funnel.title">We know who starts, not who finishes</h3><div class="ab-funnel"><div class="ab-funnel__col"><span class="ab-funnel__n">91</span><span class="ab-funnel__bar" style="--v:100%"></span><span class="ab-funnel__l" data-i18n="content.ab.funnel.l0">open Create campaign</span></div><div class="ab-funnel__col"><span class="ab-funnel__n">72</span><span class="ab-funnel__bar" style="--v:79%"></span><span class="ab-funnel__l" data-i18n="content.ab.funnel.l1">start the form</span></div><div class="ab-funnel__col ab-funnel__col--unknown"><span class="ab-funnel__n">?</span><span class="ab-funnel__bar" style="--v:60%"></span><span class="ab-funnel__l" data-i18n="content.ab.funnel.l2">finish (not measured)</span></div></div><p class="ab-note" data-i18n="content.ab.funnel.note">79% of people who open it start filling it in. No submit, success or error event exists.</p></article>
+</div>
+<div class="ab-section-title"><p class="ab-eyebrow" data-i18n="content.ab.main.kicker">02 · Main findings</p><h3 class="ab-title" data-i18n="content.ab.main.title">Each finding with its evidence, and what changes</h3></div>
+<div class="ab-grid ab-grid--2">
+<article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f1.kicker">Finding 01 · Measurement</span></p><h3 class="ab-title" data-i18n="content.ab.f1.title">Key events measure intent, not results</h3><ul class="ab-events"><li><code>criar_nova_campanha_click</code><span class="ab-tag ab-tag--intent" data-i18n="content.ab.f1.ev.0">Intent</span></li><li><code>criar_nova_campanha_page_view</code><span class="ab-tag ab-tag--intent" data-i18n="content.ab.f1.ev.1">Intent</span></li><li><code>form_start</code><span class="ab-tag ab-tag--auto" data-i18n="content.ab.f1.ev.2">Automatic</span></li><li><code>purchase</code><span class="ab-tag ab-tag--never" data-i18n="content.ab.f1.ev.3">Never fires</span></li></ul><p class="ab-sub" data-i18n="content.ab.f1.missing.t">What nobody measures</p><ul class="ab-list"><li><span data-i18n="content.ab.f1.missing.0">Step completed, campaign created</span></li><li><span data-i18n="content.ab.f1.missing.1">Campaign activated</span></li><li><span data-i18n="content.ab.f1.missing.2">Creative uploaded, pixel installed</span></li><li><span data-i18n="content.ab.f1.missing.3">Payment completed</span></li><li><span data-i18n="content.ab.f1.missing.4">Errors shown to the user</span></li></ul><p class="ab-next"><b data-i18n="content.ab.inRedesign">In the redesign</b> <span data-i18n="content.ab.f1.next">Completion events for every step, campaign, creative, pixel and payment (M12).</span></p></article>
+<article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f2.kicker">Finding 02 · Campaign creation</span></p><h3 class="ab-title" data-i18n="content.ab.f2.title">The most important flow has no defined shape</h3><div class="ab-stack"><div class="ab-stack__item"><strong data-i18n="content.ab.f2.lvl.0">Campaign</strong><span data-i18n="content.ab.f2.lvlm.0">Create 971 · Edit 327</span></div><div class="ab-stack__item"><strong data-i18n="content.ab.f2.lvl.1">Group</strong><span data-i18n="content.ab.f2.lvlm.1">Edit 200 · Create 18</span></div><div class="ab-stack__item"><strong data-i18n="content.ab.f2.lvl.2">Strategy</strong><span data-i18n="content.ab.f2.lvlm.2">Edit 432 · Create 87</span></div></div><ul class="ab-list"><li><span data-i18n="content.ab.f2.li.0">37.6% of the year's key events on 4.8% of the views.</span></li><li><span data-i18n="content.ab.f2.li.1">A single-page accordion with two competing primary actions.</span></li><li><span data-i18n="content.ab.f2.li.2">Two creation routes live side by side.</span></li></ul><p class="ab-next"><b data-i18n="content.ab.inRedesign">In the redesign</b> <span data-i18n="content.ab.f2.next">Creation in steps (M4) and the hierarchy visible in every detail view (M6).</span></p></article>
+<article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f3.kicker">Finding 03 · Creation shortcut</span></p><h3 class="ab-title" data-i18n="content.ab.f3.title">"Create campaign" already works as a global shortcut</h3><div class="ab-row3"><div class="ab-stat"><strong data-i18n="content.ab.f3.s0.n">430</strong><span data-i18n="content.ab.f3.s0.l">clicks in 90 days</span></div><div class="ab-stat"><strong data-i18n="content.ab.f3.s1.n">15+</strong><span data-i18n="content.ab.f3.s1.l">source pages</span></div><div class="ab-stat"><strong data-i18n="content.ab.f3.s2.n">30%</strong><span data-i18n="content.ab.f3.s2.l">of Campaigns users click</span></div></div><div class="ab-bars"><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.0">Create campaign</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:100.0%"></span></span><span class="ab-bar__value">160</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.1">Campaigns</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:90.6%"></span></span><span class="ab-bar__value">145</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.2">Edit group</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:20.6%"></span></span><span class="ab-bar__value">33</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.3">My company</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:8.1%"></span></span><span class="ab-bar__value">13</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.4">Ad account</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:6.2%"></span></span><span class="ab-bar__value">10</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.5">Other pages</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:37.5%"></span></span><span class="ab-bar__value">60</span></div></div><p class="ab-next"><b data-i18n="content.ab.inRedesign">In the redesign</b> <span data-i18n="content.ab.f3.next">A fixed "Create +" in the header, replacing the yellow bar that changes or disappears (M2).</span></p></article>
+<article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f4.kicker">Finding 04 · Edit strategy</span></p><h3 class="ab-title" data-i18n="content.ab.f4.title">Edit strategy is an operator's screen</h3><div class="ab-row3"><div class="ab-stat"><strong data-i18n="content.ab.f4.s0.n">12</strong><span data-i18n="content.ab.f4.s0.l">views per user</span></div><div class="ab-stat"><strong data-i18n="content.ab.f4.s1.n">4m 08s</strong><span data-i18n="content.ab.f4.s1.l">average engagement</span></div><div class="ab-stat"><strong data-i18n="content.ab.f4.s2.n">36</strong><span data-i18n="content.ab.f4.s2.l">users in 90 days</span></div></div><p class="ab-p" data-i18n="content.ab.f4.p">Few people come back many times to adjust strategies. The usage pattern asks for fast, repeated editing.</p><p class="ab-next"><b data-i18n="content.ab.inRedesign">In the redesign</b> <span data-i18n="content.ab.f4.next">Saved state, before/after comparison, shortcuts and the hierarchy always visible (M6).</span></p></article>
+<article class="ab-card ab-card--wide reveal"><p class="ab-kicker"><span data-i18n="content.ab.f5.kicker">Finding 05 · Budget &amp; payment</span></p><h3 class="ab-title" data-i18n="content.ab.f5.title">Budget is central, and the guidelines don't design it</h3><ol class="ab-chain"><li class=""><strong data-i18n="content.ab.f5.step.0">Add budget</strong><span data-i18n="content.ab.f5.stepm.0">minimum R$ 500, per advertiser</span></li><li class="is-broken"><strong data-i18n="content.ab.f5.step.1">Payment order</strong><span data-i18n="content.ab.f5.stepm.1">boleto, card or PIX</span></li><li class=""><strong data-i18n="content.ab.f5.step.2">Advertiser balance</strong><span data-i18n="content.ab.f5.stepm.2">available, allocated, pending, invested</span></li><li class=""><strong data-i18n="content.ab.f5.step.3">Campaign budget</strong><span data-i18n="content.ab.f5.stepm.3">part or all of the balance</span></li></ol><div class="ab-grid ab-grid--3 ab-grid--flush"><div class="ab-alert"><strong data-i18n="content.ab.f5.a.0.t">Requires a business profile</strong><span data-i18n="content.ab.f5.a.0.b">Without it, payment fails with a technical error at the last step.</span></div><div class="ab-alert"><strong data-i18n="content.ab.f5.a.1.t">Payment isn't measured</strong><span data-i18n="content.ab.f5.a.1.b">purchase never fires, despite real traffic to the page.</span></div><div class="ab-alert"><strong data-i18n="content.ab.f5.a.2.t">No screens in the guidelines</strong><span data-i18n="content.ab.f5.a.2.b">Finance and Add budget exist only in the current product.</span></div></div><p class="ab-next"><b data-i18n="content.ab.inRedesign">In the redesign</b> <span data-i18n="content.ab.f5.next">Check the business profile before Add budget, budget without leaving the flow (M5), clear errors (M8) and cards that explain each balance.</span></p></article>
+<article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f6.kicker">Finding 06 · Interface consistency</span></p><h3 class="ab-title" data-i18n="content.ab.f6.title">The same action has a different form on every screen</h3><div class="ab-buttons" aria-hidden="true"><span class="ab-btn ab-btn--a" data-i18n="content.ab.f6.btn">Save</span><span class="ab-btn ab-btn--b" data-i18n="content.ab.f6.btn">Save</span><span class="ab-btn ab-btn--c" data-i18n="content.ab.f6.btn">Save</span><span class="ab-btn ab-btn--d" data-i18n="content.ab.f6.cancel">Cancel</span><span class="ab-btn ab-btn--e" data-i18n="content.ab.f6.btn">Save</span></div><dl class="ab-dl"><div><dt data-i18n="content.ab.f6.d.0.t">Buttons</dt><dd data-i18n="content.ab.f6.d.0.b">5+ styles; Cancel looks primary; low-contrast disabled.</dd></div><div><dt data-i18n="content.ab.f6.d.1.t">Creation</dt><dd data-i18n="content.ab.f6.d.1.b">3 patterns: panel over the table, full page, intro + accordion.</dd></div><div><dt data-i18n="content.ab.f6.d.2.t">States</dt><dd data-i18n="content.ab.f6.d.2.b">Empty tables with only a header; irreversible actions with only warning text.</dd></div><div><dt data-i18n="content.ab.f6.d.3.t">Headers &amp; forms</dt><dd data-i18n="content.ab.f6.d.3.b">Titles centered or left; required fields marked 3 ways.</dd></div></dl><p class="ab-next"><b data-i18n="content.ab.inRedesign">In the redesign</b> <span data-i18n="content.ab.f6.next">Buttons in 4 levels, one creation pattern per complexity, empty states with an action (M11) and confirmation before irreversible actions (M7).</span></p></article>
+<article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f7.kicker">Finding 07 · Devices</span></p><h3 class="ab-title" data-i18n="content.ab.f7.title">Mobile is website traffic; the platform is desktop</h3><div class="ab-devices"><div class="ab-device"><strong data-i18n="content.ab.f7.d.0">Desktop</strong><div class="ab-meter"><span data-i18n="content.ab.f7.bounce">bounce</span><b data-i18n="content.ab.f7.b.0">79.5%</b><i style="--v:79.5%"></i></div><div class="ab-meter"><span data-i18n="content.ab.f7.session">avg. session</span><b>4m 24s</b><i style="--v:100%"></i></div></div><div class="ab-device"><strong data-i18n="content.ab.f7.d.1">Mobile</strong><div class="ab-meter"><span data-i18n="content.ab.f7.bounce">bounce</span><b data-i18n="content.ab.f7.b.1">89.7%</b><i style="--v:89.7%"></i></div><div class="ab-meter"><span data-i18n="content.ab.f7.session">avg. session</span><b>37s</b><i style="--v:14%"></i></div></div></div><p class="ab-p" data-i18n="content.ab.f7.p">All 52 app recordings in 30 days were on desktop. Mobile traffic comes from marketing pages.</p><p class="ab-next"><b data-i18n="content.ab.inRedesign">In the redesign</b> <span data-i18n="content.ab.f7.next">Desktop first. Full mobile only for priority pages and the three templates.</span></p></article>
+</div>
+<div class="ab-section-title"><p class="ab-eyebrow" data-i18n="content.ab.gl.kicker">Product × guidelines</p><h3 class="ab-title" data-i18n="content.ab.gl.title">Where the product and the guidelines diverge</h3></div>
+<div class="ab-table-wrap reveal"><table class="ab-table"><thead><tr><th data-i18n="content.ab.gl.h0">Topic</th><th data-i18n="content.ab.gl.h1">Today</th><th data-i18n="content.ab.gl.h2">In the guidelines</th></tr></thead><tbody>
+<tr><td data-i18n="content.ab.gl.r0.0">Theme</td><td data-i18n="content.ab.gl.r0.1">Light</td><td data-i18n="content.ab.gl.r0.2">Dark by default</td></tr>
+<tr><td data-i18n="content.ab.gl.r1.0">Menu</td><td data-i18n="content.ab.gl.r1.1">Nested, 2–3 subpages per section</td><td data-i18n="content.ab.gl.r1.2">Flat list of 9 items</td></tr>
+<tr><td data-i18n="content.ab.gl.r2.0">Quick actions</td><td data-i18n="content.ab.gl.r2.1">3 shortcuts in a yellow bar</td><td data-i18n="content.ab.gl.r2.2">A single Create + in the header</td></tr>
+<tr><td data-i18n="content.ab.gl.r3.0">Language</td><td data-i18n="content.ab.gl.r3.1">PT/EN/ES selector in the header</td><td data-i18n="content.ab.gl.r3.2">Preference in the profile</td></tr>
+<tr><td data-i18n="content.ab.gl.r4.0">Responsive</td><td data-i18n="content.ab.gl.r4.1">Basic existing layout</td><td data-i18n="content.ab.gl.r4.2">Not specified</td></tr>
+</tbody></table></div>
+  </section>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Contentsquare: Campaigns page heatmap → assets/pixelroads/campaigns-heatmap.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 10" data-placeholder-src="../assets/pixelroads/campaigns-heatmap.webp">
+        <span><strong>assets/pixelroads/campaigns-heatmap.webp</strong><br>Contentsquare: Campaigns page heatmap</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.heatmap">Campaigns heatmap: people expand and open campaigns; the shortcut bar and filters barely get clicks.</p>
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.plan">02 · The improvement plan</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.plan.0">Each finding became a concrete improvement, and each improvement was mapped onto a proposed version of the journeys. I presented it to the team as an audit and concepts deck, then closed the open questions with the client before designing a single screen.</p>
+
+  </div>
+
+  <div class="hats">
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.0.title">Guided onboarding</strong><span data-i18n="content.improvement.0.body">Business profile and first steps before anything can fail.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.1.title">A fixed "Create +" in the header</strong><span data-i18n="content.improvement.1.body">Replacing the shifting yellow shortcut bar.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.2.title">Home as a working panel</strong><span data-i18n="content.improvement.2.body">Balances, active campaigns and what blocks delivery.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.3.title">Campaign creation in steps</strong><span data-i18n="content.improvement.3.body">One step at a time, with a clear end.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.4.title">Budget and pixel without leaving the flow</strong><span data-i18n="content.improvement.4.body">No detours to other areas mid-creation.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.5.title">Visible hierarchy</strong><span data-i18n="content.improvement.5.body">Campaign › group › strategy in every detail view.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.6.title">Confirm before irreversible actions</strong><span data-i18n="content.improvement.6.body">A dialog, not just warning text.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.7.title">Clear errors, confirmed payments</strong><span data-i18n="content.improvement.7.body">Every error with a next step.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.8.title">Self-service reports and dashboards</strong><span data-i18n="content.improvement.8.body">Replacing dashboards built by hand by the media team.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.9.title">Account and company reorganized</strong><span data-i18n="content.improvement.9.body">Settings grouped by who owns them.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.10.title">Empty states with an action</strong><span data-i18n="content.improvement.10.body">No more tables with only a header.</span></div>
+
+    <div class="hat reveal"><strong data-i18n="content.improvement.11.title">Completion events</strong><span data-i18n="content.improvement.11.body">Measure results: created, activated, paid.</span></div>
+
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Mermaid: proposed structure flowchart (with M1–M12) → assets/pixelroads/journeys-proposed.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/journeys-proposed.webp">
+        <span><strong>assets/pixelroads/journeys-proposed.webp</strong><br>Mermaid: proposed structure flowchart (with M1–M12)</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.proposed">The proposed journeys, with each improvement and measurement event placed where it happens.</p>
+  </div>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.plan.1">The client's answers reshaped the scope: Native ads joined the home, dashboards became self-service and moved to top priority, the product needed Portuguese, English and Spanish, and the campaign › group › strategy hierarchy was confirmed as the backbone of the detail pages.</p>
+
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.redesign">03 · The redesign</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.redesign.0">I built from the bottom up: foundations, then the design system, then components, screens and finally the flows that connect them. To move fast, I started in code: I prototyped in Claude and Cursor with the audit as context, then consolidated tokens and components in Figma, so design and code stayed in sync from day one.</p>
+
+  </div>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.label.foundations">Foundations</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.foundations.0">The guidelines fixed only three things: the logo, the brand concept and the primary yellow. On top of them I defined a dark theme by default with an optional light theme that follows the system setting until the user picks one, a type pairing, color roles, spacing and radius. Brand colors and logos live in tokens, so a new white-label brand can be slotted in without redesigning screens.</p>
+
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Figma: foundations (color tokens, type, spacing, dark/light) → assets/pixelroads/foundations.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/foundations.webp">
+        <span><strong>assets/pixelroads/foundations.webp</strong><br>Figma: foundations (color tokens, type, spacing, dark/light)</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.foundations">Foundations: tokens for color, type and spacing, in dark and light.</p>
+  </div>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.label.system">Design system</p>
+
   <article class="decision reveal">
     <p class="decision-num">01</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.3">Audit before pixels</h2>
+    <h2 class="decision-title" data-i18n="content.decision.shadcn.title">Start the design system from shadcn</h2>
     <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.4">The product had grown fast, and nobody had a full picture of every page and path.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.5">Start redesigning the main screens · Audit the whole product first</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.6">I audited every page and path, mapped the flows, and turned what I found into a list of pains and opportunities, backed by their analytics and session recordings.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.7">Slower to show new screens in week one, in exchange for a redesign aimed at the real problems.</dd></div>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.shadcn.problem">The new system had to exist in days and match what developers could build.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.shadcn.options">Design a system from scratch · Build on a proven open-source base</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.shadcn.call">I built PixelRoads' own design system on top of shadcn, so every component already had a code counterpart, and themed it entirely through tokens.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.shadcn.tradeoff">Less visual uniqueness at the component level, in exchange for speed and design–dev parity.</dd></div>
     </dl>
   </article>
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal"><img src="../assets/pixelroads/old-home.webp" alt="PixelRoads before the redesign" loading="lazy" /></figure>
-    <p class="cs-caption" data-i18n="content.caption.2">Before: the starting point of the audit.</p>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.label.components">Components</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.components.0">The audit decided which components came first: buttons in four levels (primary, secondary, tertiary, destructive), a currency field with inline validation, tables with loading, empty and error states, status pills, balance cards that explain each value, tabs, a side panel, alerts, a confirmation dialog, and the sidebar and header with "Create +".</p>
+
   </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Figma: component library (buttons, currency field, tables, status, balance cards) → assets/pixelroads/components.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/components.webp">
+        <span><strong>assets/pixelroads/components.webp</strong><br>Figma: component library (buttons, currency field, tables, status, balance cards)</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.components">Priority components, each with every state the audit found missing.</p>
+  </div>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.label.screens">Screens</p>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal wide-shot--bleed">
+      <img src="../assets/pixelroads/shells.webp" alt="App shell across breakpoints" width="1600" height="504" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.shells.alt" />
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.shells">One app shell from mobile to wide desktop, with "Create +" always in the header.</p>
+  </div>
+
   <article class="decision reveal">
     <p class="decision-num">02</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.8">Start the design system from shadcn</h2>
+    <h2 class="decision-title" data-i18n="content.decision.home.title">Make the home a to-do list</h2>
     <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.8">The new system had to exist in days and match what developers could build.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.9">Design a system from scratch · Build on a proven open-source base</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.10">I built PixelRoads' own design system on top of a shadcn Figma kit, so every component already had a code counterpart.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.11">Less visual uniqueness at the component level, in exchange for speed and design–dev parity.</dd></div>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.home.problem">The home had a lot of views and no key events: advertisers had to dig to find what needed attention, like low balances, broken pixels or unpaid invoices.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.home.options">A static overview · A home that surfaces problems first</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.home.call">Balances and active campaigns at the top, then cards for anything blocking delivery, each with a single action.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.home.tradeoff">Alerts need careful rules, or the home turns into noise.</dd></div>
     </dl>
   </article>
+
+  <section class="screenshot-layout">
+
+    <div class="screenshot-layout__container">
+
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/pixelroads/home-sm.webp" alt="PixelRoads home on mobile" width="528" height="1146" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.homeSm.alt" />
+        </div>
+      </div>
+
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <img class="screenshot-layout__tall-image" src="../assets/pixelroads/campaign-sm.webp" alt="Campaign detail on mobile" width="528" height="1146" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.campaignSm.alt" />
+        </div>
+      </div>
+
+    </div>
+
+    <p class="cs-caption" data-i18n="content.caption.homeCampaign">The home flags what blocks delivery; the campaign detail shows the campaign › group › strategy hierarchy.</p>
+
+  </section>
+
   <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal wide-shot--bleed"><img src="../assets/pixelroads/shells.webp" alt="App shell across breakpoints" loading="lazy" /></figure>
-    <p class="cs-caption" data-i18n="content.caption.3">One app shell from mobile to wide desktop.</p>
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Figma: edit strategy screen (desktop) → assets/pixelroads/strategy-edit.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 10" data-placeholder-src="../assets/pixelroads/strategy-edit.webp">
+        <span><strong>assets/pixelroads/strategy-edit.webp</strong><br>Figma: edit strategy screen (desktop)</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.strategy">Edit strategy, designed for operators: saved state, before and after, and the hierarchy always visible.</p>
   </div>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.label.flows">Flows</p>
+
   <article class="decision reveal">
     <p class="decision-num">03</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.13">Make the home a to-do list</h2>
+    <h2 class="decision-title" data-i18n="content.decision.create.title">Campaign creation in steps</h2>
     <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.12">Advertisers had to dig to find what needed attention: low balances, broken pixels, unpaid invoices.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.13">A static overview · A home that surfaces problems first</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.14">Balances and active campaigns at the top, then cards for anything blocking delivery, each with a single action.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.15">Alerts need careful rules, or the home turns into noise.</dd></div>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.create.problem">The most important flow was one long accordion with two primary actions, and budget or pixel problems sent people to other areas mid-creation.</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.create.options">Polish the accordion · Break it into steps with a clear end</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.create.call">A stepped flow with one primary action per step, budget and pixel handled inline, a summary before confirming, and a completion event at each step so drop-off can finally be measured.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.create.tradeoff">More screens to maintain, in exchange for a flow people can finish and the team can measure.</dd></div>
     </dl>
   </article>
-  <section class="screenshot-layout">
-    <div class="screenshot-layout__container">
-      <div class="screenshot-layout__column">
-        <div class="screenshot-layout__tall-tile reveal">
-          <img class="screenshot-layout__tall-image" src="../assets/pixelroads/home-sm.webp" alt="PixelRoads home on mobile" width="528" height="1146" loading="lazy" decoding="async" />
-        </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Figma: campaign creation flow (all steps side by side) → assets/pixelroads/create-campaign-flow.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/create-campaign-flow.webp">
+        <span><strong>assets/pixelroads/create-campaign-flow.webp</strong><br>Figma: campaign creation flow (all steps side by side)</span>
       </div>
-      <div class="screenshot-layout__column">
-        <div class="screenshot-layout__tall-tile reveal">
-          <img class="screenshot-layout__tall-image" src="../assets/pixelroads/campaign-sm.webp" alt="Campaign detail on mobile" width="528" height="1146" loading="lazy" decoding="async" />
-        </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.createFlow">Campaign creation, step by step, from format to confirmation.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Figma: add budget → payment → confirmation flow → assets/pixelroads/budget-flow.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/budget-flow.webp">
+        <span><strong>assets/pixelroads/budget-flow.webp</strong><br>Figma: add budget → payment → confirmation flow</span>
       </div>
-    </div>
-    <p class="cs-caption" data-i18n="content.caption.4">The home flags what blocks delivery; campaigns show spend against budget.</p>
-  </section>
-  <article class="decision reveal">
-    <p class="decision-num">04</p>
-    <h2 class="decision-title" data-i18n="content.decision.title.18">Ready for white label</h2>
-    <dl>
-      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem.16">PixelRoads wanted new brands to run on the same product.</dd></div>
-      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options.17">Theme it later · Build branding into the system now</dd></div>
-      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call.18">Brand colors and logos live in tokens, so a new brand can be slotted in without redesigning screens. Theme follows the system setting until the user picks one.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff.19">More token discipline up front.</dd></div>
-    </dl>
-  </article>
-  <p class="cs-label">Outcomes</p>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.budgetFlow">Adding budget: the business profile is checked first, errors explain the next step, and payment is confirmed.</p>
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.handoff">04 · Handoff</p>
+
+  <div class="cs-description">
+
+    <p data-i18n="content.handoff.0">The last week was about making the work usable without me. The remaining pages were delivered as templates on top of the priority ones, and everything was handed over in a recorded session.</p>
+
+  </div>
+
   <ul class="signals">
-    <li class="reveal"><span class="signal-arrow">✓</span><div><strong>A full product audit</strong><span>every page and path mapped into pains and opportunities.</span></div></li>
-    <li class="reveal"><span class="signal-arrow">✓</span><div><strong>A new design system and a complete redesign</strong><span>in Figma and as a coded prototype, in about a month.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.deliverable.0.title">Figma file and coded prototype</strong><span data-i18n="content.deliverable.0.body">Design system, every page and flow, in dark and light, on the same tokens as the code.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.deliverable.1.title">Measurement plan</strong><span data-i18n="content.deliverable.1.body">Completion events for each step, campaign created, activated, creative uploaded, pixel created, payment completed and errors shown, plus fixes to page titles and key events.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.deliverable.2.title">Change log against the guidelines</strong><span data-i18n="content.deliverable.2.body">Every deviation from the product guidelines, with the reason and the evidence behind it.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.deliverable.3.title">Page inventory and recorded walkthrough</strong><span data-i18n="content.deliverable.3.body">Each page with its states, priority and components, plus a recorded handoff for the developers.</span></div></li>
+
+  </ul>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <!-- PLACEHOLDER: Figma: handoff page / annotated specs (or prototype screenshot) → assets/pixelroads/handoff.webp, then replace this div with an <img> -->
+      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/handoff.webp">
+        <span><strong>assets/pixelroads/handoff.webp</strong><br>Figma: handoff page / annotated specs (or prototype screenshot)</span>
+      </div>
+    </figure>
+    <p class="cs-caption" data-i18n="content.caption.handoff">Handoff: annotated specs, tokens and the coded prototype the team builds from.</p>
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.outcomes">Outcomes</p>
+
+  <ul class="signals">
+
+    <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.outcome.0.title">Audit to handoff in four weeks</strong><span data-i18n="content.outcome.0.body">33 pages audited, 54 findings, a new design system and a full redesign in Figma and code.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">↑</span><div><strong data-i18n="content.outcome.1.title">Ready for white label</strong><span data-i18n="content.outcome.1.body">Brands live in tokens, so new brands run on the same product without redesigning screens.</span></div></li>
+
+    <li class="reveal"><span class="signal-arrow">→</span><div><strong data-i18n="content.outcome.2.title">A product that can finally measure itself</strong><span data-i18n="content.outcome.2.body">From tracking intent to tracking results: campaigns created, activated and paid.</span></div></li>
+
   </ul>
   <a class="next-case reveal" href="/case-studies/console">
     <span class="next-case-label">Next case</span>
