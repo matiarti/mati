@@ -1,6 +1,6 @@
 # Matheus Martins | Portfolio
 
-Personal site for [Matheus Martins](https://matheusmartins.com): product designer, Head of Design at GoTherapy, former founder of Forkeen.
+Personal site for [Matheus Martins](https://www.mati.me): product designer, Head of Design at GoTherapy, former founder of Forkeen.
 
 Layout and motion are inspired by [Daniel Destefanis](https://www.danield.design/) (hero glass card, 6-column bento work grid, case-study tiles). No build step: plain HTML, CSS, and a small amount of vanilla JS.
 
@@ -57,7 +57,7 @@ Open [http://localhost:5173/case-studies/gotherapy](http://localhost:5173/case-s
 
 Upload the repository root to any static host (GitHub Pages, Netlify, Cloudflare Pages, S3, etc.). Entry point is `index.html`.
 
-Production domain: **https://matheusmartins.com** (canonical URLs, `sitemap.xml`, and Open Graph tags use extensionless paths; Vercel `cleanUrls` serves `*.html` without `.html`).
+Production domain: **https://www.mati.me** (canonical URLs, `sitemap.xml`, and Open Graph tags use extensionless paths; Vercel `cleanUrls` serves `*.html` without `.html`).
 
 On GitHub Pages, set the site root to `/` and ensure case-study links resolve (`case-studies/*.html`).
 

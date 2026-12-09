@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DOMAIN = "https://matheusmartins.com"
+DOMAIN = "https://www.mati.me"
 
 
 def to_clean_href(href: str):
