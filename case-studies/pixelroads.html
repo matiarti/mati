@@ -108,41 +108,53 @@
   <section class="cs-hero">
     <div class="cs-icon cs-icon--logo" data-logo-3d style="width:96px;height:96px;visibility:hidden"><img data-texture-src="../assets/logos/png/PixelRoads.png" alt="pixelroads logo" width="96" height="96" decoding="async" /></div>
     <h1 class="cs-title">PixelRoads</h1>
-    <p class="cs-subtitle" data-letters data-i18n="content.subtitle">From audit to handoff in four weeks: an ad platform rebuilt on a new design system.</p>
+    <p class="cs-subtitle" data-letters data-i18n="content.subtitle">Ad platform audit, new design system, full redesign and handoff in four weeks.</p>
   </section>
 
-  <div class="cs-meta-panel">
-    <div class="cs-meta-panel__actions">
-      <a class="cs-site-link" href="https://pixelroads.com.br/" target="_blank" rel="noopener noreferrer">
-        <span data-i18n="meta.visitWebsite">Visit website</span>
-        <svg class="cs-site-link__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-      </a>
-    </div>
-    <dl class="cs-meta">
-    <div><dt data-i18n="meta.labels.role">Role</dt><dd data-i18n="content.meta.role">Product Design Consultant</dd></div>
-    <div><dt data-i18n="meta.labels.timeline">Timeline</dt><dd data-i18n="content.meta.timeline">Nov 2026 · 4 weeks</dd></div>
-    <div><dt data-i18n="meta.labels.team">Team</dt><dd data-i18n="content.meta.team">PM, Tech Lead, Dev, Designer</dd></div>
-    <div><dt data-i18n="meta.labels.scope">Scope</dt><dd data-i18n="content.meta.scope">Audit · Design system · Redesign · Handoff</dd></div>
-    <div><dt>Output</dt><dd data-i18n="content.meta.output">Figma + coded prototype</dd></div>
-    </dl>
+  <div class="cs-meta-panel cs-meta-panel--brief">
+    <a class="cs-site-link" href="https://pixelroads.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span data-i18n="meta.visitWebsite">Visit website</span>
+      <svg class="cs-site-link__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </a>
+    <p class="cs-meta-brief__lead" data-i18n="content.meta.role">Product Design Consultant</p>
+    <p class="cs-meta-brief__line">
+      <span data-i18n="content.meta.timeline">Nov 2026 · 4 weeks</span><span class="cs-meta-brief__sep" aria-hidden="true"> · </span><span data-i18n="content.meta.team">PM, Tech Lead, Dev, Designer</span>
+    </p>
+    <p class="cs-meta-brief__line cs-meta-brief__line--muted">
+      <span data-i18n="content.meta.scope">Audit · Design system · Redesign · Handoff</span><span class="cs-meta-brief__sep" aria-hidden="true"> · </span><span data-i18n="content.meta.output">Figma + coded prototype</span>
+    </p>
   </div>
+
+  <section class="prototype-embed" aria-labelledby="prototype-embed-label">
+    <p id="prototype-embed-label" class="sr-only" data-i18n="content.prototype.sectionAria">Interactive prototype preview</p>
+    <div class="prototype-embed__desktop prototype-embed--desktop-only">
+      <div class="browser-frame reveal">
+        <div class="browser-frame__chrome" aria-hidden="true">
+          <span class="browser-frame__lights"><span></span><span></span><span></span></span>
+          <span class="browser-frame__url">pixelroads.vercel.app</span>
+        </div>
+        <h2 class="sr-only" data-i18n="content.prototype.frameTitle">Live prototype</h2>
+        <div class="browser-frame__viewport">
+          <iframe
+            src="https://pixelroads.vercel.app/"
+            title="PixelRoads coded prototype"
+            data-i18n-attr="title:content.prototype.iframeTitle"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
+          ></iframe>
+        </div>
+      </div>
+      <p class="cs-caption cs-caption--tight" data-i18n="content.caption.prototype">The coded prototype: explore the redesign in the browser.</p>
+    </div>
+    <p class="prototype-embed__mobile-note" data-i18n="content.prototype.mobileNote">On mobile, use Visit website above to open the prototype.</p>
+  </section>
 
   <div class="cs-description">
-
-    <p data-i18n="content.intro.0">PixelRoads helps businesses run display, video, native, Meta and Google campaigns from one place: advertisers, campaigns, tracking pixels, budgets and reports.</p>
-
-    <p data-i18n="content.intro.1">The brief, through my studio Forkeen: audit the whole product, build a new design system, redesign every page, and hand it all over to the team, in four weeks. I worked directly with the PM, the tech lead, a developer and another designer. The deal that made the timeline possible: one decision-maker and consolidated feedback within 24 hours.</p>
-
+    <p data-i18n="content.intro">PixelRoads runs display, video, native, Meta and Google campaigns in one place. In four weeks with Forkeen, I audited the product, built a new system, redesigned every page and handed off a coded prototype, with one decision-maker and 24-hour feedback.</p>
   </div>
 
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal">
-      <img src="../assets/pixelroads/dashboard-lg.webp" alt="Redesigned PixelRoads dashboard" width="1440" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.dashboardLg.alt" />
-    </figure>
-    <p class="cs-caption" data-i18n="content.caption.hero">Where it ended: the redesigned reports dashboard.</p>
-  </div>
-
-  <div class="hats">
+  <div class="hats hats--timeline">
 
     <div class="hat reveal"><strong data-i18n="content.week.0.title">Week 1 · Audit</strong><span data-i18n="content.week.0.body">Every page, state and path; data, findings and the improvement plan.</span></div>
 
@@ -158,9 +170,7 @@
 
   <div class="cs-description">
 
-    <p data-i18n="content.audit.0">Before drawing anything, I walked every page as a first-time user and crossed it with every source I could get: Google Analytics events and pages, Contentsquare session recordings and heatmaps, screenshots of every screen in staging on desktop and mobile, the company's 46-slide product guidelines and brandbook, and a round of questions with the client.</p>
-
-    <p data-i18n="content.audit.1">Everything lived in one Notion workspace: a page inventory with state coverage, a findings log, open questions, and a change log for every deviation from the guidelines.</p>
+    <p data-i18n="content.audit.0">I walked every page as a new user, then crossed it with analytics, session recordings, staging screenshots, the guidelines and client Q&amp;A. Everything lived in one Notion workspace: inventory, findings, open questions and a change log.</p>
 
   </div>
 
@@ -173,33 +183,34 @@
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Notion: audit workspace (page inventory + findings log) → assets/pixelroads/audit-workspace.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/audit-workspace.webp">
-        <span><strong>assets/pixelroads/audit-workspace.webp</strong><br>Notion: audit workspace (page inventory + findings log)</span>
-      </div>
-    </figure>
-    <p class="cs-caption" data-i18n="content.caption.workspace">The audit workspace: every page, its states and evidence, in one place.</p>
-  </div>
-
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Mermaid: current structure flowchart (10 journeys) → assets/pixelroads/journeys-current.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/journeys-current.webp">
-        <span><strong>assets/pixelroads/journeys-current.webp</strong><br>Mermaid: current structure flowchart (10 journeys)</span>
-      </div>
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/pixelroads/auth-walkthrough-poster.webp"
+        width="2600"
+        height="1506"
+        data-i18n-attr="aria-label:content.media.journeysCurrent.videoAria"
+        aria-label="Screen recording of the current PixelRoads product on staging"
+      >
+        <source src="../assets/pixelroads/auth-walkthrough.mp4" type="video/mp4" />
+      </video>
     </figure>
     <p class="cs-caption" data-i18n="content.caption.journeys">All ten journeys as they worked, mapped from staging screens and analytics.</p>
   </div>
 
   <div class="cs-description">
 
-    <p data-i18n="content.findings.intro">The headline: the platform worked, but it didn't measure what mattered. Here is what the audit found.</p>
+    <p data-i18n="content.findings.intro">The platform worked, but it did not measure what mattered.</p>
 
   </div>
 
   <section class="audit-board" aria-label="Audit findings">
 <div class="ab-head"><p class="ab-eyebrow" data-i18n="content.ab.eyebrow">Audit summary</p><h3 class="ab-headline" data-i18n="content.ab.headline">The platform works, but it doesn't measure what matters.</h3></div>
-<div class="ab-grid ab-grid--4">
+<div class="ab-grid ab-grid--4 ab-grid--summary">
 <div class="ab-mini reveal"><strong data-i18n="content.ab.sum.0.t">Blind measurement</strong><span data-i18n="content.ab.sum.0.b">No event tracks a campaign created or a payment made.</span></div>
 <div class="ab-mini reveal"><strong data-i18n="content.ab.sum.1.t">Creation is the core</strong><span data-i18n="content.ab.sum.1.b">37.6% of key events happen in Create campaign, and its final flow isn't defined.</span></div>
 <div class="ab-mini reveal"><strong data-i18n="content.ab.sum.2.t">An interface without a system</strong><span data-i18n="content.ab.sum.2.b">5+ button styles, 3 creation patterns and tables without empty states.</span></div>
@@ -242,21 +253,11 @@
 </tbody></table></div>
   </section>
 
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Contentsquare: Campaigns page heatmap → assets/pixelroads/campaigns-heatmap.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 10" data-placeholder-src="../assets/pixelroads/campaigns-heatmap.webp">
-        <span><strong>assets/pixelroads/campaigns-heatmap.webp</strong><br>Contentsquare: Campaigns page heatmap</span>
-      </div>
-    </figure>
-    <p class="cs-caption" data-i18n="content.caption.heatmap">Campaigns heatmap: people expand and open campaigns; the shortcut bar and filters barely get clicks.</p>
-  </div>
-
   <p class="cs-label" data-i18n="content.label.plan">02 · The improvement plan</p>
 
   <div class="cs-description">
 
-    <p data-i18n="content.plan.0">Each finding became a concrete improvement, and each improvement was mapped onto a proposed version of the journeys. I presented it to the team as an audit and concepts deck, then closed the open questions with the client before designing a single screen.</p>
+    <p data-i18n="content.plan.0">Each finding became an improvement on the journey map. I presented audit plus concepts, then closed open questions before designing screens.</p>
 
   </div>
 
@@ -290,42 +291,40 @@
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Mermaid: proposed structure flowchart (with M1–M12) → assets/pixelroads/journeys-proposed.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/journeys-proposed.webp">
-        <span><strong>assets/pixelroads/journeys-proposed.webp</strong><br>Mermaid: proposed structure flowchart (with M1–M12)</span>
-      </div>
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/pixelroads/flowchart-event-capture-poster.webp"
+        width="2604"
+        height="1440"
+        data-i18n-attr="aria-label:content.media.journeysProposed.videoAria"
+        aria-label="Flowchart of proposed journeys with completion events mapped"
+      >
+        <source src="../assets/pixelroads/flowchart-event-capture.mp4" type="video/mp4" />
+      </video>
     </figure>
     <p class="cs-caption" data-i18n="content.caption.proposed">The proposed journeys, with each improvement and measurement event placed where it happens.</p>
-  </div>
-
-  <div class="cs-description">
-
-    <p data-i18n="content.plan.1">The client's answers reshaped the scope: Native ads joined the home, dashboards became self-service and moved to top priority, the product needed Portuguese, English and Spanish, and the campaign › group › strategy hierarchy was confirmed as the backbone of the detail pages.</p>
-
   </div>
 
   <p class="cs-label" data-i18n="content.label.redesign">03 · The redesign</p>
 
   <div class="cs-description">
-
-    <p data-i18n="content.redesign.0">I built from the bottom up: foundations, then the design system, then components, screens and finally the flows that connect them. To move fast, I started in code: I prototyped in Claude and Cursor with the audit as context, then consolidated tokens and components in Figma, so design and code stayed in sync from day one.</p>
-
+    <p data-i18n="content.redesign.0">Foundations, system, components, screens, flows. I prototyped in code first, then synced tokens and components in Figma.</p>
   </div>
 
   <p class="cs-label cs-label--sub" data-i18n="content.label.foundations">Foundations</p>
 
   <div class="cs-description">
-
-    <p data-i18n="content.foundations.0">The guidelines fixed only three things: the logo, the brand concept and the primary yellow. On top of them I defined a dark theme by default with an optional light theme that follows the system setting until the user picks one, a type pairing, color roles, spacing and radius. Brand colors and logos live in tokens, so a new white-label brand can be slotted in without redesigning screens.</p>
-
+    <p data-i18n="content.foundations.0">Dark by default, light optional, full token set for type, color and spacing. Brands plug in through tokens for white label.</p>
   </div>
 
   <div class="full-width-section full-width-section--tight">
     <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Figma: foundations (color tokens, type, spacing, dark/light) → assets/pixelroads/foundations.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/foundations.webp">
-        <span><strong>assets/pixelroads/foundations.webp</strong><br>Figma: foundations (color tokens, type, spacing, dark/light)</span>
-      </div>
+      <img src="../assets/pixelroads/foundations.webp" alt="PixelRoads design tokens for color, type and spacing in dark and light" width="1920" height="1091" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.foundations.alt" />
     </figure>
     <p class="cs-caption" data-i18n="content.caption.foundations">Foundations: tokens for color, type and spacing, in dark and light.</p>
   </div>
@@ -345,29 +344,35 @@
 
   <p class="cs-label cs-label--sub" data-i18n="content.label.components">Components</p>
 
-  <div class="cs-description">
-
-    <p data-i18n="content.components.0">The audit decided which components came first: buttons in four levels (primary, secondary, tertiary, destructive), a currency field with inline validation, tables with loading, empty and error states, status pills, balance cards that explain each value, tabs, a side panel, alerts, a confirmation dialog, and the sidebar and header with "Create +".</p>
-
-  </div>
-
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Figma: component library (buttons, currency field, tables, status, balance cards) → assets/pixelroads/components.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/components.webp">
-        <span><strong>assets/pixelroads/components.webp</strong><br>Figma: component library (buttons, currency field, tables, status, balance cards)</span>
-      </div>
+  <div class="full-width-section full-width-section--compact cs-media-stack">
+    <figure class="media-card reveal">
+      <img src="../assets/pixelroads/components.webp" alt="PixelRoads component library: cards, buttons, tables and form fields" width="1920" height="708" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.components.alt" />
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.components">Priority components, each with every state the audit found missing.</p>
+    <p class="cs-caption cs-caption--tight" data-i18n="content.caption.components">Priority components and every state the audit flagged.</p>
   </div>
 
   <p class="cs-label cs-label--sub" data-i18n="content.label.screens">Screens</p>
 
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot reveal wide-shot--bleed">
-      <img src="../assets/pixelroads/shells.webp" alt="App shell across breakpoints" width="1600" height="504" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.shells.alt" />
+  <div class="full-width-section full-width-section--compact cs-media-stack">
+    <figure class="media-card reveal">
+      <img src="../assets/pixelroads/sidebar-component.webp" alt="PixelRoads sidebar and header with Create +" width="1920" height="939" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.sidebar.alt" />
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.shells">One app shell from mobile to wide desktop, with "Create +" always in the header.</p>
+    <p class="cs-caption cs-caption--tight" data-i18n="content.caption.sidebar">App chrome: flat nav and fixed Create +.</p>
+    <figure class="media-card reveal">
+      <img src="../assets/pixelroads/auth-screens.webp" alt="PixelRoads login and password recovery on desktop and mobile" width="1920" height="1187" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.authScreens.alt" />
+    </figure>
+    <p class="cs-caption cs-caption--tight" data-i18n="content.caption.authScreens">Auth: login, validation and password recovery.</p>
+    <figure class="media-card reveal">
+      <img src="../assets/pixelroads/auth-components.webp" alt="Auth UI components: captcha, footer, promoting card and Pixie mascot" width="1920" height="908" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.authComponents.alt" />
+    </figure>
+    <p class="cs-caption cs-caption--tight" data-i18n="content.caption.authComponents">Shared auth UI: captcha, promo card, Pixie.</p>
+    <figure class="media-card media-card--pair reveal">
+      <div class="media-card__grid">
+        <img src="../assets/pixelroads/onboarding.webp" alt="Guided onboarding and business profile setup" width="1440" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.onboarding.alt" />
+        <img src="../assets/pixelroads/cadastro-concluido.webp" alt="Registration complete confirmation" width="1280" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.cadastroConcluido.alt" />
+      </div>
+    </figure>
+    <p class="cs-caption cs-caption--tight" data-i18n="content.caption.onboarding">Onboarding before budget or payment can succeed.</p>
   </div>
 
   <article class="decision reveal">
@@ -381,36 +386,50 @@
     </dl>
   </article>
 
-  <section class="screenshot-layout">
-
-    <div class="screenshot-layout__container">
-
+  <section class="screenshot-layout screenshot-layout--recording">
+    <div class="screenshot-layout__container screenshot-layout__container--single">
       <div class="screenshot-layout__column">
         <div class="screenshot-layout__tall-tile reveal">
-          <img class="screenshot-layout__tall-image" src="../assets/pixelroads/home-sm.webp" alt="PixelRoads home on mobile" width="528" height="1146" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.homeSm.alt" />
+          <video
+            class="screenshot-layout__tall-image"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="../assets/pixelroads/empty-filled-sm-poster.webp"
+            width="584"
+            height="1206"
+            data-i18n-attr="aria-label:content.media.emptyFilled.videoAria"
+            aria-label="PixelRoads home on mobile, empty and filled states"
+          >
+            <source src="../assets/pixelroads/empty-filled-sm.mp4" type="video/mp4" />
+          </video>
         </div>
       </div>
-
-      <div class="screenshot-layout__column">
-        <div class="screenshot-layout__tall-tile reveal">
-          <img class="screenshot-layout__tall-image" src="../assets/pixelroads/campaign-sm.webp" alt="Campaign detail on mobile" width="528" height="1146" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.campaignSm.alt" />
-        </div>
-      </div>
-
     </div>
-
-    <p class="cs-caption" data-i18n="content.caption.homeCampaign">The home flags what blocks delivery; the campaign detail shows the campaign › group › strategy hierarchy.</p>
-
+    <p class="cs-caption" data-i18n="content.caption.homeMobile">The home surfaces what blocks delivery, with a single action on each card.</p>
   </section>
 
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Figma: edit strategy screen (desktop) → assets/pixelroads/strategy-edit.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 10" data-placeholder-src="../assets/pixelroads/strategy-edit.webp">
-        <span><strong>assets/pixelroads/strategy-edit.webp</strong><br>Figma: edit strategy screen (desktop)</span>
-      </div>
+  <div class="full-width-section full-width-section--compact cs-media-stack">
+    <figure class="media-card media-card--video reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/pixelroads/campanha-detalhes-poster.webp"
+        width="3424"
+        height="1880"
+        data-i18n-attr="aria-label:content.media.campanhaDetalhes.videoAria"
+        aria-label="Campaign detail on desktop with campaign, group and strategy hierarchy"
+      >
+        <source src="../assets/pixelroads/campanha-detalhes.mp4" type="video/mp4" />
+      </video>
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.strategy">Edit strategy, designed for operators: saved state, before and after, and the hierarchy always visible.</p>
+    <p class="cs-caption cs-caption--tight" data-i18n="content.caption.campanhaDetalhes">Campaign detail: hierarchy stays visible.</p>
   </div>
 
   <p class="cs-label cs-label--sub" data-i18n="content.label.flows">Flows</p>
@@ -426,32 +445,32 @@
     </dl>
   </article>
 
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Figma: campaign creation flow (all steps side by side) → assets/pixelroads/create-campaign-flow.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/create-campaign-flow.webp">
-        <span><strong>assets/pixelroads/create-campaign-flow.webp</strong><br>Figma: campaign creation flow (all steps side by side)</span>
-      </div>
+  <div class="full-width-section full-width-section--compact cs-media-stack">
+    <figure class="media-card media-card--video reveal">
+      <video
+        class="nft-card-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="../assets/pixelroads/campaign-creation-verba-poster.webp"
+        width="3424"
+        height="1880"
+        data-i18n-attr="aria-label:content.media.createFlow.videoAria"
+        aria-label="Campaign creation with advertisers and budget handled inside the flow"
+      >
+        <source src="../assets/pixelroads/campaign-creation-verba.mp4" type="video/mp4" />
+      </video>
     </figure>
-    <p class="cs-caption" data-i18n="content.caption.createFlow">Campaign creation, step by step, from format to confirmation.</p>
-  </div>
-
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Figma: add budget → payment → confirmation flow → assets/pixelroads/budget-flow.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/budget-flow.webp">
-        <span><strong>assets/pixelroads/budget-flow.webp</strong><br>Figma: add budget → payment → confirmation flow</span>
-      </div>
-    </figure>
-    <p class="cs-caption" data-i18n="content.caption.budgetFlow">Adding budget: the business profile is checked first, errors explain the next step, and payment is confirmed.</p>
+    <p class="cs-caption cs-caption--tight" data-i18n="content.caption.createFlow">Creation: advertisers and budget stay in the flow.</p>
   </div>
 
   <p class="cs-label" data-i18n="content.label.handoff">04 · Handoff</p>
 
   <div class="cs-description">
 
-    <p data-i18n="content.handoff.0">The last week was about making the work usable without me. The remaining pages were delivered as templates on top of the priority ones, and everything was handed over in a recorded session.</p>
-
+    <p data-i18n="content.handoff.0">Templates for the remaining pages, measurement plan and a recorded walkthrough for the dev team.</p>
   </div>
 
   <ul class="signals">
@@ -466,15 +485,30 @@
 
   </ul>
 
-  <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <!-- PLACEHOLDER: Figma: handoff page / annotated specs (or prototype screenshot) → assets/pixelroads/handoff.webp, then replace this div with an <img> -->
-      <div class="media-placeholder" style="aspect-ratio:16 / 9" data-placeholder-src="../assets/pixelroads/handoff.webp">
-        <span><strong>assets/pixelroads/handoff.webp</strong><br>Figma: handoff page / annotated specs (or prototype screenshot)</span>
+  <section class="screenshot-layout screenshot-layout--recording">
+    <div class="screenshot-layout__container screenshot-layout__container--single">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <video
+            class="screenshot-layout__tall-image"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="../assets/pixelroads/settings-sm-poster.webp"
+            width="584"
+            height="1206"
+            data-i18n-attr="aria-label:content.media.handoffSettings.videoAria"
+            aria-label="Mobile account and company settings in the redesign"
+          >
+            <source src="../assets/pixelroads/settings-sm.mp4" type="video/mp4" />
+          </video>
+        </div>
       </div>
-    </figure>
+    </div>
     <p class="cs-caption" data-i18n="content.caption.handoff">Handoff: annotated specs, tokens and the coded prototype the team builds from.</p>
-  </div>
+  </section>
 
   <p class="cs-label" data-i18n="content.label.outcomes">Outcomes</p>
 
