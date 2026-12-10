@@ -576,7 +576,7 @@
   align-items: center;
   gap: var(--space-2xs);
   max-width: min(540px, calc(100% - 2 * var(--page-gutter)));
-  margin: 0 auto var(--space-lg);
+  margin: 0 auto var(--space-xl);
   padding: 0 var(--page-gutter);
   text-align: center;
 }
@@ -1576,10 +1576,6 @@ body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding .wide
 /* PixelRoads: roomier rhythm, wider copy blocks, bordered media cards. */
 body[data-i18n-page="case-studies/pixelroads"] {
   --pr-text-max: min(720px, calc(100% - 2 * var(--page-gutter)));
-}
-
-body[data-i18n-page="case-studies/pixelroads"] .cs-meta-panel--brief {
-  margin-bottom: var(--space-xl);
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .cs-label {

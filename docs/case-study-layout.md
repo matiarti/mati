@@ -12,7 +12,7 @@ All work case studies share `case-study.css`. Mobile product shots use **screens
 
 | Pattern | HTML |
 |--------|------|
-| Meta | `cs-meta-panel` wraps optional `cs-meta-panel__actions` (site link) + `cs-meta` |
+| Meta brief | `cs-meta-panel cs-meta-panel--brief`: optional `cs-site-link`, then `cs-meta-brief__lead` (role), `cs-meta-brief__line` (timeline · team), `cs-meta-brief__line--muted` (scope · output or extra) |
 | Pair | `screenshot-layout` + `screenshot-layout__container` |
 | Trio | + `screenshot-layout__container--trio` |
 | Single | + `screenshot-layout__container--single` |
