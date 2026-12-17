@@ -4,8 +4,8 @@
   },
   "content.subtitle": "Making a financial plan feel like a conversation.",
   "content.meta.role": "Product Designer, Onboarding",
-  "content.meta.team": "3 devs, 2 designers / researchers",
-  "content.meta.company": "Mid-size US startup",
+  "content.meta.team": "3 devs · 2 design",
+  "content.meta.company": "US fintech startup",
   "content.desc.0": "Origin is a US financial planning startup. I worked on the onboarding team, where new users share their personal, household and financial details so Origin can build their plan.",
   "content.desc.1": "I worked on many fronts, but mostly with a small group of three developers and two designers who also ran research, and directly with the CEO on the onboarding flow.",
   "content.caption.1": "Four short chapters: personal, household, finances, retirement.",
@@ -19,5 +19,9 @@
   "content.decision.problem.8": "The team had strong opinions about what to ask and when.",
   "content.decision.options.9": "Debate internally · Interview users and test hypotheses",
   "content.decision.call.10": "I interviewed many users to gather feedback and validate hypotheses, then took the findings straight into reviews with the CEO.",
-  "content.decision.tradeoff.11": "Research took time up front, in exchange for decisions the team could stand behind."
+  "content.decision.tradeoff.11": "Research took time up front, in exchange for decisions the team could stand behind.",
+  "content.meta.badge.0": "Product",
+  "content.meta.badge.1": "Onboarding",
+  "content.meta.badge.2": "Research",
+  "content.meta.timeline": "2022 – 2023"
 }

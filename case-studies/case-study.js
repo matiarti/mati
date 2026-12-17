@@ -50,3 +50,59 @@ if (csVideos.length) {
 
   csVideos.forEach((video) => videoObserver.observe(video));
 }
+
+document.querySelectorAll('[data-cs-compare]').forEach((root) => {
+  const slider = root.querySelector('.cs-compare__slider');
+  const beforeWrap = root.querySelector('.cs-compare__before-wrap');
+  const beforeImg = root.querySelector('.cs-compare__before');
+  const divider = root.querySelector('.cs-compare__divider');
+  if (!slider || !beforeWrap || !divider || !beforeImg) return;
+
+  const syncBeforeSize = () => {
+    beforeImg.style.width = `${root.offsetWidth}px`;
+    beforeImg.style.height = `${root.offsetHeight}px`;
+  };
+
+  const setPosition = (percent) => {
+    const value = Math.min(100, Math.max(0, percent));
+    beforeWrap.style.width = `${value}%`;
+    divider.style.left = `${value}%`;
+  };
+
+  const afterImg = root.querySelector('.cs-compare__after');
+  const scheduleSync = () => requestAnimationFrame(syncBeforeSize);
+
+  if (afterImg?.complete) scheduleSync();
+  else afterImg?.addEventListener('load', scheduleSync, { once: true });
+
+  syncBeforeSize();
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(scheduleSync).observe(root);
+  } else {
+    window.addEventListener('resize', scheduleSync);
+  }
+
+  setPosition(Number(slider.value));
+  slider.addEventListener('input', () => setPosition(Number(slider.value)));
+});
+
+document.querySelectorAll('[data-browser-embed-scroll]').forEach((viewport) => {
+  const img = viewport.querySelector('img');
+  if (!img) return;
+
+  const captureWidth = Number(viewport.dataset.scrollCaptureWidth) || 1440;
+  const initialY = Number(viewport.dataset.scrollInitialY) || 0;
+
+  const applyInitialScroll = () => {
+    if (!initialY || !img.clientWidth) return;
+    const scale = img.clientWidth / captureWidth;
+    viewport.scrollTop = Math.round(initialY * scale);
+  };
+
+  if (img.complete) applyInitialScroll();
+  else img.addEventListener('load', applyInitialScroll, { once: true });
+
+  if (typeof ResizeObserver !== 'undefined' && initialY) {
+    new ResizeObserver(applyInitialScroll).observe(img);
+  }
+});

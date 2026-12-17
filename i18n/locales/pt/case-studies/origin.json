@@ -4,8 +4,8 @@
   },
   "content.subtitle": "Fazer um plano financeiro parecer uma conversa.",
   "content.meta.role": "Product designer, onboarding",
-  "content.meta.team": "3 devs, 2 designers / pesquisadores",
-  "content.meta.company": "Startup americana de porte médio",
+  "content.meta.team": "3 devs · 2 design",
+  "content.meta.company": "US fintech startup",
   "content.desc.0": "A Origin é uma startup americana de planejamento financeiro. Trabalhei no time de onboarding, onde novos usuários compartilham dados pessoais, domésticos e financeiros para a Origin montar o plano deles.",
   "content.desc.1": "Atuei em várias frentes, mas principalmente com um grupo pequeno de três desenvolvedores e dois designers que também faziam pesquisa, e direto com o CEO no fluxo de onboarding.",
   "content.caption.1": "Quatro capítulos curtos: pessoal, lar, finanças, aposentadoria.",
@@ -19,5 +19,9 @@
   "content.decision.problem.8": "O time tinha opiniões fortes sobre o que perguntar e quando.",
   "content.decision.options.9": "Debater internamente · Entrevistar usuários e testar hipóteses",
   "content.decision.call.10": "Entrevistei muitos usuários para coletar feedback e validar hipóteses e levei os achados direto para revisões com o CEO.",
-  "content.decision.tradeoff.11": "A pesquisa consumiu tempo no início, em troca de decisões que o time podia defender."
+  "content.decision.tradeoff.11": "A pesquisa consumiu tempo no início, em troca de decisões que o time podia defender.",
+  "content.meta.badge.0": "Produto",
+  "content.meta.badge.1": "Onboarding",
+  "content.meta.badge.2": "Pesquisa",
+  "content.meta.timeline": "2022 – 2023"
 }

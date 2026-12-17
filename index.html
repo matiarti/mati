@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
 <link href="https://api.fontshare.com/v2/css?f[]=archivo@400,500,600,700,400i&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=20261202-device" />
+<link rel="stylesheet" href="styles.css?v=20261216-case-card-logo" />
   <link rel="preload" as="image" href="assets/mati-640.webp" type="image/webp" fetchpriority="high" />
 </head>
 <body class="antialiased" data-i18n-page="home">
@@ -63,13 +63,13 @@
           <div class="dropdown-menu" data-dropdown-menu>
             <a class="dropdown-item" href="/case-studies/gotherapy"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
             <a class="dropdown-item" href="/case-studies/forkeen"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
-            <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
             <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
+            <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
             <a class="dropdown-item" href="/case-studies/console"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
-            <a class="dropdown-item" href="/case-studies/finbold"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
             <a class="dropdown-item" href="/case-studies/origin"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
             <a class="dropdown-item" href="/case-studies/zigloo"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
             <a class="dropdown-item" href="/case-studies/combine"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
+
           </div>
         </div>
         <a href="/about" class="nav-btn" data-i18n="nav.about">About</a>
@@ -86,12 +86,10 @@
           </div>
         </div>
         <div class="nav-utilities">
-          <div class="lang-switch" data-lang-switch data-active="en" role="group" aria-label="Language" data-i18n-attr="aria-label:nav.langSwitchAria">
-            <button type="button" class="lang-switch__option" data-lang-option="pt" aria-pressed="false">PT</button>
-            <button type="button" class="lang-switch__option" data-lang-option="en" aria-pressed="true">EN</button>
-            <span class="lang-switch__thumb" aria-hidden="true"></span>
-          </div>
-          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme" data-i18n-attr="aria-label:nav.themeAria">
+          <button type="button" class="nav-control theme-toggle lang-toggle" data-lang-toggle data-active="en" aria-label="Toggle language" data-i18n-attr="aria-label:nav.langSwitchAria">
+            <span class="lang-toggle__label" data-lang-toggle-label aria-hidden="true">EN</span>
+          </button>
+          <button type="button" class="nav-control theme-toggle" data-theme-toggle aria-label="Toggle color theme" data-i18n-attr="aria-label:nav.themeAria">
             <svg class="theme-toggle__icon theme-toggle__icon--sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="12" cy="12" r="4.25" fill="#F5A623"/>
               <g stroke="#F5A623" stroke-width="1.75" stroke-linecap="round">
@@ -142,160 +140,134 @@
     </div>
   </section>
 
-  <section id="work" class="work-grid">
-    <div class="grid bento-grid">
+  <section id="work" class="work-selected">
+    <div class="work-selected__inner">
+      <h2 class="work-selected__heading reveal" data-i18n="home.selectedWork">Selected work</h2>
+      <div class="case-card-grid">
 
-      <div class="card bento-item bento-item--lg bento-item--phone-showcase reveal" id="work-combine">
-        <a class="case-link" href="/case-studies/combine">
-          <div class="flat-tile flat-tile--phone-centered">
-            <div class="device-frame device-frame--light">
-              <span class="device-frame__notch" aria-hidden="true"></span>
-              <video
-                class="device-frame__media nft-card-video"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="metadata"
-                poster="assets/work/combine-trusted-poster.jpg"
-                width="374"
-                height="810"
-                aria-label="Combine calculator screen recording"
-              >
-                <source src="assets/work/combine-trusted.mp4" type="video/mp4" />
-              </video>
+
+        <article class="case-card reveal">
+          <a class="case-card__link" href="/case-studies/gotherapy">
+            <div class="case-card__media">
+              <img
+                src="assets/gotherapy/home-lg.webp"
+                alt="GoTherapy mobile app daily report with brand visuals"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+                data-i18n-attr="alt:home.cards.gotherapy.imageAlt"
+              />
             </div>
-            <div class="tile-hover-label"><span>Combine Calculator</span></div>
-          </div>
-        </a>
-      </div>
-
-      <div class="card bento-item bento-item--lg bento-item--phone-showcase reveal" id="work-gotherapy-app">
-        <a class="case-link" href="/case-studies/gotherapy">
-          <div class="flat-tile flat-tile--phone-centered">
-            <div class="device-frame device-frame--light">
-              <span class="device-frame__notch" aria-hidden="true"></span>
-              <video
-                class="device-frame__media nft-card-video"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="metadata"
-                poster="assets/work/gotherapy-app-home-poster.jpg"
-                width="400"
-                height="870"
-                aria-label="GoTherapy native app, client home and therapist booking"
-              >
-                <source src="assets/work/gotherapy-app-home.mp4?v=20261202" type="video/mp4" />
-              </video>
+            <div class="case-card__body">
+              <div class="case-card__tags-row">
+                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/GoTherapy-1.svg" alt="" width="32" height="32" decoding="async" /></span>
+                <ul class="case-card__tags" aria-label="Scope" data-i18n-attr="aria-label:home.cards.tagsAria">
+                  <li class="case-card__tag" data-i18n="home.cards.gotherapy.tag0">Brand</li>
+                  <li class="case-card__tag" data-i18n="home.cards.gotherapy.tag1">Product</li>
+                  <li class="case-card__tag" data-i18n="home.cards.gotherapy.tag2">Design system</li>
+                </ul>
+              </div>
+              <div class="case-card__foot">
+                <h3 class="case-card__title" data-i18n="home.cards.gotherapy.title">From about €1k a month to €1k a day (avg.): directory to practice platform.</h3>
+                <span class="case-card__cta"><span data-i18n="home.cards.gotherapy.cta">View GoTherapy</span> →</span>
+              </div>
             </div>
-            <div class="tile-hover-label"><span>GoTherapy app</span></div>
-          </div>
-        </a>
-      </div>
+          </a>
+        </article>
 
-      <div class="three-card bento-item bento-item--sm reveal" id="work-summa-brasil">
-        <div class="three-content three-content--media three-content--summa-brasil">
-          <img
-            class="three-content__media three-content__media--summa-brasil"
-            src="assets/work/summa-brasil-home.gif"
-            alt="Summa Brasil"
-            width="800"
-            height="600"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-        <div class="tile-hover-label"><span>Summa Brasil</span></div>
-      </div>
-      <div class="three-card bento-item bento-item--sm reveal" id="work-learnsignal">
-        <div class="three-content three-content--media three-content--brand">
-          <img
-            class="three-content__media"
-            src="assets/work/learnsignal.gif"
-            alt="LearnSignal logo animation"
-            width="800"
-            height="600"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-        <div class="tile-hover-label"><span>LearnSignal</span></div>
-      </div>
-      <div class="three-card bento-item bento-item--sm reveal" id="work-forkeen">
-        <div class="three-content three-content--video">
-          <video
-            class="nft-card-video three-content__video"
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-            poster="assets/nft/aapl-2020-poster.jpg"
-            width="640"
-            height="640"
-            aria-label="NFT card animation: Apple Inc. (AAPL), 2020"
-          >
-            <source src="assets/nft/aapl-2020.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="tile-hover-label"><span>NFT Card</span></div>
-      </div>
-
-      <a class="media-tile bento-item bento-item--wide reveal" href="/case-studies/forkeen" id="work-forkeen-site">
-        <div class="forkeen-bento forkeen-bento--embed" aria-hidden="true">
-          <div class="forkeen-bento__grid">
-            <div class="forkeen-bento__col">
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-logo.webp" alt="" width="742" height="742" loading="lazy" decoding="async" /></figure>
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-metrics.webp" alt="" width="742" height="149" loading="lazy" decoding="async" /></figure>
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-product.webp" alt="" width="742" height="744" loading="lazy" decoding="async" /></figure>
+        <article class="case-card reveal">
+          <a class="case-card__link" href="/case-studies/forkeen">
+            <div class="case-card__media">
+              <img
+                src="assets/forkeen/home-lg.webp"
+                alt="Speaking on a panel at a product design conference"
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+                data-i18n-attr="alt:home.cards.forkeen.imageAlt"
+              />
             </div>
-            <div class="forkeen-bento__col">
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-phone.webp" alt="" width="742" height="743" loading="lazy" decoding="async" /></figure>
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-wordmark.webp" alt="" width="742" height="404" loading="lazy" decoding="async" /></figure>
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-research.webp" alt="" width="742" height="491" loading="lazy" decoding="async" /></figure>
+            <div class="case-card__body">
+              <div class="case-card__tags-row">
+                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/Forkeen-1.svg" alt="" width="32" height="32" decoding="async" /></span>
+                <ul class="case-card__tags" aria-label="Scope" data-i18n-attr="aria-label:home.cards.tagsAria">
+                  <li class="case-card__tag" data-i18n="home.cards.forkeen.tag0">Business</li>
+                  <li class="case-card__tag" data-i18n="home.cards.forkeen.tag1">Sales</li>
+                  <li class="case-card__tag" data-i18n="home.cards.forkeen.tag2">Hiring &amp; mentoring</li>
+                </ul>
+              </div>
+              <div class="case-card__foot">
+                <h3 class="case-card__title" data-i18n="home.cards.forkeen.title">About $124k in year-one revenue from a US-based product agency.</h3>
+                <span class="case-card__cta"><span data-i18n="home.cards.forkeen.cta">View Forkeen</span> →</span>
+              </div>
             </div>
-            <div class="forkeen-bento__col">
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-data.webp" alt="" width="742" height="384" loading="lazy" decoding="async" /></figure>
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-founder.webp" alt="" width="742" height="986" loading="lazy" decoding="async" /></figure>
-              <figure class="forkeen-bento__tile"><img src="assets/forkeen/bento/tile-clients.webp" alt="" width="742" height="265" loading="lazy" decoding="async" /></figure>
+          </a>
+        </article>
+
+        <article class="case-card reveal">
+          <a class="case-card__link" href="/case-studies/pixelroads">
+            <div class="case-card__media">
+              <img
+                src="assets/pixelroads/campanhas-single.webp"
+                alt=""
+                width="1430"
+                height="806"
+                loading="lazy"
+                decoding="async"
+                data-i18n-attr="alt:home.cards.pixelroads.imageAlt"
+              />
             </div>
-          </div>
-        </div>
-        <div class="tile-hover-label"><span>Forkeen</span></div>
-      </a>
-      <div class="three-card bento-item bento-item--narrow reveal" id="work-editorial">
-        <div class="three-content three-content--lottie">
-          <dotlottie-player
-            class="three-content__lottie editorial-lottie"
-            src="assets/work/icons.json"
-            autoplay
-            loop
-            mode="normal"
-            background="transparent"
-            aria-label="Stocklytics icons motion"
-          ></dotlottie-player>
-        </div>
-        <div class="tile-hover-label"><span>Stocklytics icons</span></div>
-      </div>
+            <div class="case-card__body">
+              <div class="case-card__tags-row">
+                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/PixelRoads-2.svg" alt="" width="32" height="32" decoding="async" /></span>
+                <ul class="case-card__tags" aria-label="Scope" data-i18n-attr="aria-label:home.cards.tagsAria">
+                  <li class="case-card__tag" data-i18n="home.cards.pixelroads.tag0">Audit</li>
+                  <li class="case-card__tag" data-i18n="home.cards.pixelroads.tag1">Design system</li>
+                  <li class="case-card__tag" data-i18n="home.cards.pixelroads.tag2">Redesign</li>
+                  <li class="case-card__tag" data-i18n="home.cards.pixelroads.tag3">Handoff</li>
+                </ul>
+              </div>
+              <div class="case-card__foot">
+                <h3 class="case-card__title" data-i18n="home.cards.pixelroads.title">Four-week audit, design system, and full redesign for an ad platform.</h3>
+                <span class="case-card__cta"><span data-i18n="home.cards.pixelroads.cta">View PixelRoads</span> →</span>
+              </div>
+            </div>
+          </a>
+        </article>
 
-      <div class="home-vrib-band bento-item bento-item--full reveal" aria-label="VRIB project page on forkeen.com" data-i18n-attr="aria-label:home.vribVideoAria">
-        <video
-          class="nft-card-video home-vrib-band__video"
-          autoplay
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="assets/forkeen/vrib-work-poster.webp"
-          width="1920"
-          height="1080"
-        >
-          <source src="https://forkeen.com/storage/videos/vrib-1.mp4" type="video/mp4" />
-        </video>
-      </div>
+        <article class="case-card reveal">
+          <a class="case-card__link" href="/case-studies/certta">
+            <div class="case-card__media">
+              <img
+                src="assets/certta/home-lg.webp"
+                alt=""
+                width="1440"
+                height="900"
+                loading="lazy"
+                decoding="async"
+                data-i18n-attr="alt:home.cards.certta.imageAlt"
+              />
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__tags-row">
+                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/Certta.svg" alt="" width="32" height="32" decoding="async" /></span>
+                <ul class="case-card__tags" aria-label="Scope" data-i18n-attr="aria-label:home.cards.tagsAria">
+                  <li class="case-card__tag" data-i18n="home.cards.certta.tag0">Audit</li>
+                  <li class="case-card__tag" data-i18n="home.cards.certta.tag1">Visual redesign</li>
+                  <li class="case-card__tag" data-i18n="home.cards.certta.tag2">Design system</li>
+                </ul>
+              </div>
+              <div class="case-card__foot">
+                <h3 class="case-card__title" data-i18n="home.cards.certta.title">New visual layer for an identity platform, on its design system.</h3>
+                <span class="case-card__cta"><span data-i18n="home.cards.certta.cta">View Certta Pro</span> →</span>
+              </div>
+            </div>
+          </a>
+        </article>
 
+      </div>
     </div>
   </section>
 
@@ -303,8 +275,8 @@
     <div class="footer-inner">
       <div class="footer-cta-panel">
         <canvas class="footer-pond-canvas" id="footerPond" aria-hidden="true"></canvas>
-        <a href="https://wa.me/5511945882338" class="footer-cta-link" target="_blank" rel="noopener noreferrer">
-          <span class="sr-only" id="footerCtaText" data-i18n="footer.ctaMark">Give me a ring</span>
+        <a href="https://calendly.com/mati-zhao/30min" class="footer-cta-link" target="_blank" rel="noopener noreferrer">
+          <span class="sr-only" id="footerCtaText" data-i18n="footer.ctaMark">Quick call?</span>
           <div class="footer-cta-mark">
             <canvas class="footer-ascii-mark" id="footerCtaMark" aria-hidden="true"></canvas>
           </div>
@@ -326,18 +298,17 @@
             <a href="mailto:mati@forkeen.com"><span data-i18n="footer.email">Email</span></a>
             <a href="https://wa.me/5511945882338" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.whatsapp">WhatsApp</span></a>
             <a href="https://www.linkedin.com/in/himati" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.linkedin">LinkedIn</span></a>
-            <span title="Discord: himati" data-i18n-attr="title:footer.discordTitle"><span data-i18n="footer.discord">Discord</span></span>
           </span>
         </div>
       </div>
     </div>
   </section>
 
-  <script src="vendor/dotlottie/dotlottie-player.js" defer></script>
   <script src="vendor/ascii-koi/pond.js"></script>
   <script src="hero-koi.js"></script>
   <script src="footer-ascii-cta.js"></script>
   <script src="i18n/i18n.js" data-base="i18n"></script>
-  <script src="script.js"></script>
+  <script src="published-cases.js"></script>
+<script src="script.js?v=20261216-nav-controls"></script>
 </body>
 </html>

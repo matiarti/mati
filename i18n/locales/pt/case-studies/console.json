@@ -5,8 +5,8 @@
   "content.subtitle": "Da marca ao código, dentro do time de produto de um fundo.",
   "content.meta.role": "Design engineer",
   "content.meta.timeline": "2023 – out. 2026",
-  "content.meta.team": "CEO, CTO, 2 desenvolvedores",
-  "content.meta.scope": "Marca · Site · Portal · Ferramentas de IA",
+  "content.meta.team": "CEO · CTO · 2 devs",
+  "content.meta.scope": "Brand · portal · AI",
   "content.desc.0": "A Console começou como marca e site de um fundo de investimento e virou a plataforma interna do time. Estive lá em toda a jornada, ao lado do CEO, do CTO e de dois desenvolvedores.",
   "content.desc.1": "Criei a marca primeiro, depois modelei o site e desenhei um portal para gestores do fundo. Com o tempo o portal virou ambiente de código, e meu papel também: recebia pedidos do time e colocava direto no código.",
   "content.caption.1": "O site nos temas escuro e claro.",
@@ -25,5 +25,8 @@
   "content.decision.problem.12": "O time precisava dos dados (notícias, preços, ordens) onde já trabalhava.",
   "content.decision.options.13": "Construir mais telas · Conectar os dados às ferramentas de IA",
   "content.decision.call.14": "Construí plugins, conectores e automações do Claude em cima da Console, muitas coisas que eu nunca tinha feito antes.",
-  "content.decision.tradeoff.15": "Curva de aprendizado íngreme e trabalho novo de segurança e autenticação."
+  "content.decision.tradeoff.15": "Curva de aprendizado íngreme e trabalho novo de segurança e autenticação.",
+  "content.meta.badge.0": "Marca",
+  "content.meta.badge.1": "Site",
+  "content.meta.badge.2": "Portal"
 }

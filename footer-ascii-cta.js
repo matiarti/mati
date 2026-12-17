@@ -9,7 +9,7 @@
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const textEl = document.getElementById("footerCtaText");
-  const ctaText = () => (textEl?.textContent?.trim() || "Give me a ring");
+  const ctaText = () => (textEl?.textContent?.trim() || "Quick call?");
   const display = '"Archivo", system-ui, sans-serif';
   const panelW = () => panel.getBoundingClientRect().width;
   const narrow = () => panelW() < 520;

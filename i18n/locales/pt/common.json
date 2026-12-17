@@ -18,7 +18,7 @@
     "copyright": "Copyright",
     "madeInSP": "Feito em São Paulo",
     "madeInSPAbout": "São Paulo, Brasil",
-    "ctaMark": "Me chama",
+    "ctaMark": "Chamada rápida?",
     "getInTouch": "Fale comigo",
     "getInTouchSr": "Me chama no WhatsApp",
     "email": "E-mail",
@@ -30,11 +30,14 @@
   "meta": {
     "labels": {
       "role": "Papel",
+      "company": "Empresa",
+      "result": "Resultado",
       "timeline": "Cronograma",
       "team": "Time",
       "market": "Mercado",
       "scope": "Escopo",
       "output": "Entrega",
+      "deliverable": "Entrega",
       "problem": "Problema",
       "options": "Opções",
       "call": "Decisão",
@@ -45,5 +48,12 @@
   },
   "time": {
     "localSuffix": "horário local"
+  },
+  "toc": {
+    "backToWork": "Voltar ao trabalho",
+    "overview": "Visão geral",
+    "onThisPage": "Nesta página",
+    "collapse": "Recolher seções",
+    "expand": "Expandir seções"
   }
 }

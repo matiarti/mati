@@ -5,8 +5,8 @@
   "content.subtitle": "Build money skills, one block at a time.",
   "content.meta.role": "Brand &amp; Mobile App Designer",
   "content.meta.timeline": "Sep – Oct 2025",
-  "content.meta.team": "Solo, reviewed by the investor",
-  "content.meta.scope": "Brand · Mobile app",
+  "content.meta.team": "Solo · investor review",
+  "content.meta.scope": "Brand · iOS app",
   "content.desc.0": "Zigloo is a family money app: parents fund goals and milestones, and kids learn to save, invest and donate. An investor hired me to create the brand and design the app.",
   "content.desc.1": "I worked mostly alone, with the freedom to take a bold, playful concept. The investor reviewed and tested every round himself, and I handed the project to his development team.",
   "content.caption.1": "One app, two roles: parent and child.",
@@ -15,5 +15,8 @@
   "content.decision.problem.4": "Parents and kids need very different things from the same money.",
   "content.decision.options.5": "Two apps · One app with role-based flows",
   "content.decision.call.6": "A single app where you choose parent or child at onboarding, and each role gets its own home, goals and permissions.",
-  "content.decision.tradeoff.7": "Two audiences in one app, so most screens needed a parent and a child version."
+  "content.decision.tradeoff.7": "Two audiences in one app, so most screens needed a parent and a child version.",
+  "content.meta.badge.0": "Brand",
+  "content.meta.badge.1": "Mobile app",
+  "content.meta.badge.2": "Family finance"
 }

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GoTherapy booking journey</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8f9fb;
+        --fg: #1a1a1a;
+      }
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #1a1a1e;
+        --fg: #e8e9ee;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: clamp(16px, 3vw, 28px);
+        background: var(--bg);
+        color: var(--fg);
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      #diagram-host {
+        display: flex;
+        justify-content: center;
+        overflow-x: auto;
+      }
+      #diagram-host svg {
+        max-width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="diagram-host" role="img" aria-label="GoTherapy booking journey flowchart"></div>
+    <script type="module">
+      const MERMAID_CHART_ID = "df054654-db70-4698-adf0-a9984b13aabd";
+      const host = document.getElementById("diagram-host");
+
+      function getSiteTheme() {
+        try {
+          const parentTheme = window.parent?.document?.documentElement?.getAttribute("data-theme");
+          return parentTheme === "dark" ? "dark" : "light";
+        } catch {
+          return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      }
+
+      function applyChromeTheme(theme) {
+        if (theme === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        } else {
+          document.documentElement.removeAttribute("data-theme");
+        }
+      }
+
+      async function loadBundledSvg(theme) {
+        const path = theme === "dark" ? "./booking-journey-dark.svg" : "./booking-journey.svg";
+        const response = await fetch(path);
+        if (!response.ok) return false;
+        host.innerHTML = await response.text();
+        return true;
+      }
+
+      async function loadLocalMmd() {
+        const { default: mermaid } = await import(
+          "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs"
+        );
+        mermaid.initialize({
+          startOnLoad: false,
+          securityLevel: "loose",
+          theme: "base",
+          themeVariables: {
+            fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
+            fontSize: "14px",
+          },
+          flowchart: {
+            htmlLabels: true,
+            curve: "basis",
+            padding: 12,
+          },
+        });
+        const response = await fetch("./booking-journey.mmd");
+        if (!response.ok) throw new Error("booking-journey.mmd missing");
+        const definition = await response.text();
+        const { svg } = await mermaid.render("booking-journey-diagram", definition);
+        host.innerHTML = svg;
+      }
+
+      async function loadRemoteImg(theme) {
+        const url = `https://mermaid.ai/raw/${MERMAID_CHART_ID}?theme=${theme}&format=svg`;
+        return new Promise((resolve) => {
+          const img = document.createElement("img");
+          img.alt = "Booking journey flowchart";
+          img.style.maxWidth = "100%";
+          img.style.height = "auto";
+          img.onload = () => {
+            host.replaceChildren(img);
+            resolve(true);
+          };
+          img.onerror = () => resolve(false);
+          img.src = url;
+        });
+      }
+
+      async function render() {
+        const theme = getSiteTheme();
+        applyChromeTheme(theme);
+        if (await loadBundledSvg(theme)) return;
+        try {
+          await loadLocalMmd();
+          return;
+        } catch {
+          /* mermaid CDN or .mmd unavailable */
+        }
+        if (!(await loadRemoteImg(theme))) {
+          host.textContent = "Diagram preview unavailable. Use the Mermaid Chart link below.";
+        }
+      }
+
+      await render();
+
+      try {
+        const parentRoot = window.parent.document.documentElement;
+        new MutationObserver(() => {
+          render().catch(() => {});
+        }).observe(parentRoot, { attributes: true, attributeFilter: ["data-theme"] });
+      } catch {
+        /* cross-origin or file:// */
+      }
+    </script>
+  </body>
+</html>

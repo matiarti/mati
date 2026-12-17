@@ -5,7 +5,7 @@
   "content.subtitle": "Uma nova camada visual para uma plataforma de identidade, construída sobre o próprio design system.",
   "content.meta.role": "Consultor de product design",
   "content.meta.timeline": "set. – nov. 2026",
-  "content.meta.team": "3 squads de 4 a 6 · PMs, designers, devs e stakeholders",
+  "content.meta.team": "3 squads · 4–6 each",
   "content.meta.teams": "3 squads de 4 a 6 pessoas",
   "content.meta.worked with": "PMs, designers, devs e stakeholders",
   "content.meta.scope": "Auditoria · Redesign visual · Design system",
@@ -14,7 +14,7 @@
   "content.media.consultasSm.alt": "Lista de consultas do Certta Pro no mobile",
   "content.caption.hero": "A home e a lista de consultas redesenhadas: o mesmo produto, uma linguagem visual só no desktop e no mobile.",
   "content.label.brief": "O brief",
-  "content.brief.0": "Entrei pela Forkeen, meu estúdio, em um contrato curto e mão na massa, trabalhando com três squads de produto, seus PMs, designers, desenvolvedores e stakeholders, com uma call diária para feedback no mesmo dia.",
+  "content.brief.0": "Em um contrato curto e mão na massa, trabalhei com três squads de produto, seus PMs, designers, desenvolvedores e stakeholders, com uma call diária para feedback no mesmo dia.",
   "content.brief.1": "O escopo foi propositalmente estreito: uma nova camada visual. Nenhuma regra de negócio mudou, nenhuma etapa de fluxo saiu, nenhuma feature nova. O redesign atualiza como o produto se apresenta, não o que ele faz.",
   "content.phase.0.title": "01 · Pesquisa e auditoria",
   "content.phase.0.body": "Auditoria de produto, inventário visual, checagem WCAG e benchmark de mercado.",
@@ -57,6 +57,9 @@
   "content.principle.3.body": "Sem progresso, seleção e status à vista, a confirmação acontece fora do produto.",
   "content.visual.0": "A marca da Certta já era moderna; o produto ainda não falava a mesma língua. A nova camada usa o navy da marca no cromo, para a moldura recuar e o dado avançar. Verde só para ação e sucesso, âmbar e vermelho só para status. Cada tela ganha três níveis de leitura (o quê, o quanto, o detalhe), um raio, uma sombra e uma escala de espaçamento, no desktop e no mobile.",
   "content.caption.visual": "Antes e depois da linguagem visual, com uma única função para cada cor.",
+  "content.media.brandTote.alt": "Pessoa carregando sacola creme com o logo Certta Pro",
+  "content.media.brandCardRock.alt": "Mockup de cartão Certta Pro encaixado em rocha vermelha",
+  "content.caption.brandMoments": "Marca no mundo real: o mesmo navy, verde e faixa de ícones do console, em pontos de contato físicos.",
   "content.label.decisions": "Fase 2 · Decisões-chave",
   "content.decisions.intro": "Auth, app shell, home, modelos de consulta, onboarding e suporte foram desenhados como um sistema só, desktop e mobile na mesma passada. Priorizei as oportunidades de alto impacto, esforço contido e nenhuma mudança de regra de negócio.",
   "content.decision.shell.title": "Um cromo só, e cor com função",
@@ -142,5 +145,9 @@
   "content.outcome.2.title": "Todo ganho vindo de interface, não de produto",
   "content.outcome.2.body": "Nenhuma etapa cortada, nenhuma regra alterada e nenhum contrato de API mexido, para os squads entregarem com segurança.",
   "content.outcome.3.title": "Um plano para medir",
-  "content.outcome.3.body": "Seis métricas de jornada definidas, com a linha de base como primeiro passo da implantação."
+  "content.outcome.3.body": "Seis métricas de jornada definidas, com a linha de base como primeiro passo da implantação.",
+  "content.meta.badge.0": "Auditoria",
+  "content.meta.badge.1": "Redesign visual",
+  "content.meta.badge.2": "Design system",
+  "content.meta.deliverable": "Audit · redesign · DS"
 }

@@ -5,8 +5,8 @@
   "content.subtitle": "Construir habilidade com dinheiro, um bloco de cada vez.",
   "content.meta.role": "Brand &amp; mobile app designer",
   "content.meta.timeline": "set. – out. 2025",
-  "content.meta.team": "Solo, revisado pelo investidor",
-  "content.meta.scope": "Marca · App mobile",
+  "content.meta.team": "Solo · investor review",
+  "content.meta.scope": "Brand · iOS app",
   "content.desc.0": "O Zigloo é um app de dinheiro em família: pais financiam metas e marcos, e crianças aprendem a poupar, investir e doar. Um investidor me contratou para criar a marca e desenhar o app.",
   "content.desc.1": "Trabalhei quase sozinho, com liberdade para um conceito ousado e lúdico. O investidor revisava e testava cada rodada e eu entreguei o projeto para o time de desenvolvimento dele.",
   "content.caption.1": "Um app, dois papéis: pai/mãe e criança.",
@@ -15,5 +15,8 @@
   "content.decision.problem.4": "Pais e filhos precisam de coisas bem diferentes do mesmo dinheiro.",
   "content.decision.options.5": "Dois apps · Um app com fluxos por papel",
   "content.decision.call.6": "Um único app em que você escolhe responsável ou criança no onboarding, e cada papel tem sua home, metas e permissões.",
-  "content.decision.tradeoff.7": "Dois públicos em um app, então a maioria das telas precisou de versão para responsável e para criança."
+  "content.decision.tradeoff.7": "Dois públicos em um app, então a maioria das telas precisou de versão para responsável e para criança.",
+  "content.meta.badge.0": "Marca",
+  "content.meta.badge.1": "App mobile",
+  "content.meta.badge.2": "Finanças em família"
 }

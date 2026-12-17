@@ -6,6 +6,67 @@
     "bio": "Designer de produto Staff / Principal com mais de 12 anos em São Paulo. Projeto e programo o que entrego. GoTherapy, Certta, Origin, Finbold; fundei a Forkeen, uma agência de produto nos EUA.",
     "learnAbout": "Conheça minha trajetória",
     "koiHint": "Clique · alimente com o botão direito",
+    "selectedWork": "Trabalhos selecionados",
+    "cards": {
+      "tagsAria": "Escopo",
+      "gotherapy": {
+        "imageAlt": "GoTherapy: relatório diário no app com visuais de marca",
+        "tag0": "Marca",
+        "tag1": "Produto",
+        "tag2": "Design system",
+        "title": "De cerca de €1 mil/mês para €1 mil/dia (méd.): de diretório a plataforma de consultório.",
+        "cta": "Ver GoTherapy"
+      },
+      "forkeen": {
+        "imageAlt": "Palestra em painel de conferência de design de produto",
+        "tag0": "Negócio",
+        "tag1": "Vendas",
+        "tag2": "Contratação e mentoria",
+        "title": "Cerca de 124 mil USD de receita no primeiro ano em uma agência de produto nos EUA.",
+        "cta": "Ver Forkeen"
+      },
+      "certta": {
+        "imageAlt": "Certta Pro: home redesenhada",
+        "tag0": "Auditoria",
+        "tag1": "Redesign visual",
+        "tag2": "Design system",
+        "title": "Nova camada visual para plataforma de identidade, sobre o design system.",
+        "cta": "Ver Certta Pro"
+      },
+      "pixelroads": {
+        "imageAlt": "PixelRoads: tela de campanhas",
+        "tag0": "Auditoria",
+        "tag1": "Design system",
+        "tag2": "Redesign",
+        "tag3": "Handoff",
+        "title": "Auditoria, design system e redesign completo de ad platform em quatro semanas.",
+        "cta": "Ver PixelRoads"
+      },
+      "finbold": {
+        "imageAlt": "Finbold: home do produto",
+        "tag0": "Marca",
+        "tag1": "Site",
+        "tag2": "Web app",
+        "title": "Marca e produto para plataforma de notícias financeiras, por seis anos.",
+        "cta": "Ver Finbold"
+      },
+      "technaujienos": {
+        "imageAlt": "Technaujienos.lt: homepage com manchetes de tecnologia em lituano",
+        "tag0": "Marca",
+        "tag1": "UX / UI",
+        "tag2": "WordPress",
+        "title": "Notícias de tecnologia lituanas verificadas: da marca ao tema WordPress.",
+        "cta": "Ver Technaujienos"
+      },
+      "aurelia": {
+        "imageAlt": "Protótipo do desk concierge Aurelia para hotéis de luxo",
+        "tag0": "Product design",
+        "tag1": "Protótipo",
+        "tag2": "Humano–IA",
+        "title": "Desafio pontual de um unicórnio brasileiro: desk concierge com IA para descobrir, intervir e delegar.",
+        "cta": "Ver Aurelia"
+      }
+    },
     "tileCheckout": "Checkout de benefício GoTherapy",
     "tileApp": "App GoTherapy",
     "tileLearnSignal": "LearnSignal",

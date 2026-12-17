@@ -5,8 +5,8 @@
   "content.subtitle": "Marca, produto e narrativa para uma plataforma de notícias de finanças.",
   "content.meta.role": "Brand &amp; product designer",
   "content.meta.timeline": "2020 – nov. 2026",
-  "content.meta.team": "1 dev, 5 redatores, marketing, vendas",
-  "content.meta.scope": "Marca · Site · Web app",
+  "content.meta.team": "Lean cross-func team",
+  "content.meta.scope": "Brand · site · app",
   "content.desc.0": "O Finbold é uma plataforma de notícias de finanças e cripto com dados de mercado e ferramentas para investidores de varejo. Trabalhei nele por seis anos, com time enxuto: um desenvolvedor, cinco redatores, um gerente de marketing e um gerente de vendas.",
   "content.desc.1": "Meu trabalho era entender o que o mercado queria e transformar isso em marca, produto e história que atraísse leitores, mantendo tudo simples.",
   "content.caption.1": "Notícias em primeiro lugar, com ferramentas a um clique.",
@@ -26,5 +26,13 @@
   "content.decision.problem.12": "Buscar um ticker devolvia uma lista de artigos.",
   "content.decision.options.13": "Filtros melhores · Uma resposta no topo",
   "content.decision.call.14": "A busca devolve um resumo de IA do ativo com ações rápidas (sinais, alertas, watchlist) ao lado das notícias mais recentes.",
-  "content.decision.tradeoff.15": "Resumos precisam de fonte de dados confiável por trás, o que acrescentou trabalho em cada resultado de busca."
+  "content.decision.tradeoff.15": "Resumos precisam de fonte de dados confiável por trás, o que acrescentou trabalho em cada resultado de busca.",
+  "content.label.outcomes": "Resultados",
+  "content.outcome.0.title": "Adquirida em 2025",
+  "content.outcome.0.body": "por uma empresa sediada em Dubai.",
+  "content.outcome.1.title": "Seis anos de continuidade",
+  "content.outcome.1.body": "de marca a web app, com um time enxuto.",
+  "content.meta.badge.0": "Marca",
+  "content.meta.badge.1": "Site",
+  "content.meta.badge.2": "Web app"
 }

@@ -15,6 +15,13 @@
   visibility: hidden;
 }
 
+/* Case study type scale: title (display) + body, small, label */
+:root {
+  --cs-text-body: clamp(17px, 2.1vw, 19px);
+  --cs-text-small: 14px;
+  --cs-text-label: 12px;
+}
+
 /* ---------- Hero ---------- */
 
 .cs-hero {
@@ -58,10 +65,11 @@
 }
 
 .cs-subtitle {
-  font-size: clamp(16px, 2vw, 20px);
-  line-height: 1.4;
+  font-size: var(--cs-text-body);
+  line-height: 1.6;
+  font-weight: 400;
   color: var(--muted);
-  max-width: 560px;
+  max-width: 720px;
   margin: 0;
   text-wrap: pretty;
 }
@@ -118,6 +126,30 @@
   opacity: 0.72;
 }
 
+.cs-site-link--prominent {
+  padding: 12px 22px;
+  font-size: var(--cs-text-small);
+  font-weight: 600;
+  background: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg);
+}
+
+.cs-site-link--prominent:hover {
+  background: color-mix(in srgb, var(--fg) 86%, var(--bg));
+  border-color: color-mix(in srgb, var(--fg) 86%, var(--bg));
+  color: var(--bg);
+}
+
+.cs-site-link--prominent .cs-site-link__icon {
+  opacity: 0.92;
+}
+
+
+.cs-description--intro {
+  padding-bottom: var(--space-lg);
+}
+
 /* ---------- Description ---------- */
 
 .cs-description {
@@ -132,8 +164,12 @@
   padding-top: 0;
 }
 
+.cs-label + .cs-description {
+  padding-top: 0;
+}
+
 .cs-description p {
-  font-size: clamp(17px, 2.1vw, 19px);
+  font-size: var(--cs-text-body);
   line-height: 1.65;
   color: var(--fg);
   margin: 0;
@@ -144,8 +180,37 @@
   margin-top: var(--space-md);
 }
 
+.cs-description--prose {
+  max-width: 38rem;
+}
+
+.cs-description--prose p + p {
+  margin-top: var(--space-lg);
+}
+
 .cs-description + .cs-description {
   padding-top: 0;
+}
+
+.cs-audience-intro {
+  max-width: 38rem;
+  margin: 0 auto var(--space-xl);
+  padding: 0 var(--page-gutter);
+  text-align: center;
+  font-size: clamp(1rem, 2.1vw, 1.125rem);
+  line-height: 1.55;
+  color: var(--fg);
+  text-wrap: balance;
+}
+
+.cs-label.cs-label--sub:not(.cs-label--audience) {
+  max-width: 38rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--page-gutter);
+  padding-right: var(--page-gutter);
+  text-align: center;
+  text-wrap: balance;
 }
 
 /* ---------- Screenshot layout (Daniel: ScreenshotLayout) ----------
@@ -155,6 +220,10 @@
   --phone-shot-w: 528;
   --phone-shot-h: 1146;
   --phone-shot-display-max: 528px;
+  --phone-shot-radius: 44px;
+  --phone-shot-shadow:
+    0 32px 64px rgba(0, 0, 0, 0.06),
+    0 14px 28px rgba(0, 0, 0, 0.035);
   --shot-layout-max-trio: 1320px;
   --shot-layout-max-duo: 1080px;
   --shot-layout-max-trio-display: 1180px;
@@ -195,7 +264,7 @@
 }
 
 .screenshot-layout__container--single .screenshot-layout__column {
-  width: min(100%, calc(var(--shot-tile-height) * 528 / 1146 + 2 * var(--shot-tile-pad-y-duo)));
+  width: min(100%, var(--phone-shot-display-max));
   max-width: 100%;
 }
 
@@ -207,39 +276,37 @@
 }
 
 .screenshot-layout__tall-tile {
-  background: #f9f9f9;
-  border-radius: 48px;
+  background: transparent;
+  border-radius: 0;
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
-  padding: 64px;
-  min-height: var(--shot-tile-height);
-}
-
-:root[data-theme="dark"] .screenshot-layout__tall-tile {
-  background: var(--surface-raised);
+  padding: 0;
+  min-height: 0;
 }
 
 .screenshot-layout__tall-image,
 .screenshot-layout__tall-tile video.screenshot-layout__tall-image {
-  border-radius: 24px;
+  border-radius: var(--phone-shot-radius);
   width: 100%;
   max-width: var(--phone-shot-display-max);
   aspect-ratio: 528 / 1146;
   height: auto;
   display: block;
   object-fit: contain;
-  box-shadow:
-    0 21px 6px rgba(0, 0, 0, 0),
-    0 14px 5px rgba(0, 0, 0, 0.03),
-    0 8px 5px rgba(0, 0, 0, 0.05),
-    0 3px 3px rgba(0, 0, 0, 0.09),
-    0 1px 2px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--phone-shot-shadow);
+}
+
+:root[data-theme="dark"] .screenshot-layout__tall-image,
+:root[data-theme="dark"] .screenshot-layout__tall-tile video.screenshot-layout__tall-image {
+  --phone-shot-shadow:
+    0 32px 64px rgba(0, 0, 0, 0.32),
+    0 14px 28px rgba(0, 0, 0, 0.2);
 }
 
 .screenshot-layout__container--trio .screenshot-layout__tall-tile {
-  padding: 40px 28px;
+  padding: 0;
 }
 
 .screenshot-layout__container--trio .screenshot-layout__tall-image {
@@ -247,28 +314,27 @@
 }
 
 .screenshot-layout__container:not(.screenshot-layout__container--trio) .screenshot-layout__tall-image {
-  width: auto;
+  width: 100%;
   max-width: min(100%, var(--phone-shot-display-max));
-  max-height: calc(var(--shot-tile-height) - 2 * var(--shot-tile-pad-y-duo));
+  height: auto;
+  max-height: none;
   object-fit: contain;
 }
 
-/* Screen recordings: fill the same box as 528×1146 exports (avoid default 300×150 and letterboxing). */
 .screenshot-layout__container:not(.screenshot-layout__container--trio) video.screenshot-layout__tall-image {
-  --shot-duo-media-h: calc(var(--shot-tile-height) - 2 * var(--shot-tile-pad-y-duo));
-  height: var(--shot-duo-media-h);
-  width: min(
-    var(--phone-shot-display-max),
-    calc(var(--shot-duo-media-h) * var(--phone-shot-w) / var(--phone-shot-h))
-  );
-  max-height: var(--shot-duo-media-h);
+  width: 100%;
+  max-width: var(--phone-shot-display-max);
+  height: auto;
+  max-height: none;
   aspect-ratio: auto;
   object-fit: contain;
   object-position: center center;
 }
 
 .screenshot-layout .cs-caption {
-  margin-top: var(--space-md);
+  margin-top: 0;
+  padding-top: var(--space-xl);
+  max-width: min(38rem, calc(100% - 2 * var(--page-gutter)));
 }
 
 @media (max-width: 768px) {
@@ -288,10 +354,10 @@
   }
 
   .screenshot-layout__tall-tile {
-    border-radius: 24px;
+    border-radius: 0;
     padding: 0;
     min-height: unset;
-    overflow: hidden;
+    overflow: visible;
   }
 
   .screenshot-layout__tall-image,
@@ -303,7 +369,7 @@
     max-height: none;
     height: auto;
     aspect-ratio: 528 / 1146;
-    border-radius: 24px;
+    border-radius: var(--phone-shot-radius);
     object-fit: contain;
   }
 }
@@ -587,7 +653,7 @@
 
 .cs-meta-brief__lead {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--cs-text-small);
   font-weight: 600;
   letter-spacing: -0.01em;
   color: var(--fg);
@@ -595,14 +661,14 @@
 
 .cs-meta-brief__line {
   margin: 0;
-  font-size: 14px;
+  font-size: var(--cs-text-small);
   line-height: 1.5;
   color: var(--fg);
   text-wrap: pretty;
 }
 
 .cs-meta-brief__line--muted {
-  font-size: 13px;
+  font-size: var(--cs-text-small);
   color: var(--muted);
 }
 
@@ -611,25 +677,179 @@
   font-weight: 400;
 }
 
+/* Segmented project facts (centered block; left-aligned text in each column) */
+.cs-meta-panel--facts {
+  width: min(var(--container-max), calc(100% - 2 * var(--page-gutter)));
+  margin: 0 auto var(--space-md);
+  padding: 0;
+}
+
+.cs-scope-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cs-hero .cs-scope-badges {
+  margin: var(--space-xs) 0 var(--space-md);
+  max-width: 720px;
+}
+
+.cs-scope-badges__item {
+  margin: 0;
+}
+
+.cs-scope-badges__item span {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: var(--pill-radius, 999px);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1;
+  background: var(--overlay-hover, color-mix(in srgb, var(--fg) 8%, transparent));
+  color: var(--fg);
+}
+
+/* Override legacy .cs-meta-panel .cs-meta rules (center text + full-width row 2+) */
+.cs-meta-panel--facts .cs-meta.cs-meta--facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg) var(--space-md);
+  margin: 0;
+  padding: 0;
+}
+
+.cs-meta-panel--facts .cs-meta.cs-meta--facts > .cs-meta__cell {
+  grid-column: auto;
+  display: block;
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-sm) 0 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.cs-meta-panel--facts .cs-meta--facts dt,
+.cs-meta-panel--facts .cs-meta--facts dd {
+  display: block;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  max-width: 100%;
+}
+
+.cs-meta-panel--facts .cs-meta--facts dt {
+  margin-bottom: var(--space-xs);
+  font-size: var(--cs-text-small);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--fg);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.cs-meta-panel--facts .cs-meta--facts dd {
+  font-size: var(--cs-text-small);
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--fg);
+  text-wrap: balance;
+}
+
+.cs-meta-panel--facts .cs-meta--facts .cs-meta__sep {
+  color: var(--muted);
+}
+
+@media (min-width: 640px) {
+  .cs-meta-panel--facts .cs-meta.cs-meta--facts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: clamp(var(--space-md), 3vw, var(--space-xl));
+    row-gap: var(--space-xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cs-meta-panel--facts .cs-meta.cs-meta--facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: clamp(var(--space-md), 2.5vw, var(--space-xl));
+    row-gap: 0;
+  }
+
+  .cs-meta-panel--facts .cs-meta--facts dt {
+    font-size: 13px;
+  }
+
+  .cs-meta-panel--facts .cs-meta--facts dd {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}
+
 /* ---------- Section label ---------- */
 .cs-label {
   text-align: center;
-  font-size: 12px;
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  text-transform: none;
+  margin: clamp(4rem, 10vw, 6rem) auto var(--space-lg);
+}
+
+.cs-label--sub {
+  font-size: var(--cs-text-small);
   font-weight: 500;
   color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin: var(--space-3xl) auto var(--space-md);
+  text-transform: none;
+  letter-spacing: 0;
+  margin-top: var(--space-2xl);
+  margin-bottom: var(--space-sm);
+  opacity: 1;
+}
+
+.cs-intro-cta + .cs-label {
+  margin-top: clamp(3.25rem, 8vw, 5rem);
+}
+
+.cs-hero:has(+ .cs-meta-panel--facts) {
+  padding-bottom: var(--space-md);
+}
+
+.cs-hero:has(.cs-scope-badges) .cs-subtitle {
+  color: var(--fg);
+}
+
+.cs-intro-cta {
+  display: flex;
+  justify-content: center;
+  width: min(var(--container-max), calc(100% - 2 * var(--page-gutter)));
+  margin: var(--space-xl) auto var(--space-lg);
+  padding: 0;
+  box-sizing: border-box;
 }
 
 /* ---------- Caption ---------- */
 .cs-caption {
   text-align: center;
   font-size: 14px;
+  line-height: 1.55;
   color: var(--muted);
-  margin: var(--space-md) auto 0;
-  max-width: 520px;
-  text-wrap: pretty;
+  margin: 0 auto;
+  padding-top: var(--space-lg);
+  max-width: min(38rem, calc(100% - 2 * var(--page-gutter)));
+  text-wrap: balance;
+}
+
+.full-width-section .cs-caption {
+  padding-top: var(--space-xl);
 }
 
 /* ---------- Decision card ---------- */
@@ -739,7 +959,7 @@
   font-size: clamp(16px, 2vw, 17px);
   text-wrap: pretty;
 }
-.signals span {
+.signals li > div span {
   font-size: clamp(16px, 2vw, 17px);
   color: var(--muted);
   line-height: 1.55;
@@ -769,48 +989,65 @@
 
 /* ---------- Real screenshots (legacy rows; export mobiles at 528×1146) ---------- */
 .shot {
+  --phone-shot-radius: 44px;
+  --phone-shot-shadow:
+    0 32px 64px rgba(0, 0, 0, 0.06),
+    0 14px 28px rgba(0, 0, 0, 0.035);
   margin: 0 auto;
   max-width: 528px;
   width: 100%;
   aspect-ratio: 528 / 1146;
-  border-radius: 24px;
+  border-radius: var(--phone-shot-radius);
   overflow: hidden;
   background: transparent;
   display: block;
   padding: 0;
-  box-shadow:
-    0 21px 6px rgba(0, 0, 0, 0),
-    0 14px 5px rgba(0, 0, 0, 0.03),
-    0 8px 5px rgba(0, 0, 0, 0.05),
-    0 3px 3px rgba(0, 0, 0, 0.09),
-    0 1px 2px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--phone-shot-shadow);
 }
+
+:root[data-theme="dark"] .shot {
+  --phone-shot-shadow:
+    0 32px 64px rgba(0, 0, 0, 0.32),
+    0 14px 28px rgba(0, 0, 0, 0.2);
+}
+
 .shot img,
 .shot video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top center;
-  border-radius: 24px;
+  border-radius: var(--phone-shot-radius);
   box-shadow: none;
   display: block;
 }
 .wide-shot {
-  max-width: 1000px;
+  max-width: min(1200px, calc(100vw - 2 * var(--page-gutter)));
   margin: 0 auto;
-  border-radius: var(--card-radius);
-  overflow: hidden;
-  background: var(--surface);
-  padding: 32px 32px 0;
-  aspect-ratio: 16 / 10;
+  padding: 0;
+  aspect-ratio: auto;
+  overflow: visible;
+  background: none;
+  border-radius: 0;
+  display: block;
 }
-.wide-shot img,
-.wide-shot video {
+
+.wide-shot > img,
+.wide-shot > video {
   width: 100%;
   height: auto;
+  max-width: 100%;
+  margin: 0;
   display: block;
-  border-radius: 12px 12px 0 0;
+  border-radius: 12px;
+  object-fit: contain;
+  object-position: center center;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+:root[data-theme="dark"] .wide-shot > img,
+:root[data-theme="dark"] .wide-shot > video {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
 }
 figure.brand-cell { margin: 0; overflow: hidden; }
 .brand-cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -954,33 +1191,1076 @@ figure.brand-cell { margin: 0; overflow: hidden; }
   }
 }
 
-/* GoTherapy case study: roomier rhythm and tighter copy blocks */
-body[data-i18n-page="case-studies/gotherapy"] .cs-label {
-  margin-top: clamp(72px, 11vw, 104px);
+/* Case study section rhythm (GoTherapy pattern) */
+body[data-i18n-page="case-studies/forkeen"] {
+  --forkeen-rail: min(1120px, calc(100vw - 2 * var(--page-gutter)));
+  --forkeen-card-radius: 14px;
+  --forkeen-header-bg: #3a3a3a;
+  --forkeen-header-fg: #f4f4f5;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .cs-description {
-  padding: var(--space-2xl) var(--page-gutter);
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] {
+  --forkeen-header-bg: #262626;
+  --forkeen-header-fg: #e8e8ec;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision {
+/* One shared content rail (gutter is baked into --forkeen-rail) */
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__grid,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__grid,
+body[data-i18n-page="case-studies/forkeen"] .chips-section,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section > .wide-shot,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section > .prototype-embed,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section > .forkeen-slack-media__grid,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section > .forkeen-delivery-media__grid {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  box-sizing: border-box;
+  padding-inline: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .cs-meta-panel--facts {
+  width: min(720px, calc(100% - 2 * var(--page-gutter)));
+}
+
+body[data-i18n-page="case-studies/forkeen"] .decision {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  box-sizing: border-box;
+  padding: clamp(32px, 4vw, var(--space-2xl)) clamp(28px, 4.5vw, 44px);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .decision.vrib-spotlight__decision {
+  padding: clamp(36px, 5vw, 52px) clamp(28px, 4.5vw, 44px);
+  margin-block-start: var(--space-md);
+  margin-block-end: var(--space-2xl);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .full-width-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-inline: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .full-width-section > .cs-caption,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes__caption {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors {
+  padding-inline: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento {
+  max-width: none;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento--zigloo {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .chips-section {
+  padding-inline: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .chips-section .chips {
+  max-width: none;
+  width: 100%;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-chart {
+  max-width: none;
+  width: 100%;
+}
+
+@media (max-width: 520px) {
+  body[data-i18n-page="case-studies/forkeen"] .decision {
+    margin-inline: auto;
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  body[data-i18n-page="case-studies/forkeen"] .decision.vrib-spotlight__decision {
+    padding: var(--space-xl) var(--space-lg);
+  }
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision,
+body[data-i18n-page="case-studies/forkeen"] .decision {
   margin-block: var(--space-2xl);
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout {
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout,
+body[data-i18n-page="case-studies/forkeen"] .screenshot-layout {
   margin-block: var(--space-2xl) var(--space-3xl);
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .full-width-section {
+body[data-i18n-page="case-studies/gotherapy"] .full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section {
   padding-bottom: clamp(56px, 9vw, 88px);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .prototype-embed {
+  padding: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .wide-shot,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--desktop,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) {
+  max-width: var(--forkeen-rail);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .wide-shot > img,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot > video,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed > img,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed > video {
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) > img {
+  box-shadow: none;
+  border: none;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight .wide-shot--vrib {
+  max-width: var(--forkeen-rail);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight .wide-shot--vrib > video {
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .prototype-embed,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed .prototype-embed {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  margin-bottom: 0;
+  padding: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed .browser-frame,
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .browser-frame {
+  width: 100%;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed .browser-frame__preview--scroll,
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .browser-frame__preview--scroll {
+  width: 100%;
+  min-width: 100%;
+  max-width: none;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .browser-frame__viewport--fill {
+  max-height: min(78vh, 720px);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .browser-frame__viewport--scroll .browser-frame__open {
+  pointer-events: auto;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-chart {
+  max-width: var(--forkeen-rail);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .browser-frame {
+  box-shadow: none;
+  border-radius: var(--forkeen-card-radius);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .prototype-embed .cs-caption--tight {
+  margin-top: var(--space-sm);
+  padding-top: 0;
+}
+
+
+.forkeen-slack-media__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(20px, 4vw, 28px);
+  align-items: stretch;
+  max-width: var(--forkeen-rail, min(1120px, calc(100vw - 2 * var(--page-gutter))));
+  margin-inline: auto;
+}
+
+.forkeen-coaching-shot {
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.forkeen-coaching-shot__frame {
+  aspect-ratio: 772 / 670;
+  width: 100%;
+  border-radius: var(--forkeen-card-radius, 14px);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-raised);
+}
+
+.forkeen-coaching-shot__frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  max-height: none;
+}
+
+.forkeen-coaching-shot__frame--linkedin {
+  background: #fff;
+}
+
+.forkeen-coaching-shot__frame--linkedin img {
+  object-fit: contain;
+  object-position: center center;
+}
+
+.forkeen-coaching-shot__frame--slack {
+  background: #0f0f10;
+}
+
+.forkeen-coaching-shot__frame--slack img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__figcap {
+  margin: var(--space-sm) 0 0;
+  padding-top: 0;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+@media (min-width: 900px) {
+  .forkeen-slack-media__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(16px, 2.5vw, 24px);
+  }
+}
+
+@media (max-width: 699px) {
+  body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__grid {
+    width: var(--forkeen-rail);
+    max-width: 100%;
+  }
+}
+
+.forkeen-delivery-media__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(20px, 4vw, 28px);
+  align-items: start;
+  max-width: var(--forkeen-rail, min(1120px, calc(100vw - 2 * var(--page-gutter))));
+  margin-inline: auto;
+}
+
+.forkeen-dashboard-shot {
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.forkeen-dashboard-shot__frame {
+  width: 100%;
+  border-radius: var(--forkeen-card-radius, 14px);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  line-height: 0;
+}
+
+.forkeen-dashboard-shot__frame--github,
+.forkeen-dashboard-shot__frame--vercel {
+  background: #0d1117;
+}
+
+.forkeen-dashboard-shot__frame--notion {
+  background: #191919;
+}
+
+.forkeen-slack-media .forkeen-dashboard-shot {
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.forkeen-dashboard-shot__frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__figcap {
+  margin: var(--space-sm) 0 0;
+  padding-top: 0;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.45;
+  max-width: none;
+}
+
+@media (min-width: 900px) {
+  .forkeen-delivery-media__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(14px, 2vw, 22px);
+  }
+}
+
+@media (max-width: 699px) {
+  body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__grid {
+    width: var(--forkeen-rail);
+    max-width: 100%;
+  }
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics {
+  width: min(1040px, calc(100% - 2 * var(--page-gutter)));
+  margin: var(--space-xl) auto var(--space-2xl);
+  padding: 0 var(--page-gutter);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__grid,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__card,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__card {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface-raised);
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__label,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__label {
+  margin: 0;
+  font-size: var(--cs-text-label);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__value,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__value {
+  margin: 0;
+  font-size: clamp(26px, 3.6vw, 34px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__context,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__context {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__detail,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__detail {
+  margin: 0;
+  font-size: var(--cs-text-small);
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__economics,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__economics {
+  margin: var(--space-lg) 0 0;
+  font-size: var(--cs-text-small);
+  line-height: 1.55;
+  color: var(--muted);
+  text-align: center;
+  text-wrap: pretty;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__note,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__note {
+  margin: var(--space-md) 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+  text-align: center;
+  text-wrap: pretty;
+}
+
+@media (max-width: 900px) {
+  body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__grid,
+  body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__grid,
+  body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .wide-shot--cursor-code {
+  max-width: 1024px;
+}
+
+.diagram-embed {
+  width: min(1200px, calc(100% - 2 * var(--page-gutter)));
+  margin: var(--space-xl) auto var(--space-2xl);
+  padding: 0 var(--page-gutter);
+}
+
+.diagram-embed__frame {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f8f9fb;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+:root[data-theme="dark"] .diagram-embed__frame {
+  background: #1a1a1e;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.diagram-embed__iframe {
+  width: 100%;
+  height: min(72vh, 640px);
+  min-height: 420px;
+  border: 0;
+  display: block;
+}
+
+.diagram-embed .cs-caption {
+  margin-top: var(--space-md);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .wide-shot--legacy-directory {
+  max-width: 1024px;
+  background: #fff;
+}
+
+/* ---------- Theme compare (drag slider) ---------- */
+.cs-compare.wide-shot {
+  width: 100%;
+}
+
+.cs-compare__viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  touch-action: none;
+  user-select: none;
+  line-height: 0;
+}
+
+:root[data-theme="dark"] .cs-compare__viewport {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.cs-compare__after {
+  width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: none;
+}
+
+.cs-compare__before-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.cs-compare__before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  pointer-events: none;
+  object-fit: cover;
+  object-position: left center;
+}
+
+.cs-compare__divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  margin-left: -1px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.cs-compare__divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.12),
+    0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.cs-compare__slider {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  z-index: 3;
+}
+
+.cs-compare__legend {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin: var(--space-sm) 0 0;
+  padding: 0;
+  font-size: var(--cs-text-small);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .cs-label.cs-label--audience {
+  display: block;
+  width: fit-content;
+  max-width: calc(100% - 2 * var(--page-gutter));
+  margin: clamp(3.5rem, 9vw, 5rem) auto var(--space-md);
+  padding: 10px 18px;
+  border-radius: var(--pill-radius, 999px);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: #fff;
+  background: #161616;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .wide-shot--legacy-directory > img {
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+:root[data-theme="dark"] body[data-i18n-page="case-studies/gotherapy"] .wide-shot--legacy-directory {
+  background: #fff;
+}
+
+:root[data-theme="dark"] body[data-i18n-page="case-studies/gotherapy"] .wide-shot--legacy-directory > img {
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .app-store-launch {
   margin-block: clamp(72px, 11vw, 104px);
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .signals {
+body[data-i18n-page="case-studies/gotherapy"] .full-width-section .prototype-embed {
+  max-width: min(1120px, 100%);
+  margin-inline: auto;
+  padding: 0;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .full-width-section .prototype-embed .cs-caption--tight {
+  margin-top: var(--space-sm);
+  padding-top: 0;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] {
+  --gotherapy-rail: min(1120px, calc(100vw - 2 * var(--page-gutter)));
+  --gotherapy-card-radius: 14px;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision {
+  width: var(--gotherapy-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  box-sizing: border-box;
+  padding: clamp(32px, 4vw, var(--space-2xl)) clamp(28px, 4.5vw, 44px);
+  border-radius: var(--gotherapy-card-radius);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision .decision-title {
+  margin: var(--space-2xs) 0 clamp(var(--space-lg), 3vw, var(--space-xl));
+  font-size: clamp(20px, 2.2vw, 22px);
+  line-height: 1.35;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision:not(:has(.decision-num)) .decision-title {
+  margin-top: 0;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision dl {
+  gap: 0;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision dl > div {
+  grid-template-columns: minmax(6.75rem, 7.5rem) 1fr;
+  gap: var(--space-md) clamp(var(--space-xl), 4vw, var(--space-2xl));
+  padding: clamp(var(--space-lg), 3vw, var(--space-xl)) 0;
+  border-top: 1px solid var(--border);
+  align-items: start;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision dl > div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision dl > div:last-child {
+  padding-bottom: 0;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision dt {
+  padding-top: 0.2em;
+  line-height: 1.4;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision dd {
+  line-height: 1.7;
+}
+
+@media (max-width: 520px) {
+  body[data-i18n-page="case-studies/gotherapy"] .decision {
+    margin-inline: auto;
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  body[data-i18n-page="case-studies/gotherapy"] .decision dl > div {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+    padding: var(--space-lg) 0;
+  }
+
+  body[data-i18n-page="case-studies/gotherapy"] .decision dt {
+    padding-top: 0;
+  }
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .brand-grid.brand-grid--square {
+  --brand-grid-size: min(1200px, calc(100vw - 2 * var(--page-gutter)));
+  width: min(1200px, calc(100vw - 2 * var(--page-gutter)));
+  max-width: 100%;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-section .brand-grid.brand-grid--square {
+  margin-inline: auto;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .wide-shot--reflection {
+  max-width: min(1024px, calc(100vw - 2 * var(--page-gutter)));
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .wide-shot--reflection > img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+  image-rendering: auto;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--b2b-journey .screenshot-layout__tall-image,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--therapist-onboarding .screenshot-layout__tall-image,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--client-dashboard .screenshot-layout__tall-image,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--org-benefit-plan .screenshot-layout__tall-image {
+  object-fit: cover;
+  object-position: top center;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--b2b-journey .screenshot-layout__tall-image,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--therapist-onboarding .screenshot-layout__tall-image,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--client-dashboard .screenshot-layout__tall-image {
+  aspect-ratio: 473 / 1024;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--org-benefit-plan .screenshot-layout__tall-image {
+  aspect-ratio: 484 / 1024;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--b2b-journey .screenshot-layout__stage,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--therapist-onboarding .screenshot-layout__stage,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--client-dashboard .screenshot-layout__stage,
+body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--org-benefit-plan .screenshot-layout__stage {
+  margin: 0 0 var(--space-sm);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: center;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .signals,
+body[data-i18n-page="case-studies/forkeen"] .signals {
   margin-top: var(--space-lg);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .signals {
+  width: min(640px, calc(100% - 2 * var(--page-gutter)));
+  max-width: none;
+  margin-inline: auto;
+  margin-bottom: var(--space-2xl);
+  padding: clamp(36px, 5vw, 52px) clamp(28px, 4.5vw, 40px);
+  border: 1px solid var(--border);
+  border-radius: var(--forkeen-card-radius);
+  background: var(--surface-raised);
+  gap: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .signals li {
+  gap: clamp(var(--space-md), 2.5vw, var(--space-lg));
+  padding: clamp(var(--space-lg), 3vw, var(--space-xl)) 0;
+  border-top: 1px solid var(--border);
+  align-items: flex-start;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .signals li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .signals li:last-child {
+  padding-bottom: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .signal-arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  font-size: 15px;
+  line-height: 1;
+  color: var(--fg);
+  background: color-mix(in srgb, var(--fg) 8%, transparent);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .signals strong {
+  line-height: 1.35;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .signals li > div span {
+  display: block;
+  margin-top: var(--space-xs);
+  line-height: 1.65;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento {
+  margin-block: var(--space-xl) var(--space-2xl);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors {
+  margin-block: var(--space-lg) var(--space-2xl);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-chart {
+  padding: clamp(28px, 5vw, 48px);
+  border: 1px solid var(--border);
+  border-radius: var(--forkeen-card-radius);
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.forkeen-anchor-chart__inner {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 0;
+  row-gap: clamp(12px, 2.5vw, 20px);
+  align-items: start;
+}
+
+.forkeen-anchor-chart__stem {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-bottom: 0;
+  padding-bottom: 2px;
+}
+
+.forkeen-anchor-chart__root {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.forkeen-anchor-chart__tree {
+  display: block;
+  width: 100%;
+  height: clamp(36px, 5vw, 44px);
+  margin-top: -4px;
+  flex: none;
+  overflow: visible;
+}
+
+.forkeen-anchor-chart__tree-line {
+  stroke: var(--border);
+  stroke-width: 1.75;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.forkeen-anchor-chart__tree-chevron {
+  stroke: var(--border);
+  stroke-width: 1.5;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.forkeen-anchor-chart__leaves {
+  display: contents;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.forkeen-anchor-chart__leaf:nth-child(1) { grid-column: 1; grid-row: 2; }
+.forkeen-anchor-chart__leaf:nth-child(2) { grid-column: 2; grid-row: 2; }
+.forkeen-anchor-chart__leaf:nth-child(3) { grid-column: 3; grid-row: 2; }
+.forkeen-anchor-chart__leaf:nth-child(4) { grid-column: 4; grid-row: 2; }
+
+.forkeen-anchor-chart__leaf {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: clamp(10px, 1.5vw, 14px);
+  min-width: 0;
+  margin-top: 0;
+  padding: 0 clamp(8px, 1.5vw, 14px);
+}
+
+.forkeen-anchor-chart__bubble {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(76px, 11vw, 108px);
+  height: clamp(76px, 11vw, 108px);
+  border-radius: 50%;
+  border: 2px solid;
+  box-sizing: border-box;
+  padding: 8px;
+  font-size: clamp(12px, 1.65vw, 15px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  background: var(--surface);
+  box-shadow: none;
+}
+
+.forkeen-anchor-chart__bubble--root {
+  width: clamp(88px, 13vw, 120px);
+  height: clamp(88px, 13vw, 120px);
+  font-size: clamp(14px, 2vw, 17px);
+  border-color: var(--fg);
+  background: var(--surface);
+}
+
+.forkeen-anchor-chart__bubble--console {
+  border-color: #eab308;
+  background: color-mix(in srgb, #eab308 6%, transparent);
+}
+
+.forkeen-anchor-chart__bubble--finbold {
+  border-color: #06b6d4;
+  background: color-mix(in srgb, #06b6d4 6%, transparent);
+}
+
+.forkeen-anchor-chart__bubble--gotherapy {
+  border-color: #22c55e;
+  background: color-mix(in srgb, #22c55e 6%, transparent);
+}
+
+.forkeen-anchor-chart__bubble--leads {
+  border-color: #ec4899;
+  background: color-mix(in srgb, #ec4899 6%, transparent);
+}
+
+.forkeen-anchor-chart__tag {
+  margin-top: 0;
+  max-width: 12rem;
+  padding: 0 2px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: balance;
+}
+
+@media (max-width: 640px) {
+  .forkeen-anchor-chart__inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: clamp(16px, 4vw, 24px);
+  }
+
+  .forkeen-anchor-chart__tree {
+    display: none;
+  }
+
+  .forkeen-anchor-chart__stem {
+    margin-bottom: 8px;
+  }
+
+  .forkeen-anchor-chart__leaf {
+    margin-top: 0;
+  }
+
+  .forkeen-anchor-chart__leaf:nth-child(1) { grid-column: 1; grid-row: 2; }
+  .forkeen-anchor-chart__leaf:nth-child(2) { grid-column: 2; grid-row: 2; }
+  .forkeen-anchor-chart__leaf:nth-child(3) { grid-column: 1; grid-row: 3; }
+  .forkeen-anchor-chart__leaf:nth-child(4) { grid-column: 2; grid-row: 3; }
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes {
+  margin-block: 0 var(--space-2xl);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes__caption {
+  margin: var(--space-md) auto 0;
+  text-align: center;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(10px, 1.5vw, 14px);
+  margin-bottom: 0;
+}
+
+@media (max-width: 1024px) {
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes .hat:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes {
+    grid-template-columns: 1fr;
+  }
+
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes .hat:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+}
+
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 16px);
+  margin: 0 auto var(--space-2xl);
+  overflow: visible;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen .hat {
+  padding: var(--space-md) var(--space-lg);
+  border-radius: var(--forkeen-card-radius);
+  border: 1px solid var(--border);
+  background: var(--surface-raised);
+  gap: 6px;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen .hat strong {
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen .hat span {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes .hats--forkeen {
+  padding: 0;
+}
+
+@media (max-width: 900px) {
+  body[data-i18n-page="case-studies/forkeen"] .hats--forkeen:not(.hats--studio-lanes) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  body[data-i18n-page="case-studies/forkeen"] .hats--forkeen:not(.hats--studio-lanes) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.forkeen-anchors {
+  padding: 0 var(--page-gutter) var(--space-lg);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors {
+  padding-left: 0;
+  padding-right: 0;
 }
 
 /* ---------- Project icons (letter) ---------- */
@@ -1000,50 +2280,34 @@ body[data-i18n-page="case-studies/gotherapy"] .signals {
 .screenshot-row--single { grid-template-columns: 1fr; max-width: 440px; }
 
 /* ---------- Wide shot refinements ---------- */
-.wide-shot img,
-.wide-shot video { width: auto; max-width: 100%; margin: 0 auto; }
-
 .wide-shot--desktop {
-  max-width: 1200px;
-  aspect-ratio: 1400 / 944;
-  padding: 32px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  max-width: min(1200px, calc(100vw - 2 * var(--page-gutter)));
 }
 
-/* Screen recordings (~2608×1506): frame matches source so contain shows the full UI large. */
-.wide-shot--desktop:has(video) {
-  aspect-ratio: 2608 / 1506;
+.wide-shot--bleed {
+  padding: 0;
+  aspect-ratio: auto;
 }
-.wide-shot--desktop video {
+
+.wide-shot--bleed > img,
+.wide-shot--bleed > video {
   width: 100%;
-  height: 100%;
-  max-width: none;
-  max-height: none;
-  margin: 0;
   border-radius: 12px;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
-  object-fit: contain;
-  object-position: center center;
 }
 
-.wide-shot--bleed { padding: 0; aspect-ratio: auto; }
-.wide-shot--bleed img { width: 100%; border-radius: 0; box-shadow: none; }
+:root[data-theme="dark"] .wide-shot--bleed > img,
+:root[data-theme="dark"] .wide-shot--bleed > video {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
 
 .wide-shot--bleed.wide-shot--inset {
-  padding: 40px 56px 40px;
+  padding: 0;
 }
 
-.wide-shot--bleed.wide-shot--inset img {
+.wide-shot--bleed.wide-shot--inset > img,
+.wide-shot--bleed.wide-shot--inset > video {
   object-fit: contain;
-  border-radius: 12px;
-}
-
-@media (max-width: 768px) {
-  .wide-shot--bleed.wide-shot--inset {
-    padding: 28px 24px 24px;
-  }
 }
 
 /* ---------- Hats (roles grid) ---------- */
@@ -1167,33 +2431,271 @@ body[data-i18n-page="case-studies/gotherapy"] .signals {
 .stack-logo img[src*="flux"] { height: 16px; }
 
 /* ---------- VRIB spotlight (Forkeen) ---------- */
-.vrib-spotlight__media {
+.vrib-spotlight__decision {
+  padding: clamp(36px, 5vw, 52px) clamp(28px, 4.5vw, 44px);
+  margin-top: var(--space-md);
+  margin-bottom: 0;
+}
+
+.vrib-spotlight__decision .decision-title {
+  margin: 0 0 clamp(var(--space-xl), 4vw, var(--space-2xl));
+  font-size: clamp(20px, 2.2vw, 22px);
+  line-height: 1.35;
+}
+
+.vrib-spotlight__decision dl {
+  gap: 0;
+}
+
+.vrib-spotlight__decision dl > div {
+  grid-template-columns: minmax(6.75rem, 7.5rem) 1fr;
+  gap: var(--space-md) clamp(var(--space-xl), 4vw, var(--space-2xl));
+  padding: clamp(var(--space-lg), 3vw, var(--space-xl)) 0;
+  border-top: 1px solid var(--border);
+  align-items: start;
+}
+
+.vrib-spotlight__decision dl > div:first-child {
+  border-top: 0;
   padding-top: 0;
 }
 
-.vrib-spotlight__actions {
+.vrib-spotlight__decision dl > div:last-child {
+  padding-bottom: 0;
+}
+
+.vrib-spotlight__decision dt {
+  padding-top: 0.2em;
+  line-height: 1.4;
+}
+
+.vrib-spotlight__decision dd {
+  line-height: 1.7;
+}
+
+@media (max-width: 520px) {
+  .vrib-spotlight__decision {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .vrib-spotlight__decision dl > div {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+    padding: var(--space-lg) 0;
+  }
+
+  .vrib-spotlight__decision dt {
+    padding-top: 0;
+  }
+}
+
+.combine-spotlight,
+.zigloo-spotlight,
+.oper-spotlight,
+.aj-spotlight,
+.closedbets-spotlight {
+  margin-top: var(--space-3xl);
+}
+
+.combine-spotlight__media,
+.oper-spotlight__media,
+.aj-spotlight__media,
+.closedbets-spotlight__media,
+.vrib-spotlight__media,
+.zigloo-spotlight__media {
+  padding-top: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .zigloo-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .oper-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .aj-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight__media.full-width-section {
+  padding-bottom: var(--space-sm);
+}
+
+body[data-i18n-page="case-studies/forkeen"] [class$="-spotlight__media"] .prototype-embed {
+  margin-bottom: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento.forkeen-bento--aj {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  margin-block: 0;
+  padding: clamp(14px, 2.4vw, 20px);
+  padding-inline: clamp(14px, 2.4vw, 20px);
+}
+
+.forkeen-bento--aj {
+  margin-bottom: var(--space-lg);
+  border-radius: clamp(24px, 4vw, 40px);
+  background: #2b2b2e;
+  box-sizing: border-box;
+}
+
+.forkeen-bento--aj .forkeen-bento__tile {
+  background: transparent;
+  border-radius: clamp(16px, 2.4vw, 28px);
+}
+
+.forkeen-bento--aj .cs-caption {
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: var(--space-sm);
+  padding-inline: clamp(4px, 1vw, 10px);
+  text-align: center;
+}
+
+.loom-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 100 / 64.632;
+  max-height: min(72vh, 720px);
+  margin-inline: auto;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0a0a0a;
+}
+
+.loom-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.oper-spotlight__product-demos {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: var(--forkeen-rail, min(1120px, calc(100vw - 2 * var(--page-gutter))));
+  max-width: 100%;
+  margin-inline: auto;
+  margin-bottom: clamp(var(--space-2xl), 6vw, var(--space-3xl));
+  gap: clamp(var(--space-2xl), 6vw, 56px);
+}
+
+.oper-spotlight .wide-shot--oper-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  aspect-ratio: auto;
+  padding: 0;
+  background: transparent;
+  width: 100%;
+  max-width: none;
+}
+
+.oper-spotlight .wide-shot--oper-tab > video {
+  align-self: stretch;
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(72vh, 720px);
+  margin: 0;
+  object-fit: contain;
+  object-position: center top;
+  border: 1px solid var(--border);
+  border-radius: clamp(14px, 2.5vw, 20px);
+  box-shadow: none;
+  background: #0a0a0a;
+}
+
+.oper-spotlight .wide-shot--oper-tab .cs-caption {
+  width: 100%;
+  margin: var(--space-md) 0 0;
+  padding-top: 0;
+  text-align: center;
+  font-size: clamp(14px, 1.6vw, 15px);
+  max-width: min(38rem, 100%);
+}
+
+@media (max-width: 700px) {
+  .oper-spotlight .wide-shot--oper-tab > video {
+    max-height: none;
+  }
+}
+
+body[data-i18n-page="case-studies/forkeen"] .oper-spotlight .loom-embed,
+body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight .loom-embed {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.oper-spotlight__mobile-note,
+.closedbets-spotlight__mobile-note {
+  display: none;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+  margin: var(--space-sm) auto 0;
+  max-width: min(420px, calc(100% - 2 * var(--page-gutter)));
+}
+
+@media (max-width: 820px) {
+  .oper-spotlight__mobile-note,
+  .closedbets-spotlight__mobile-note {
+    display: block;
+  }
+
+  .loom-embed {
+    max-height: none;
+  }
+}
+
+.forkeen-bento--zigloo,
+.forkeen-bento--technaujienos {
+  margin-bottom: 0;
+  padding: 0;
+}
+
+.forkeen-bento--zigloo .forkeen-bento__tile,
+.forkeen-bento--technaujienos .forkeen-bento__tile {
+  background: transparent;
+}
+
+.forkeen-bento--zigloo .cs-caption,
+.forkeen-bento--technaujienos .cs-caption {
+  margin-top: var(--space-sm);
+}
+
+.vrib-spotlight__actions,
+.decision-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-sm);
   margin: var(--space-lg) 0 0;
   text-align: center;
 }
 
 .vrib-spotlight .wide-shot--vrib {
-  --vrib-frame-padding: clamp(10px, 1.5vw, 16px);
-  --vrib-frame-radius: var(--card-radius);
-  max-width: min(1440px, calc(100vw - 2 * var(--page-gutter)));
-  aspect-ratio: 16 / 9;
-  padding: var(--vrib-frame-padding);
-  border-radius: var(--vrib-frame-radius);
+  max-width: min(1200px, calc(100vw - 2 * var(--page-gutter)));
+  aspect-ratio: auto;
+  padding: 0;
+  border-radius: 0;
+  background: none;
 }
 
-.vrib-spotlight .wide-shot--vrib video {
+.vrib-spotlight .wide-shot--vrib > video {
   width: 100%;
-  max-width: none;
   height: auto;
-  max-height: none;
   margin: 0;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: auto;
   object-fit: contain;
-  border-radius: max(4px, calc(var(--vrib-frame-radius) - var(--vrib-frame-padding)));
+  object-position: center center;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot > img,
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot > video,
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed > img {
   box-shadow: none;
 }
 
@@ -1203,6 +2705,11 @@ body[data-i18n-page="case-studies/gotherapy"] .signals {
 .full-width-section .wide-shot--bleed:has(img[src*="shells"]) { max-width: 1000px; }
 
 .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) { max-width: 1200px; }
+
+.full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) > img {
+  box-shadow: none;
+  border: none;
+}
 
 /* ---------- Project logos ---------- */
 .cs-icon--logo {
@@ -1323,10 +2830,38 @@ body[data-i18n-page="case-studies/gotherapy"] .signals {
 }
 .media-placeholder strong { color: inherit; font-weight: 600; }
 
-/* Sub-step label inside a chronological section (e.g. Foundations › Screens) */
-.cs-label--sub {
-  margin-top: var(--space-2xl);
-  opacity: 0.7;
+.media-placeholder--wide {
+  aspect-ratio: 16 / 9;
+  min-height: 12rem;
+}
+
+.media-placeholder--phone {
+  aspect-ratio: 528 / 1146;
+  min-height: 18rem;
+  max-width: 528px;
+  margin-inline: auto;
+}
+
+.media-placeholder--square {
+  aspect-ratio: 1;
+  min-height: 10rem;
+}
+
+.cs-story-spine {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 var(--page-gutter) var(--space-md);
+  text-align: center;
+  text-wrap: pretty;
+  font-size: var(--cs-text-body);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--fg);
+}
+
+.cs-caption--placeholder {
+  color: var(--muted);
+  font-style: italic;
 }
 
 /* Phone screen recordings (native 584×1206, not 528×1146 exports). */
@@ -1336,27 +2871,39 @@ body[data-i18n-page="case-studies/gotherapy"] .signals {
 }
 
 .screenshot-layout--recording .screenshot-layout__tall-tile {
-  padding: 40px 28px;
+  padding: 0;
   overflow: visible;
 }
 
 .screenshot-layout--recording .screenshot-layout__container:not(.screenshot-layout__container--trio) video.screenshot-layout__tall-image {
+  width: 100%;
+  max-width: var(--phone-shot-display-max);
   height: auto;
-  width: min(
-    100%,
-    calc((var(--shot-tile-height) - 80px) * var(--phone-shot-w) / var(--phone-shot-h))
-  );
-  max-width: 100%;
-  max-height: calc(var(--shot-tile-height) - 80px);
+  max-height: none;
   aspect-ratio: 584 / 1206;
   object-fit: contain;
   object-position: center center;
 }
 
+/* Device screen recordings at native export size (no 584×1206 letterbox). */
+.screenshot-layout--recording-intrinsic {
+  --phone-shot-w: 400;
+  --phone-shot-h: 870;
+  --phone-shot-display-max: 400px;
+}
+
+.screenshot-layout--recording.screenshot-layout--recording-intrinsic .screenshot-layout__container--single video.screenshot-layout__tall-image {
+  width: min(100%, var(--phone-shot-display-max));
+  max-width: var(--phone-shot-display-max);
+  aspect-ratio: 400 / 870;
+  object-fit: contain;
+  object-position: top center;
+}
+
 @media (max-width: 768px) {
   .screenshot-layout--recording .screenshot-layout__tall-tile {
-    padding: var(--space-md);
-    overflow: hidden;
+    padding: 0;
+    overflow: visible;
   }
 
   .screenshot-layout--recording .screenshot-layout__container:not(.screenshot-layout__container--trio) video.screenshot-layout__tall-image {
@@ -1364,33 +2911,10 @@ body[data-i18n-page="case-studies/gotherapy"] .signals {
     max-height: none;
     aspect-ratio: 584 / 1206;
   }
-}
 
-/* PixelRoads: desktop screen recordings at native aspect; radius on the video, not a padded frame. */
-body[data-i18n-page="case-studies/pixelroads"] figure.wide-shot.wide-shot--desktop:has(> video) {
-  max-width: min(1200px, calc(100vw - 2 * var(--page-gutter)));
-  aspect-ratio: auto;
-  padding: 0;
-  overflow: visible;
-  background: none;
-  border-radius: 0;
-  display: block;
-}
-
-body[data-i18n-page="case-studies/pixelroads"] figure.wide-shot.wide-shot--desktop:has(> video) video {
-  width: 100%;
-  height: auto;
-  max-width: 100%;
-  margin: 0;
-  display: block;
-  border-radius: 12px;
-  object-fit: contain;
-  object-position: center center;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
-}
-
-:root[data-theme="dark"] body[data-i18n-page="case-studies/pixelroads"] figure.wide-shot.wide-shot--desktop:has(> video) video {
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  .screenshot-layout--recording.screenshot-layout--recording-intrinsic .screenshot-layout__container--single video.screenshot-layout__tall-image {
+    aspect-ratio: 400 / 870;
+  }
 }
 
 /* PixelRoads: compact week timeline (4 bordered cards, square on small viewports). */
@@ -1573,6 +3097,111 @@ body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding .wide
   transform-origin: 0 0;
 }
 
+.browser-frame__viewport--static,
+.browser-frame__viewport--scroll {
+  background: #f8f9fb;
+}
+
+.browser-frame__viewport--scroll {
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  line-height: 0;
+}
+
+.browser-frame__link {
+  position: absolute;
+  inset: 0;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.browser-frame__link:focus-visible {
+  outline: 2px solid var(--accent, #3d7a54);
+  outline-offset: -2px;
+}
+
+.browser-frame__preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.browser-frame__preview--scroll {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: unset;
+  vertical-align: top;
+}
+
+.browser-frame__open {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1a1a1a;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  text-decoration: none;
+  z-index: 2;
+}
+
+.browser-frame__viewport--scroll .browser-frame__open {
+  pointer-events: auto;
+}
+
+.browser-frame__viewport--static .browser-frame__link .browser-frame__open {
+  pointer-events: none;
+}
+
+:root[data-theme="dark"] .browser-frame__viewport--static,
+:root[data-theme="dark"] .browser-frame__viewport--scroll {
+  background: #1a1a1e;
+}
+
+.browser-frame__viewport--proposal {
+  aspect-ratio: 16 / 9;
+  background: #0a0a0a;
+}
+
+.browser-frame__viewport--proposal .browser-frame__open {
+  pointer-events: auto;
+  bottom: clamp(4.25rem, 14%, 5.5rem);
+}
+
+.browser-frame__viewport--scroll.browser-frame__viewport--proposal {
+  aspect-ratio: 16 / 9;
+  background: #0a0a0a;
+  line-height: 0;
+}
+
+.browser-frame__viewport--scroll.browser-frame__viewport--proposal .browser-frame__preview--scroll {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: top center;
+}
+
+:root[data-theme="dark"] .browser-frame__viewport--proposal,
+:root[data-theme="dark"] .browser-frame__viewport--scroll.browser-frame__viewport--proposal {
+  background: #050505;
+}
+
+:root[data-theme="dark"] .browser-frame__open {
+  background: rgba(26, 26, 30, 0.92);
+  color: #e8e9ee;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
 /* PixelRoads: roomier rhythm, wider copy blocks, bordered media cards. */
 body[data-i18n-page="case-studies/pixelroads"] {
   --pr-text-max: min(720px, calc(100% - 2 * var(--page-gutter)));
@@ -1604,8 +3233,41 @@ body[data-i18n-page="case-studies/pixelroads"] .cs-caption--tight {
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .cs-caption--tight {
-  margin-top: var(--space-sm);
+  margin-top: 0;
+  padding-top: var(--space-sm);
   margin-bottom: var(--space-xl);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-slack-media__grid {
+  max-width: min(1120px, calc(100% - 2 * var(--page-gutter)));
+  margin-inline: auto;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot {
+  align-items: center;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot__frame--notion {
+  aspect-ratio: auto;
+  height: auto;
+  background: var(--surface-raised);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot__frame--notion img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: top center;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-slack-media__figcap {
+  width: 100%;
+  max-width: none;
+  margin: var(--space-sm) 0 0;
+  padding-top: 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.55;
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .full-width-section--compact {
@@ -1714,6 +3376,107 @@ body[data-i18n-page="case-studies/pixelroads"] .screenshot-layout {
   margin-block: clamp(var(--space-xl), 5vw, var(--space-2xl));
 }
 
-body[data-i18n-page="case-studies/pixelroads"] figure.wide-shot.wide-shot--desktop:has(> video):not(.media-card) {
-  max-width: min(1120px, calc(100vw - 2 * var(--page-gutter)));
+/* ---------- Case study TOC (panel list styles; shell = shared nav FAB) ---------- */
+
+:root {
+  --cs-toc-accent: #6e62e8;
+}
+
+.cs-label[id],
+#cs-overview {
+  scroll-margin-top: calc(var(--nav-clearance) + 12px);
+}
+
+.cs-toc-rail__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+  text-decoration: none;
+  color: var(--fg);
+}
+
+.cs-toc-rail__back-icon {
+  display: flex;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.cs-toc-rail__back-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.cs-toc-rail__back-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cs-toc-rail__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 0;
+}
+
+.cs-toc-rail__item {
+  margin: 0;
+}
+
+.cs-toc-rail__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--fg);
+}
+
+.cs-toc-rail__link.is-active {
+  background: color-mix(in srgb, var(--cs-toc-accent) 10%, transparent);
+}
+
+.cs-toc-rail__link.is-active .cs-toc-rail__icon {
+  color: var(--cs-toc-accent);
+}
+
+.cs-toc-rail__link.is-active .cs-toc-rail__label {
+  font-weight: 500;
+}
+
+.cs-toc-rail__icon {
+  display: flex;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  opacity: 0.72;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.cs-toc-rail__link:hover .cs-toc-rail__icon,
+.cs-toc-rail__link:focus-visible .cs-toc-rail__icon,
+.cs-toc-rail__link.is-active .cs-toc-rail__icon {
+  opacity: 1;
+}
+
+.cs-toc-rail__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.cs-toc-rail__label {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.35;
+  text-align: left;
+  text-wrap: balance;
 }

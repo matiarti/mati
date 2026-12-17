@@ -21,37 +21,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.mati.me/case-studies/certta</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.mati.me/case-studies/pixelroads</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.mati.me/case-studies/console</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.mati.me/case-studies/finbold</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.mati.me/case-studies/origin</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.mati.me/case-studies/zigloo</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.mati.me/case-studies/combine</loc>
+    <loc>https://www.mati.me/case-studies/certta</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>

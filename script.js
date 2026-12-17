@@ -213,7 +213,16 @@ themeToggle?.addEventListener('click', () => {
   setTheme(getTheme() === 'dark' ? 'light' : 'dark');
 });
 
-const langSwitch = document.querySelector('[data-lang-switch]');
+const langToggles = document.querySelectorAll('[data-lang-toggle]');
+
+const syncLangToggleUi = (locale) => {
+  const label = locale === 'pt' ? 'PT' : 'EN';
+  langToggles.forEach((btn) => {
+    btn.setAttribute('data-active', locale);
+    const labelEl = btn.querySelector('[data-lang-toggle-label]');
+    if (labelEl) labelEl.textContent = label;
+  });
+};
 
 const setLocale = (locale) => {
   const lang = locale === 'pt' ? 'pt-BR' : 'en';
@@ -223,24 +232,20 @@ const setLocale = (locale) => {
     localStorage.setItem('locale', locale);
   } catch (e) { /* ignore */ }
 
-  if (langSwitch) {
-    langSwitch.setAttribute('data-active', locale);
-    langSwitch.querySelectorAll('[data-lang-option]').forEach((btn) => {
-      const active = btn.getAttribute('data-lang-option') === locale;
-      btn.setAttribute('aria-pressed', String(active));
-    });
-  }
-
+  syncLangToggleUi(locale);
   window.I18n?.apply(locale);
 };
 
 const initLocale = document.documentElement.getAttribute('data-lang') || 'en';
 setLocale(initLocale);
 
-langSwitch?.querySelectorAll('[data-lang-option]').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    setLocale(btn.getAttribute('data-lang-option'));
-  });
+const toggleLocale = () => {
+  const current = document.documentElement.getAttribute('data-lang') || 'en';
+  setLocale(current === 'pt' ? 'en' : 'pt');
+};
+
+langToggles.forEach((btn) => {
+  btn.addEventListener('click', toggleLocale);
 });
 
 // Local time

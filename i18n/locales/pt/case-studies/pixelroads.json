@@ -3,7 +3,7 @@
     "title": "PixelRoads | Estudo de caso | Matheus Martins"
   },
   "content.subtitle": "Auditoria, novo design system, redesign completo e handoff em quatro semanas.",
-  "content.intro": "A PixelRoads roda campanhas de display, vídeo, native, Meta e Google em um só lugar. Em quatro semanas com a Forkeen, auditei o produto, criei um novo sistema, redesenhei as páginas e entreguei um protótipo em código, com uma decisora e feedback em 24 horas.",
+  "content.intro": "A PixelRoads roda campanhas de display, vídeo, native, Meta e Google em um só lugar. Em quatro semanas auditei o produto, criei um novo sistema, redesenhei as páginas e entreguei um protótipo em código, com uma decisora e feedback em 24 horas.",
   "content.prototype.sectionAria": "Prévia interativa do protótipo",
   "content.prototype.frameTitle": "Protótipo ao vivo",
   "content.prototype.iframeTitle": "Protótipo em código da PixelRoads",
@@ -11,9 +11,9 @@
   "content.prototype.mobileNote": "No mobile, use Visitar site acima para abrir o protótipo.",
   "content.meta.role": "Consultor de product design",
   "content.meta.timeline": "nov. 2026 · 4 semanas",
-  "content.meta.team": "PM, tech lead, dev e designer",
+  "content.meta.team": "PM · tech · design",
   "content.meta.scope": "Auditoria · Design system · Redesign · Handoff",
-  "content.meta.output": "Figma + protótipo em código",
+  "content.meta.output": "Figma + coded build",
   "content.media.dashboardLg.alt": "Dashboard redesenhado da PixelRoads",
   "content.media.heroWalkthrough.videoAria": "Walkthrough no desktop do protótipo redesenhado da PixelRoads",
   "content.caption.hero": "Onde terminou: um walkthrough do produto redesenhado no desktop.",
@@ -29,7 +29,10 @@
   "content.audit.0": "Percorri cada página como usuário novo e cruzei analytics, gravações, capturas do homolog, diretrizes e Q&A com o cliente. Tudo no Notion: inventário, achados, perguntas abertas e change log.",
   "content.media.oldHome.alt": "A PixelRoads antes do redesign",
   "content.caption.before": "O ponto de partida: a home antes do redesign.",
-  "content.caption.workspace": "O workspace da auditoria: cada página, seus estados e evidências, em um só lugar.",
+  "content.media.notionRoadmap.alt": "Documento no Notion com roadmap de quatro semanas da PixelRoads, premissas e cerimônias da semana um",
+  "content.media.notionRoadmap.caption": "Roadmap e cerimônias: objetivo, premissas e entregas semana a semana no sprint de quatro semanas.",
+  "content.media.notionBoard.alt": "Board no Notion com tarefas de auditoria e design system da PixelRoads nas colunas A fazer e Em andamento",
+  "content.media.notionBoard.caption": "O mesmo workspace em board: tarefas de auditoria, fundações do DS e aprovações do cliente de A fazer a Em andamento.",
   "content.caption.journeys": "As dez jornadas como funcionavam, mapeadas a partir das telas do homolog e do analytics.",
   "content.media.journeysCurrent.videoAria": "Gravação de tela do produto PixelRoads atual no homolog",
   "content.media.journeysProposed.videoAria": "Fluxograma das jornadas propostas com eventos de conclusão mapeados",
@@ -290,5 +293,8 @@
   "content.ab.gl.r3.2": "Preferência no perfil",
   "content.ab.gl.r4.0": "Responsivo",
   "content.ab.gl.r4.1": "Layout básico existente",
-  "content.ab.gl.r4.2": "Sem especificação"
+  "content.ab.gl.r4.2": "Sem especificação",
+  "content.meta.badge.0": "Auditoria",
+  "content.meta.badge.1": "Design system",
+  "content.meta.badge.2": "Redesign"
 }

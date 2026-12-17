@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta PixelRoads · Forkeen</title>
+<script src="./support.js"></script>
+<script src="./module-picker.js" defer></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; background: #0B0C0E; }
+  a { color: #C9A227; text-decoration: none; }
+  a:hover { color: #E8D48B; }
+</style>
+<script src="./image-slot.js"></script>
+</helmet>
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%" data-uneditable="">
+
+<section data-label="Capa" data-screen-label="01" data-speaker-notes="Abertura. Proposta modular: auditoria, design system e redesign do app. O cliente monta o pacote no slide de investimento." style="width:100%;height:100%;background:#0B0C0E;color:#F2F0EC;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;justify-content:space-between;padding:88px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <img src="forkeen-logo.svg" alt="Forkeen" style="height:64px;width:auto;filter:invert(1)">
+    <span style="font-size:24px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:#77736C">app.pixelroads.com.br</span>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:36px;max-width:1500px">
+    <span style="font-size:26px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#C9A227">Proposta · módulos à la carte</span>
+    <h1 style="margin:0;font-size:108px;font-weight:500;letter-spacing:-0.035em;line-height:0.96;text-wrap:pretty">Auditoria, design system<br>e redesign do <span style="color:#E8D48B">PixelRoads</span></h1>
+    <p style="margin:0;font-size:36px;line-height:1.35;color:#A8A39B;max-width:1040px">Cada módulo tem escopo e preço fechados. Vocês escolhem o que contratar agora; o restante pode entrar depois, sem refazer o trabalho.</p>
+  </div>
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;border-top:1px solid #26272A;padding-top:28px">
+    <span style="font-size:26px;color:#F2F0EC">Preparado por Mati · Forkeen</span>
+    <span style="font-size:26px;color:#77736C">23 de outubro de 2026 · válida 30 dias</span>
+  </div>
+</section>
+
+<section data-label="Contexto" data-screen-label="02" data-speaker-notes="O app concentra campanhas programáticas, anunciantes, relatórios e conectores. A dor é inconsistência visual, fluxos longos e linguagem mista." style="width:100%;height:100%;background:#F2F0EC;color:#0B0C0E;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;padding:80px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #D6D2CB">
+    <div style="display:flex;align-items:baseline;gap:22px"><span style="font-size:24px;font-weight:500;letter-spacing:0.14em;color:#9A958C">02</span><span style="font-size:24px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase">Contexto</span></div>
+    <img src="forkeen-logo.svg" alt="" style="height:20px;opacity:0.35">
+  </div>
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:72px;padding-top:52px;min-height:0">
+    <div style="display:flex;flex-direction:column;gap:32px">
+      <h2 style="margin:0;font-size:64px;font-weight:500;letter-spacing:-0.03em;line-height:1.02">Um produto maduro que precisa de <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">sistema</span></h2>
+      <p style="margin:0;font-size:30px;line-height:1.45;color:#3A3A3C">Campanhas (DV360, Meta, Google Ads), anunciantes, audiências, relatórios e conectores — tudo no mesmo app. A base funciona; a experiência ainda não acompanha a ambição do produto.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:0;border-top:1px solid #0B0C0E">
+      <div style="padding:26px 0;border-bottom:1px solid #D6D2CB;font-size:28px;font-weight:500">Navegação com profundidades inconsistentes</div>
+      <div style="padding:26px 0;border-bottom:1px solid #D6D2CB;font-size:28px;font-weight:500">Criação de campanha longa, sem progresso claro</div>
+      <div style="padding:26px 0;border-bottom:1px solid #D6D2CB;font-size:28px;font-weight:500">PT + EN sem glossário (Awareness, Pixels, PMax)</div>
+      <div style="padding:26px 0;border-bottom:1px solid #D6D2CB;font-size:28px;font-weight:500">Componentes e estados visuais heterogêneos</div>
+      <div style="padding:26px 0;font-size:28px;font-weight:500">Acessibilidade (contraste, foco) a auditar</div>
+    </div>
+  </div>
+</section>
+
+<section data-label="Abordagem" data-screen-label="03" data-speaker-notes="Quatro blocos lógicos: entender, sistematizar, redesenhar, entregar. Módulo 2 pode ser fatiado." style="width:100%;height:100%;background:#F2F0EC;color:#0B0C0E;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;padding:80px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #D6D2CB">
+    <div style="display:flex;align-items:baseline;gap:22px"><span style="font-size:24px;font-weight:500;letter-spacing:0.14em;color:#9A958C">03</span><span style="font-size:24px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase">Abordagem</span></div>
+    <img src="forkeen-logo.svg" alt="" style="height:20px;opacity:0.35">
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:40px;padding-top:48px;min-height:0">
+    <h2 style="margin:0;font-size:60px;font-weight:500;letter-spacing:-0.03em;line-height:1.05;max-width:1200px">Quatro frentes, contratáveis em partes</h2>
+    <div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;min-height:0">
+      <div style="background:#FFFFFF;border:1px solid #D6D2CB;padding:36px;display:flex;flex-direction:column;gap:20px">
+        <span style="font-size:22px;font-weight:600;letter-spacing:0.12em;color:#9A7B1A">MÓD. 1</span>
+        <span style="font-size:34px;font-weight:500;line-height:1.15">Auditoria UI/UX</span>
+        <span style="font-size:26px;line-height:1.4;color:#6E6A64">Mapa de problemas priorizados + recomendações</span>
+      </div>
+      <div style="background:#0B0C0E;color:#F2F0EC;border:1px solid #0B0C0E;padding:36px;display:flex;flex-direction:column;gap:20px">
+        <span style="font-size:22px;font-weight:600;letter-spacing:0.12em;color:#C9A227">MÓD. 2</span>
+        <span style="font-size:34px;font-weight:500;line-height:1.15">Design system</span>
+        <span style="font-size:26px;line-height:1.4;color:#A8A39B">Fundamentos · componentes · documentação (3 submódulos)</span>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D6D2CB;padding:36px;display:flex;flex-direction:column;gap:20px">
+        <span style="font-size:22px;font-weight:600;letter-spacing:0.12em;color:#9A7B1A">MÓD. 3</span>
+        <span style="font-size:34px;font-weight:500;line-height:1.15">Redesign do app</span>
+        <span style="font-size:26px;line-height:1.4;color:#6E6A64">Shell · templates · jornadas (3 submódulos)</span>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D6D2CB;padding:36px;display:flex;flex-direction:column;gap:20px">
+        <span style="font-size:22px;font-weight:600;letter-spacing:0.12em;color:#9A7B1A">MÓD. 4</span>
+        <span style="font-size:34px;font-weight:500;line-height:1.15">Handoff</span>
+        <span style="font-size:26px;line-height:1.4;color:#6E6A64">Specs, alinhamento com dev e 2 semanas de suporte</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-label="Módulo 1" data-screen-label="04" data-speaker-notes="10h. Heurísticas focadas, inventário enxuto, WCAG e IA de navegação. Entregável: relatório priorizado." style="width:100%;height:100%;background:#0B0C0E;color:#F2F0EC;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;padding:80px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #26272A">
+    <div style="display:flex;align-items:baseline;gap:22px"><span style="font-size:24px;font-weight:500;letter-spacing:0.14em;color:#66625C">04</span><span style="font-size:24px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#C9A227">Módulo 1 · Auditoria</span></div>
+    <span style="font-size:26px;color:#A8A39B">10h · R$ 718</span>
+  </div>
+  <div style="flex:1;display:grid;grid-template-columns:1.1fr 1fr;gap:64px;padding-top:48px;min-height:0">
+    <div style="display:flex;flex-direction:column;gap:28px">
+      <h2 style="margin:0;font-size:56px;font-weight:500;letter-spacing:-0.03em;line-height:1.05">Diagnóstico com prioridade, não só lista de bugs</h2>
+      <p style="margin:0;font-size:28px;line-height:1.45;color:#A8A39B">Jornadas: onboarding, campanha, anunciante, relatórios. Inventário de componentes. WCAG 2.1 AA. Opcional: 3–5 entrevistas internas.</p>
+      <div style="display:flex;flex-direction:column;gap:12px;border-left:2px solid #C9A227;padding-left:24px;margin-top:8px">
+        <span style="font-size:26px">Relatório PDF/Figma por severidade e esforço</span>
+        <span style="font-size:26px">Mapa de arquitetura de informação</span>
+        <span style="font-size:26px">Backlog de recomendações para os módulos 2 e 3</span>
+      </div>
+    </div>
+    <div style="position:relative;min-height:0;min-width:0"><image-slot shape="rect" radius="0" data-caption="2–3 telas do app hoje (campanha, menu, canal)" placeholder="Screenshots do app"></image-slot></div>
+  </div>
+</section>
+
+<section data-label="Módulos 2 e 3" data-screen-label="05" data-speaker-notes="Design system em 3 partes; redesign em 3. Cliente pode pegar só fundamentos ou só jornadas, por exemplo." style="width:100%;height:100%;background:#F2F0EC;color:#0B0C0E;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;padding:80px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #D6D2CB">
+    <div style="display:flex;align-items:baseline;gap:22px"><span style="font-size:24px;font-weight:500;letter-spacing:0.14em;color:#9A958C">05</span><span style="font-size:24px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase">Módulos 2 e 3 · detalhe</span></div>
+    <img src="forkeen-logo.svg" alt="" style="height:20px;opacity:0.35">
+  </div>
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-top:40px;min-height:0;font-size:26px;line-height:1.35">
+    <div style="display:flex;flex-direction:column;gap:0;border:1px solid #D6D2CB;background:#FFF">
+      <div style="padding:20px 28px;background:#0B0C0E;color:#E8D48B;font-weight:600;letter-spacing:.08em">DESIGN SYSTEM</div>
+      <div style="padding:20px 28px;border-bottom:1px solid #D6D2CB"><strong>2.1 Fundamentos</strong> · 12h — tokens, tipo, grid, ícones</div>
+      <div style="padding:20px 28px;border-bottom:1px solid #D6D2CB"><strong>2.2 Componentes</strong> · 25h — núcleo de componentes, estados, docs</div>
+      <div style="padding:20px 28px"><strong>2.3 Governança</strong> · 8h — site de docs + glossário PT</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:0;border:1px solid #D6D2CB;background:#FFF">
+      <div style="padding:20px 28px;background:#0B0C0E;color:#E8D48B;font-weight:600;letter-spacing:.08em">REDESIGN · 40h no total</div>
+      <div style="padding:20px 28px;border-bottom:1px solid #D6D2CB"><strong>3.1 App shell</strong> · 10h — nav, header, responsivo</div>
+      <div style="padding:20px 28px;border-bottom:1px solid #D6D2CB"><strong>3.2 Templates</strong> · 12h — lista, dashboard, formulário em etapas</div>
+      <div style="padding:20px 28px"><strong>3.3 Jornadas</strong> · 18h — campanha, anunciante, relatórios, conectores</div>
+    </div>
+  </div>
+</section>
+
+<section data-label="Monte seu pacote" data-screen-label="06" data-speaker-notes="Marcar os módulos desejados. A barra fixa soma horas e valor. Pacote completo: 107h e R$ 7.678. Valores fixos em reais por módulo." style="width:100%;height:100%;background:#F2F0EC;color:#0B0C0E;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;padding:72px 96px 120px;box-sizing:border-box">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:20px;border-bottom:1px solid #D6D2CB">
+    <div style="display:flex;align-items:baseline;gap:22px"><span style="font-size:24px;font-weight:500;letter-spacing:0.14em;color:#9A958C">06</span><span style="font-size:24px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase">Monte seu pacote</span></div>
+    <span style="font-size:22px;color:#6E6A64">Valores em BRL</span>
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:20px;padding-top:28px;min-height:0;overflow:hidden">
+    <p style="margin:0;font-size:28px;line-height:1.4;color:#6E6A64;max-width:1100px">Marque o que faz sentido contratar agora. O total atualiza na barra fixa (canto inferior direito) e fica salvo no seu navegador.</p>
+    <div style="flex:1;overflow:auto;border:1px solid #D6D2CB;background:#FFFFFF;min-height:0" id="pr-module-list">
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m1" data-hours="10" data-brl="718"><span class="pr-module-name">1 · Auditoria de produto (UI/UX)</span><span class="pr-module-hours">10h</span><span class="pr-module-price">R$ 718</span></label>
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m2-1" data-hours="12" data-brl="861"><span class="pr-module-name">2.1 · Design system — fundamentos</span><span class="pr-module-hours">12h</span><span class="pr-module-price">R$ 861</span></label>
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m2-2" data-hours="25" data-brl="1794"><span class="pr-module-name">2.2 · Design system — componentes</span><span class="pr-module-hours">25h</span><span class="pr-module-price">R$ 1.794</span></label>
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m2-3" data-hours="8" data-brl="574"><span class="pr-module-name">2.3 · Design system — documentação</span><span class="pr-module-hours">8h</span><span class="pr-module-price">R$ 574</span></label>
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m3-1" data-hours="10" data-brl="718"><span class="pr-module-name">3.1 · Redesign — app shell</span><span class="pr-module-hours">10h</span><span class="pr-module-price">R$ 718</span></label>
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m3-2" data-hours="12" data-brl="861"><span class="pr-module-name">3.2 · Redesign — templates</span><span class="pr-module-hours">12h</span><span class="pr-module-price">R$ 861</span></label>
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m3-3" data-hours="18" data-brl="1291"><span class="pr-module-name">3.3 · Redesign — jornadas</span><span class="pr-module-hours">18h</span><span class="pr-module-price">R$ 1.291</span></label>
+      <label class="pr-module-row"><input type="checkbox" data-pr-module="m4" data-hours="12" data-brl="861"><span class="pr-module-name">4 · Handoff e suporte</span><span class="pr-module-hours">12h</span><span class="pr-module-price">R$ 861</span></label>
+    </div>
+    <p style="margin:0;font-size:22px;color:#9A958C">Pacote completo: <strong style="color:#0B0C0E">107h · R$ 7.678</strong> · ~5 semanas com aprovações em até 3 dias úteis por marco</p>
+  </div>
+</section>
+
+<section data-label="Cronograma" data-screen-label="07" data-speaker-notes="Sequência sugerida. Só módulos contratados entram no cronograma real." style="width:100%;height:100%;background:#0B0C0E;color:#F2F0EC;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;padding:80px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #26272A">
+    <div style="display:flex;align-items:baseline;gap:22px"><span style="font-size:24px;font-weight:500;letter-spacing:0.14em;color:#66625C">07</span><span style="font-size:24px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase">Cronograma sugerido</span></div>
+    <img src="forkeen-logo.svg" alt="" style="height:20px;opacity:0.4;filter:invert(1)">
+  </div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:32px;padding-top:48px">
+    <h2 style="margin:0;font-size:56px;font-weight:500;letter-spacing:-0.03em">~5 semanas para o pacote integral</h2>
+    <div style="display:grid;grid-template-columns:140px 1fr;gap:0;border-top:1px solid #26272A;font-size:28px">
+      <div style="padding:24px 0;border-bottom:1px solid #26272A;color:#C9A227">Sem. 1</div><div style="padding:24px 0;border-bottom:1px solid #26272A">Módulo 1 — auditoria (10h)</div>
+      <div style="padding:24px 0;border-bottom:1px solid #26272A;color:#C9A227">Sem. 2–3</div><div style="padding:24px 0;border-bottom:1px solid #26272A">Módulo 2 — fundamentos, componentes e documentação (45h)</div>
+      <div style="padding:24px 0;border-bottom:1px solid #26272A;color:#C9A227">Sem. 4</div><div style="padding:24px 0;border-bottom:1px solid #26272A">Módulo 3 — shell, templates e jornadas (40h)</div>
+      <div style="padding:24px 0;color:#C9A227">Sem. 5</div><div style="padding:24px 0">Módulo 4 — handoff e alinhamento com dev (12h)</div>
+    </div>
+  </div>
+</section>
+
+<section data-label="Condições" data-screen-label="08" data-speaker-notes="30% entrada, saldo por marco. Dev não incluso. Escopo extra à parte." style="width:100%;height:100%;background:#F2F0EC;color:#0B0C0E;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;padding:80px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #D6D2CB">
+    <div style="display:flex;align-items:baseline;gap:22px"><span style="font-size:24px;font-weight:500;letter-spacing:0.14em;color:#9A958C">08</span><span style="font-size:24px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase">Condições</span></div>
+    <img src="forkeen-logo.svg" alt="" style="height:20px;opacity:0.35">
+  </div>
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:32px;padding-top:48px;font-size:28px;line-height:1.45">
+    <div style="background:#FFF;border:1px solid #D6D2CB;padding:40px;display:flex;flex-direction:column;gap:16px">
+      <span style="font-size:22px;font-weight:600;letter-spacing:.1em;color:#9A7B1A">COMERCIAL</span>
+      <p style="margin:0;color:#3A3A3C">Pagamento em reais. Entrada de 30% na assinatura; saldo por módulo entregue.</p>
+    </div>
+    <div style="background:#FFF;border:1px solid #D6D2CB;padding:40px;display:flex;flex-direction:column;gap:16px">
+      <span style="font-size:22px;font-weight:600;letter-spacing:.1em;color:#9A7B1A">PREMISSAS</span>
+      <p style="margin:0;color:#3A3A3C">Acesso a homologação, ponto focal de produto e material de marca. Implementação em código não está inclusa (combinável à parte).</p>
+    </div>
+  </div>
+</section>
+
+<section data-label="Próximos passos" data-screen-label="09" data-speaker-notes="Pedir lista de módulos marcados + data de kick-off." style="width:100%;height:100%;background:#0B0C0E;color:#F2F0EC;font-family:'Instrument Sans',system-ui,sans-serif;display:flex;flex-direction:column;justify-content:space-between;padding:88px 96px;box-sizing:border-box">
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <img src="forkeen-logo.svg" alt="Forkeen" style="height:64px;filter:invert(1)">
+    <span style="font-size:24px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:#77736C">PixelRoads</span>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:48px">
+    <h2 style="margin:0;font-size:88px;font-weight:500;letter-spacing:-0.035em;line-height:1.02">Próximos passos</h2>
+    <div style="display:flex;flex-direction:column;gap:28px;font-size:34px;line-height:1.35;max-width:1000px">
+      <div style="display:flex;gap:24px"><span style="color:#C9A227;font-weight:600">01</span><span>Confirmar módulos (slide 06 + barra de totais)</span></div>
+      <div style="display:flex;gap:24px"><span style="color:#C9A227;font-weight:600">02</span><span>Assinatura e entrada de 30%</span></div>
+      <div style="display:flex;gap:24px"><span style="color:#C9A227;font-weight:600">03</span><span>Kick-off e acesso aos ambientes</span></div>
+    </div>
+  </div>
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;border-top:1px solid #26272A;padding-top:28px">
+    <span style="font-size:30px">Mati · Forkeen · São Paulo</span>
+    <a href="mailto:mati@forkeen.com" style="font-size:30px;color:#E8D48B">mati@forkeen.com</a>
+  </div>
+</section>
+
+</x-import>
+</x-dc>
+</body>
+</html>

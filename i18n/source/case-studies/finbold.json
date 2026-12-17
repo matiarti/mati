@@ -5,8 +5,8 @@
   "content.subtitle": "Brand, product and story for a finance news platform.",
   "content.meta.role": "Brand &amp; Product Designer",
   "content.meta.timeline": "2020 – Nov 2026",
-  "content.meta.team": "1 dev, 5 writers, marketing, sales",
-  "content.meta.scope": "Brand · Website · Web app",
+  "content.meta.team": "Lean cross-func team",
+  "content.meta.scope": "Brand · site · app",
   "content.desc.0": "Finbold is a finance and crypto news platform with market data and tools for retail investors. I worked on it for six years, with a lean team: one developer, five writers, a marketing manager and a sales manager.",
   "content.desc.1": "My job was to understand what the market wanted and turn it into a brand, a product and a story that attracted readers, while keeping it simple.",
   "content.caption.1": "News first, with tools one click away.",
@@ -26,5 +26,13 @@
   "content.decision.problem.12": "Searching for a ticker returned a list of articles.",
   "content.decision.options.13": "Better filters · An answer at the top",
   "content.decision.call.14": "Search returns an AI summary of the asset with quick actions (signals, alerts, watchlist) next to the latest news.",
-  "content.decision.tradeoff.15": "Summaries need a reliable data source behind them, which added work to every search result."
+  "content.decision.tradeoff.15": "Summaries need a reliable data source behind them, which added work to every search result.",
+  "content.label.outcomes": "Outcomes",
+  "content.outcome.0.title": "Acquired in 2025",
+  "content.outcome.0.body": "by a Dubai-based company.",
+  "content.outcome.1.title": "Six years of continuity",
+  "content.outcome.1.body": "from brand to web app, with a lean team.",
+  "content.meta.badge.0": "Brand",
+  "content.meta.badge.1": "Website",
+  "content.meta.badge.2": "Web app"
 }

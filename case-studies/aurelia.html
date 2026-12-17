@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script src="../prefs.js"></script>
+<title>Aurelia | Case Study | Matheus Martins</title>
+<meta name="description" content="Aurelia: one-off product design challenge from a Brazilian unicorn. AI-native luxury concierge desk, human-in-the-loop prototype." />
+<meta name="robots" content="noindex, nofollow" />
+<link rel="canonical" href="https://www.mati.me/case-studies/aurelia" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#262626" media="(prefers-color-scheme: dark)" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Matheus Martins" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="Aurelia | Case Study | Matheus Martins" />
+<meta property="og:description" content="One-off product design challenge from a Brazilian unicorn: human moment in an AI-native luxury concierge desk." />
+<meta property="og:url" content="https://www.mati.me/case-studies/aurelia" />
+<meta property="og:image" content="https://www.mati.me/assets/aurelia/social.jpg" />
+<meta property="og:image:width" content="1024" />
+<meta property="og:image:height" content="576" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:alt" content="Aurelia wordmark over a villa courtyard" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Aurelia | Case Study | Matheus Martins" />
+<meta name="twitter:description" content="One-off product design challenge from a Brazilian unicorn: human moment in an AI-native luxury concierge desk." />
+<meta name="twitter:image" content="https://www.mati.me/assets/aurelia/social.jpg" />
+<meta name="twitter:image:alt" content="Aurelia wordmark over a villa courtyard" />
+<link rel="apple-touch-icon" href="../assets/logo-light.png" />
+
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=archivo@400,500,600,700,400i&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../styles.css?v=20261216-nav-controls" />
+<link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="case-study.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "../vendor/codevember-2026/third_party/three.module.js",
+    "three/addons/environments/RoomEnvironment.js": "../vendor/codevember-2026/third_party/RoomEnvironment.js"
+  }
+}
+</script>
+</head>
+<body class="antialiased" data-i18n-page="case-studies/aurelia">
+
+  <nav class="nav nav--solid">
+    <div class="nav-inner">
+      <a href="/" class="nav-name" aria-label="Home" data-i18n-attr="aria-label:nav.homeAria">
+        <img src="../assets/logo-light.png" alt="" class="nav-logo nav-logo--light" width="223" height="102" />
+        <img src="../assets/logo-dark.png" alt="" class="nav-logo nav-logo--dark" width="223" height="102" />
+      </a>
+      <div class="nav-right">
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-btn" data-dropdown-trigger aria-expanded="false">
+            <span data-i18n="nav.work">Work</span>
+            <svg width="8" height="5" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu" data-dropdown-menu>
+            <a class="dropdown-item" href="/case-studies/gotherapy"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
+            <a class="dropdown-item" href="/case-studies/forkeen"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
+            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
+            <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
+            <a class="dropdown-item" href="/case-studies/finbold"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
+            <a class="dropdown-item" href="/case-studies/aurelia"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Aurelia.png" alt="" width="20" height="20" />Aurelia</a>
+            <a class="dropdown-item" href="/case-studies/console"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
+            <a class="dropdown-item" href="/case-studies/origin"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
+            <a class="dropdown-item" href="/case-studies/zigloo"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
+            <a class="dropdown-item" href="/case-studies/combine"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
+
+          </div>
+        </div>
+        <a href="/about" class="nav-btn" data-i18n="nav.about">About</a>
+        <div class="nav-dropdown" data-dropdown>
+          <button class="nav-btn" data-dropdown-trigger aria-expanded="false">
+            <span data-i18n="nav.contact">Contact</span>
+            <svg width="8" height="5" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-menu dropdown-menu--right" data-dropdown-menu>
+            <a class="dropdown-item" href="mailto:mati@forkeen.com"><span class="dropdown-icon dropdown-icon--glyph dropdown-icon--contact-email" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span data-i18n="nav.email">Email</span></a>
+            <a class="dropdown-item" href="https://wa.me/5511945882338" target="_blank" rel="noopener noreferrer"><span class="dropdown-icon dropdown-icon--glyph dropdown-icon--contact-whatsapp" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span><span data-i18n="nav.whatsapp">WhatsApp</span></a>
+            <a class="dropdown-item" href="https://www.linkedin.com/in/himati" target="_blank" rel="noopener noreferrer"><span class="dropdown-icon dropdown-icon--glyph dropdown-icon--contact-linkedin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span><span data-i18n="nav.linkedin">LinkedIn</span></a>
+            <span class="dropdown-item dropdown-item--static" title="Add on Discord: himati" data-i18n-attr="title:nav.discordTitle"><span class="dropdown-icon dropdown-icon--glyph dropdown-icon--contact-discord" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037 12.3 12.3 0 0 0-.608 1.25 18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></span><span data-i18n="nav.discord">Discord · himati</span></span>
+          </div>
+        </div>
+        <div class="nav-utilities">
+          <button type="button" class="nav-control theme-toggle lang-toggle" data-lang-toggle data-active="en" aria-label="Toggle language" data-i18n-attr="aria-label:nav.langSwitchAria">
+            <span class="lang-toggle__label" data-lang-toggle-label aria-hidden="true">EN</span>
+          </button>
+          <button type="button" class="nav-control theme-toggle" data-theme-toggle aria-label="Toggle color theme" data-i18n-attr="aria-label:nav.themeAria">
+            <svg class="theme-toggle__icon theme-toggle__icon--sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.25" fill="#F5A623"/>
+              <g stroke="#F5A623" stroke-width="1.75" stroke-linecap="round">
+                <path d="M12 3v2.25M12 18.75V21M5.64 5.64l1.59 1.59M16.77 16.77l1.59 1.59M3 12h2.25M18.75 12H21M5.64 18.36l1.59-1.59M16.77 7.23l1.59-1.59"/>
+              </g>
+            </svg>
+            <svg class="theme-toggle__icon theme-toggle__icon--moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 14.5a8.5 8.5 0 1 1-9.5-9.5 7 7 0 0 0 9.5 9.5z" fill="#A3A3A3"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="cs-hero">
+    <div class="cs-icon cs-icon--logo" data-logo-3d style="width:96px;height:96px;visibility:hidden"><img data-texture-src="../assets/logos/png/Aurelia.png" alt="Aurelia logo" width="96" height="96" decoding="async" /></div>
+    <h1 class="cs-title">Aurelia</h1>
+    <ul class="cs-scope-badges" aria-label="Scope">
+      <li class="cs-scope-badges__item"><span data-i18n="content.meta.badge.0">Product design</span></li>
+      <li class="cs-scope-badges__item"><span data-i18n="content.meta.badge.1">Prototype</span></li>
+      <li class="cs-scope-badges__item"><span data-i18n="content.meta.badge.2">Human–AI collaboration</span></li>
+    </ul>
+    <p class="cs-subtitle" data-letters data-i18n="content.subtitle">Designing the human moment in an AI-native concierge desk for the world's finest hotels.</p>
+  </section>
+
+  <div class="cs-meta-panel cs-meta-panel--facts">
+    <dl class="cs-meta cs-meta--facts">
+      <div class="cs-meta__cell">
+        <dt data-i18n="meta.labels.role">Role</dt>
+        <dd data-i18n="content.meta.role">Product Designer</dd>
+      </div>
+      <div class="cs-meta__cell">
+        <dt data-i18n="meta.labels.timeline">Timeline</dt>
+        <dd data-i18n="content.meta.timeline">2025</dd>
+      </div>
+      <div class="cs-meta__cell">
+        <dt data-i18n="meta.labels.result">Result</dt>
+        <dd data-i18n="content.meta.result">Clickable prototype</dd>
+      </div>
+      <div class="cs-meta__cell">
+        <dt data-i18n="content.meta.contextLabel">Context</dt>
+        <dd data-i18n="content.meta.context">Brazilian unicorn · one-off challenge</dd>
+      </div>
+    </dl>
+  </div>
+
+  <div class="cs-intro-cta">
+    <a class="cs-site-link cs-site-link--prominent" href="https://aurelia-mati.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span data-i18n="content.link.prototype">Open live prototype</span>
+      <svg class="cs-site-link__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </a>
+    <a class="cs-site-link" href="https://aurelia-mati.vercel.app/concepts-decision/" target="_blank" rel="noopener noreferrer" style="margin-top:12px;display:inline-flex">
+      <span data-i18n="content.link.concepts">Concepts &amp; decision write-up</span>
+      <svg class="cs-site-link__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </a>
+  </div>
+
+  <p class="cs-label" id="story-brief" data-i18n="content.label.story.brief">01 · The brief</p>
+  <div class="cs-description cs-description--intro">
+    <p data-i18n="content.desc.0">Aurelia began as a one-off product design challenge from a Brazilian unicorn: an AI-powered concierge platform for exclusive hotels. Agents handle providers, availability, holds, and follow-ups. The concierge oversees about forty guests at once, sends every guest message, and steps in when judgment or authorization is required.</p>
+    <p data-i18n="content.desc.1">The scenario follows one VIP case end to end: James and Eleanor Hartwell arrive Friday for four nights. Airport transfer and Saturday dinner are confirmed. Spa is waiting on a provider. Their private sunset boat is unavailable, with two alternatives on the table and a complimentary hold that expires Thursday at 18:00.</p>
+    <p data-i18n="content.desc.2">The AI recommends leading with the private cruise (€1,400, over their €1,000 preference) but has not sent a draft. The concierge remembers their tenth anniversary on Sunday, context Aurelia does not have yet. The design job: discover the exception, intervene with confidence, then delegate the rest.</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <div class="media-placeholder media-placeholder--wide" data-placeholder-slot="scenario-overview">
+        <p>
+          <strong data-i18n="content.placeholder.scenario.title">Scenario overview</strong><br />
+          <span data-i18n="content.placeholder.scenario.hint">Add: hero still or annotated desk frame that sets the Hartwell stay, queue, and cruise conflict at a glance.</span>
+        </p>
+      </div>
+    </figure>
+    <p class="cs-caption cs-caption--placeholder" data-i18n="content.placeholder.scenario.caption">Tuesday morning at the desk: one exception among many guests and AI activities.</p>
+  </div>
+
+  <p class="cs-label" id="story-explore" data-i18n="content.label.story.explore">02 · Explore</p>
+  <div class="cs-description">
+    <p data-i18n="content.desc.explore">Three interaction models, not three visual skins. Each proposes a different way to discover, understand, and resolve what needs a human.</p>
+  </div>
+  <div class="cs-description cs-description--prose text-pretty">
+    <p><strong data-i18n="content.concept.0.title">Decision queue + case brief</strong>. <span data-i18n="content.concept.0.body">Ranked triage by deadline and stakes. Automation stays out of sight until you open a case brief.</span></p>
+    <p><strong data-i18n="content.concept.1.title">Stay timeline board</strong>. <span data-i18n="content.concept.1.body">Guests on a horizontal stay calendar. Exceptions surface on the day they matter.</span></p>
+    <p><strong data-i18n="content.concept.2.title">Rules + action feed</strong>. <span data-i18n="content.concept.2.body">Concierge sets guardrails; Aurelia acts inside them and logs every action with undo.</span></p>
+  </div>
+
+  <section class="screenshot-layout" aria-label="Three UX concept explorations">
+    <div class="screenshot-layout__container screenshot-layout__container--trio">
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <div class="media-placeholder media-placeholder--phone">
+            <p>
+              <strong data-i18n="content.placeholder.concept.0.title">Concept 01 · Queue</strong><br />
+              <span data-i18n="content.placeholder.concept.0.hint">Add: wireframe or light exploration for decision queue + case brief (chosen direction).</span>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <div class="media-placeholder media-placeholder--phone">
+            <p>
+              <strong data-i18n="content.placeholder.concept.1.title">Concept 02 · Timeline</strong><br />
+              <span data-i18n="content.placeholder.concept.1.hint">Add: wireframe for stay timeline board.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="screenshot-layout__column">
+        <div class="screenshot-layout__tall-tile reveal">
+          <div class="media-placeholder media-placeholder--phone">
+            <p>
+              <strong data-i18n="content.placeholder.concept.2.title">Concept 03 · Rules</strong><br />
+              <span data-i18n="content.placeholder.concept.2.hint">Add: wireframe for rules + action feed.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="cs-caption cs-caption--placeholder" data-i18n="content.placeholder.concepts.caption">Low-fidelity explorations from the challenge brief. Full write-up lives on the concepts page linked below.</p>
+  </section>
+
+  <p class="cs-label" id="story-decide" data-i18n="content.label.story.decide">03 · Decide</p>
+  <article class="decision reveal">
+    <h2 class="decision-title" data-i18n="content.decision.title">Queue + case brief, with delegation borrowed from rules</h2>
+    <dl>
+      <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.problem">Which model keeps attention on judgment calls (budget, privacy, anniversary context) without hiding what Aurelia already handled?</dd></div>
+      <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.options">Stay timeline when long stays matter day by day · Rules + feed when exceptions repeat · Ranked queue when attention is the scarce resource</dd></div>
+      <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.call">Lead with a ranked queue and a single case brief per exception. Pull automation logging and undo from the rules model so concierges trust what stays hidden.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.tradeoff">Less spatial context per guest than a timeline board, in exchange for naming the top priority in seconds across forty stays.</dd></div>
+    </dl>
+  </article>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <div class="media-placeholder media-placeholder--wide" data-placeholder-slot="decision-slide">
+        <p>
+          <strong data-i18n="content.placeholder.decide.title">Decision comparison</strong><br />
+          <span data-i18n="content.placeholder.decide.hint">Add: one-slide comparison (strengths, weaknesses, trade-offs) from the decision write-up.</span>
+        </p>
+      </div>
+    </figure>
+    <p class="cs-caption cs-caption--placeholder" data-i18n="content.placeholder.decide.caption">Concise comparison: why queue + brief wins for this scenario, and what would flip the choice.</p>
+  </div>
+
+  <p class="cs-label" id="story-execute" data-i18n="content.label.story.execute">04 · Execute</p>
+  <div class="cs-description">
+    <p data-i18n="content.desc.execute">One cohesive workspace, three moments from the challenge: discover and understand, intervene, then continue while dependencies run.</p>
+  </div>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.execute.discover.label">Discover &amp; understand</p>
+  <p class="cs-audience-intro" data-i18n="content.execute.discover.body">Find the Hartwell cruise among other queue items. Open a brief with service status, options, AI recommendation, draft message, and hold clock.</p>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <div class="media-placeholder media-placeholder--wide" data-placeholder-slot="execute-discover">
+        <p>
+          <strong data-i18n="content.placeholder.discover.title">Discover · desk state</strong><br />
+          <span data-i18n="content.placeholder.discover.hint">Add: high-fidelity desktop capture or recording · step 1 · queue + Hartwell case brief.</span>
+        </p>
+      </div>
+    </figure>
+  </div>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.execute.intervene.label">Intervene</p>
+  <p class="cs-audience-intro" data-i18n="content.execute.intervene.body">Add anniversary context, reshape the draft, choose how to present Option A vs Option B, and send as the human gate.</p>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <div class="media-placeholder media-placeholder--wide" data-placeholder-slot="execute-intervene">
+        <p>
+          <strong data-i18n="content.placeholder.intervene.title">Intervene · draft &amp; send</strong><br />
+          <span data-i18n="content.placeholder.intervene.hint">Add: high-fidelity desktop capture · step 2 · guest knowledge, edited draft, send and hand back.</span>
+        </p>
+      </div>
+    </figure>
+  </div>
+
+  <p class="cs-label cs-label--sub" data-i18n="content.execute.continue.label">Continue</p>
+  <p class="cs-audience-intro" data-i18n="content.execute.continue.body">Hand back to Aurelia: chase spa confirmation, extend or release the hold, schedule guest nudges, and surface only the next human moment.</p>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <div class="media-placeholder media-placeholder--wide" data-placeholder-slot="execute-continue">
+        <p>
+          <strong data-i18n="content.placeholder.continue.title">Continue · automation timeline</strong><br />
+          <span data-i18n="content.placeholder.continue.hint">Add: high-fidelity desktop capture · step 3 · playbook running, dependencies visible.</span>
+        </p>
+      </div>
+    </figure>
+    <p class="cs-caption cs-caption--placeholder" data-i18n="content.placeholder.workflow.caption">Three beats of the Hartwell flow in the polished prototype (replace placeholders as you export media).</p>
+  </div>
+
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot reveal">
+      <div class="media-placeholder media-placeholder--phone" data-placeholder-slot="guest-app">
+        <p>
+          <strong data-i18n="content.placeholder.guest.title">Guest app parity</strong><br />
+          <span data-i18n="content.placeholder.guest.hint">Add: phone frame · guest authorize flow and stay tab reflecting desk state.</span>
+        </p>
+      </div>
+    </figure>
+    <p class="cs-caption cs-caption--placeholder" data-i18n="content.placeholder.guest.caption">Same story on the guest surface: message, authorize €1,400 or choose €700, nothing booked until they decide.</p>
+  </div>
+
+  <p class="cs-label" id="story-prototype" data-i18n="content.label.story.prototype">05 · Prototype</p>
+  <div class="cs-description">
+    <p data-i18n="content.desc.prototype">I shipped a self-contained, clickable prototype (HTML, CSS, JS) with scenario branches, desk and guest app views, and light/dark modes. Wireframes and CSD notes sit on a companion concepts page.</p>
+  </div>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <div class="media-placeholder media-placeholder--wide" data-placeholder-slot="prototype-recording">
+        <p>
+          <strong data-i18n="content.placeholder.recording.title">Prototype walkthrough</strong><br />
+          <span data-i18n="content.placeholder.recording.hint">Add: screen recording · Discover → Intervene → Continue, plus guest reply branch.</span>
+        </p>
+      </div>
+    </figure>
+    <p class="cs-caption cs-caption--placeholder" data-i18n="content.placeholder.recording.caption">In motion: triage, human send gate, and automation picking up after hand-back.</p>
+  </div>
+
+  <p class="cs-label" data-i18n="content.label.metrics">How I'd measure success</p>
+  <section class="gotherapy-metrics" aria-labelledby="aurelia-metrics-label">
+    <p id="aurelia-metrics-label" class="sr-only" data-i18n="content.metrics.sectionAria">Success metrics for Aurelia concierge desk design</p>
+    <ul class="gotherapy-metrics__grid">
+      <li class="gotherapy-metrics__card reveal">
+        <p class="gotherapy-metrics__label" data-i18n="content.metrics.card.0.label">Task success</p>
+        <p class="gotherapy-metrics__value" data-i18n="content.metrics.card.0.value">Under 30s to top item</p>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.0.context">Concierge names the leading queue case and deadline without opening every card</p>
+        <p class="gotherapy-metrics__detail" data-i18n="content.metrics.card.0.detail">Queue precision: only judgment and authorization cases sit under Needs you.</p>
+      </li>
+      <li class="gotherapy-metrics__card reveal">
+        <p class="gotherapy-metrics__label" data-i18n="content.metrics.card.1.label">SLA adherence</p>
+        <p class="gotherapy-metrics__value" data-i18n="content.metrics.card.1.value">Hold &amp; reply windows</p>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.1.context">Thu 18:00 cruise hold · spa provider SLA · guest reply nudges</p>
+        <p class="gotherapy-metrics__detail" data-i18n="content.metrics.card.1.detail">Timeline makes automation legible: extend hold, flag missing reply, release on expiry.</p>
+      </li>
+      <li class="gotherapy-metrics__card reveal">
+        <p class="gotherapy-metrics__label" data-i18n="content.metrics.card.2.label">Trust &amp; safety</p>
+        <p class="gotherapy-metrics__value" data-i18n="content.metrics.card.2.value">Human send gate</p>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.2.context">Zero silent guest sends or bookings beyond stated authorization rules</p>
+        <p class="gotherapy-metrics__detail" data-i18n="content.metrics.card.2.detail">Drafts are visible, editable, and reworkable; only the concierge ships to guests.</p>
+      </li>
+    </ul>
+    <p class="gotherapy-metrics__note" data-i18n="content.metrics.note">Directional targets from the challenge brief and prototype review, not live hotel data.</p>
+  </section>
+
+  <p class="cs-label" id="story-reflect" data-i18n="content.label.reflect">Reflection</p>
+  <div class="cs-description cs-description--prose text-pretty">
+    <p data-i18n="content.desc.reflect.0">The hardest part was not layout. It was deciding how much automation to surface when the concierge's job is to stay calm while forty stays run in parallel. Triage by exception, a single brief per case, and an explicit send gate made human–AI collaboration feel accountable instead of theatrical.</p>
+    <p data-i18n="content.desc.reflect.1">I would revisit a timeline-first model if the product shifted to week-long orchestration across fewer VIPs. For Tuesday-morning exceptions with a clock on the hold, the queue won. The prototype is the reference: swap placeholders on this page for exports when you are ready to publish.</p>
+  </div>
+  <div class="full-width-section full-width-section--tight">
+    <figure class="wide-shot wide-shot--reflection reveal">
+      <div class="media-placeholder media-placeholder--wide" data-placeholder-slot="reflect-visual">
+        <p>
+          <strong data-i18n="content.placeholder.reflect.title">Closing visual</strong><br />
+          <span data-i18n="content.placeholder.reflect.hint">Add: desk hero still, login blade, or brand moment from the prototype.</span>
+        </p>
+      </div>
+    </figure>
+    <p class="cs-caption cs-caption--placeholder" data-i18n="content.placeholder.reflect.caption">Luxury through hierarchy and type, not decoration: operational clarity at five-star altitude.</p>
+  </div>
+
+  <a class="next-case reveal" href="/case-studies/gotherapy">
+    <span class="next-case-label">Next case</span>
+    <span class="next-case-title">GoTherapy →</span>
+  </a>
+
+  <section class="footer">
+    <div class="footer-inner">
+      <div class="footer-cta-panel">
+        <canvas class="footer-pond-canvas" id="footerPond" aria-hidden="true"></canvas>
+        <a href="https://calendly.com/mati-zhao/30min" class="footer-cta-link" target="_blank" rel="noopener noreferrer">
+          <span class="sr-only" id="footerCtaText" data-i18n="footer.ctaMark">Quick call?</span>
+          <div class="footer-cta-mark">
+            <canvas class="footer-ascii-mark" id="footerCtaMark" aria-hidden="true"></canvas>
+          </div>
+        </a>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-row">
+          <span data-i18n="footer.copyright">Copyright</span>
+          <span id="year">© 2026</span>
+        </div>
+        <div class="footer-row">
+          <span data-i18n="footer.madeInSP">Made in São Paulo</span>
+          <span>Archivo</span>
+        </div>
+        <div class="footer-row">
+          <span data-i18n="footer.getInTouch">Get in touch with me</span>
+          <span class="footer-links">
+            <a href="mailto:mati@forkeen.com"><span data-i18n="footer.email">Email</span></a>
+            <a href="https://wa.me/5511945882338" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.whatsapp">WhatsApp</span></a>
+            <a href="https://www.linkedin.com/in/himati" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.linkedin">LinkedIn</span></a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="../vendor/ascii-koi/pond.js"></script>
+  <script src="../footer-ascii-cta.js"></script>
+<script src="../i18n/i18n.js" data-base="../i18n"></script>
+<script src="../published-cases.js"></script>
+<script src="../script.js?v=20261216-nav-controls"></script>
+  <script type="module" src="case-study-logo-3d.js"></script>
+    <script src="case-study-toc.js"></script>
+  <script src="case-study.js"></script>
+</body>
+</html>

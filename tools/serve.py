@@ -54,10 +54,6 @@ class CleanURLHandler(SimpleHTTPRequestHandler):
         parsed = urlparse(self.path)
         url_path = parsed.path
 
-        if url_path.endswith("/index.html"):
-            self.send_error(404)
-            return
-
         suffix = Path(url_path).suffix.lower()
         if suffix and suffix in STATIC_SUFFIXES:
             super().do_GET()
