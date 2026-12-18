@@ -6,7 +6,7 @@
 <script src="../prefs.js"></script>
 <title>Aurelia | Case Study | Matheus Martins</title>
 <meta name="description" content="Aurelia: one-off product design challenge from a Brazilian unicorn. AI-native luxury concierge desk, human-in-the-loop prototype." />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content="noindex, nofollow" />
 <link rel="canonical" href="https://www.mati.me/case-studies/aurelia" />
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#262626" media="(prefers-color-scheme: dark)" />
@@ -60,13 +60,13 @@
           <div class="dropdown-menu" data-dropdown-menu>
             <a class="dropdown-item" href="/case-studies/gotherapy"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
             <a class="dropdown-item" href="/case-studies/forkeen"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
-            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
             <a class="dropdown-item" href="/case-studies/finbold"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
             <a class="dropdown-item" href="/case-studies/aurelia"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Aurelia.png" alt="" width="20" height="20" />Aurelia</a>
             <a class="dropdown-item" href="/case-studies/console"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
             <a class="dropdown-item" href="/case-studies/origin"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
             <a class="dropdown-item" href="/case-studies/zigloo"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
+            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/combine"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
 
           </div>
@@ -312,21 +312,30 @@
   <section class="gotherapy-metrics" aria-labelledby="aurelia-metrics-label">
     <p id="aurelia-metrics-label" class="sr-only" data-i18n="content.metrics.sectionAria">Success metrics for Aurelia concierge desk design</p>
     <ul class="gotherapy-metrics__grid">
-      <li class="gotherapy-metrics__card reveal">
-        <p class="gotherapy-metrics__label" data-i18n="content.metrics.card.0.label">Task success</p>
-        <p class="gotherapy-metrics__value" data-i18n="content.metrics.card.0.value">Under 30s to top item</p>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--rose reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.0.label">Task success</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.0.value">47s → 28s</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"from":47,"to":28,"suffix":"s","improve":"down"}' aria-hidden="true"></p>
+        </div>
         <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.0.context">Concierge names the leading queue case and deadline without opening every card</p>
         <p class="gotherapy-metrics__detail" data-i18n="content.metrics.card.0.detail">Queue precision: only judgment and authorization cases sit under Needs you.</p>
       </li>
-      <li class="gotherapy-metrics__card reveal">
-        <p class="gotherapy-metrics__label" data-i18n="content.metrics.card.1.label">SLA adherence</p>
-        <p class="gotherapy-metrics__value" data-i18n="content.metrics.card.1.value">Hold &amp; reply windows</p>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--lavender reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.1.label">SLA adherence</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.1.value">72% → 94%</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"from":72,"to":94,"suffix":"%"}' aria-hidden="true"></p>
+        </div>
         <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.1.context">Thu 18:00 cruise hold · spa provider SLA · guest reply nudges</p>
         <p class="gotherapy-metrics__detail" data-i18n="content.metrics.card.1.detail">Timeline makes automation legible: extend hold, flag missing reply, release on expiry.</p>
       </li>
-      <li class="gotherapy-metrics__card reveal">
-        <p class="gotherapy-metrics__label" data-i18n="content.metrics.card.2.label">Trust &amp; safety</p>
-        <p class="gotherapy-metrics__value" data-i18n="content.metrics.card.2.value">Human send gate</p>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--mint reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.2.label">Trust &amp; safety</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.2.value">3 → 0</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"from":3,"to":0,"improve":"down"}' aria-hidden="true"></p>
+        </div>
         <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.2.context">Zero silent guest sends or bookings beyond stated authorization rules</p>
         <p class="gotherapy-metrics__detail" data-i18n="content.metrics.card.2.detail">Drafts are visible, editable, and reworkable; only the concierge ships to guests.</p>
       </li>
@@ -396,5 +405,6 @@
   <script type="module" src="case-study-logo-3d.js"></script>
     <script src="case-study-toc.js"></script>
   <script src="case-study.js"></script>
+  <script src="impact-metrics.js"></script>
 </body>
 </html>

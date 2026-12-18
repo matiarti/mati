@@ -61,13 +61,13 @@
           <div class="dropdown-menu" data-dropdown-menu>
             <a class="dropdown-item" href="/case-studies/gotherapy"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
             <a class="dropdown-item" href="/case-studies/forkeen"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
-            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
             <a class="dropdown-item" href="/case-studies/finbold"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
             <a class="dropdown-item" href="/case-studies/aurelia"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Aurelia.png" alt="" width="20" height="20" />Aurelia</a>
             <a class="dropdown-item" href="/case-studies/console"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
             <a class="dropdown-item" href="/case-studies/origin"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
             <a class="dropdown-item" href="/case-studies/zigloo"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
+            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/combine"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
 
           </div>
@@ -176,7 +176,7 @@
     <p data-i18n="content.intro">PixelRoads runs display, video, native, Meta and Google campaigns in one place. In four weeks I audited the product, built a new system, redesigned every page and handed off a coded prototype, with one decision-maker and 24-hour feedback.</p>
   </div>
 
-  <div class="hats hats--forkeen hats--stacked">
+  <div class="hats hats--forkeen">
 
     <div class="hat reveal"><strong data-i18n="content.week.0.title">Week 1 · Audit</strong><span data-i18n="content.week.0.body">Every page, state and path; data, findings and the improvement plan.</span></div>
 
@@ -553,6 +553,41 @@
 
   <p class="cs-label" data-i18n="content.label.outcomes">Outcomes</p>
 
+  <div class="cs-description cs-description--prose text-pretty">
+    <p data-i18n="content.desc.metrics.0">Four weeks from inventory to handoff: every page touched, findings documented, and a coded prototype the team could ship from.</p>
+  </div>
+
+  <section class="gotherapy-metrics" aria-labelledby="pixelroads-metrics-label">
+    <p id="pixelroads-metrics-label" class="sr-only" data-i18n="content.metrics.sectionAria">PixelRoads audit and redesign at a glance</p>
+    <ul class="gotherapy-metrics__grid">
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--highlight gotherapy-metrics__card--rose reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.0.label">Pages audited</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.0.value">33 pages</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":33,"single":true,"affix":" pages"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.0.context">Full inventory · every state and path logged in Notion</p>
+      </li>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--lavender reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.1.label">Audit findings</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.1.value">54 findings</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":54,"single":true,"affix":" findings"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.1.context">UX, visual and measurement gaps · prioritized improvement plan</p>
+      </li>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--mint reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.2.label">Timeline</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.2.value">4 weeks</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":4,"single":true,"affix":" weeks"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.2.context">Audit → system → redesign → Figma + coded handoff</p>
+      </li>
+    </ul>
+    <p class="gotherapy-metrics__note" data-i18n="content.metrics.note">Nov 2026 engagement · one decision-maker · 24-hour feedback loop.</p>
+  </section>
+
   <ul class="signals">
 
     <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.outcome.0.title">Audit to handoff in four weeks</strong><span data-i18n="content.outcome.0.body">33 pages audited, 54 findings, a new design system and a full redesign in Figma and code.</span></div></li>
@@ -607,5 +642,6 @@
   <script type="module" src="case-study-logo-3d.js"></script>
     <script src="case-study-toc.js"></script>
   <script src="case-study.js"></script>
+  <script src="impact-metrics.js"></script>
 </body>
 </html>

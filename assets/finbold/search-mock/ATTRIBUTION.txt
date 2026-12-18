@@ -1,0 +1,9 @@
+Logo sources for Finbold search UI mocks (decorative, role=presentation).
+
+finbold-mark.svg — project assets (assets/logos/Finbold.svg)
+
+btc.svg, eth.svg, usdt.svg, xrp.svg — cryptocurrency-icons (CC0-1.0)
+https://github.com/spothq/cryptocurrency-icons
+
+apple.svg, alibaba.svg — Simple Icons (CC0-1.0)
+https://github.com/simple-icons/simple-icons

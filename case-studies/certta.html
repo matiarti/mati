@@ -60,13 +60,13 @@
           <div class="dropdown-menu" data-dropdown-menu>
             <a class="dropdown-item" href="/case-studies/gotherapy"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
             <a class="dropdown-item" href="/case-studies/forkeen"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
-            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
             <a class="dropdown-item" href="/case-studies/finbold"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
             <a class="dropdown-item" href="/case-studies/aurelia"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Aurelia.png" alt="" width="20" height="20" />Aurelia</a>
             <a class="dropdown-item" href="/case-studies/console"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
             <a class="dropdown-item" href="/case-studies/origin"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
             <a class="dropdown-item" href="/case-studies/zigloo"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
+            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/combine"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
 
           </div>
@@ -725,6 +725,41 @@
 
   <p class="cs-label" data-i18n="content.label.outcomes">Outcomes</p>
 
+  <div class="cs-description cs-description--prose text-pretty">
+    <p data-i18n="content.desc.metrics.0">Scope stayed visual: one system across squads, with journey metrics defined before rollout so gains are measurable, not anecdotal.</p>
+  </div>
+
+  <section class="gotherapy-metrics" aria-labelledby="certta-metrics-label">
+    <p id="certta-metrics-label" class="sr-only" data-i18n="content.metrics.sectionAria">Certta rollout scope and measurement plan</p>
+    <ul class="gotherapy-metrics__grid">
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--highlight gotherapy-metrics__card--rose reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.0.label">Journey metrics</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.0.value">6 journey metrics</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":6,"single":true,"affix":" journey metrics"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.0.context">Publish-to-query funnel · instrumented before rollout, baseline first</p>
+      </li>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--lavender reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.1.label">Squads aligned</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.1.value">3 squads</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":3,"single":true,"affix":" squads"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.1.context">Auth, shell, Hubby, onboarding and query models · one visual language</p>
+      </li>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--mint reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.2.label">Product contract</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.2.value">0 API changes</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":0,"single":true,"affix":" API changes"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.2.context">Visual layer only · same flows, rules and integrations for safe squad delivery</p>
+      </li>
+    </ul>
+    <p class="gotherapy-metrics__note" data-i18n="content.metrics.note">Journey metric targets are defined for rollout; baselines were not captured before this contract ended.</p>
+  </section>
+
   <ul class="signals">
 
     <li class="reveal"><span class="signal-arrow">✓</span><div><strong data-i18n="content.outcome.0.title">One visual language across the console</strong><span data-i18n="content.outcome.0.body">Auth, shell, home, query models, onboarding and support redesigned as one system, desktop and mobile.</span></div></li>
@@ -811,5 +846,6 @@
   <script type="module" src="case-study-logo-3d.js"></script>
     <script src="case-study-toc.js"></script>
   <script src="case-study.js"></script>
+  <script src="impact-metrics.js"></script>
 </body>
 </html>

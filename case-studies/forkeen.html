@@ -60,13 +60,13 @@
           <div class="dropdown-menu" data-dropdown-menu>
             <a class="dropdown-item" href="/case-studies/gotherapy"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/GoTherapy-1.svg" alt="" width="20" height="20" />GoTherapy</a>
             <a class="dropdown-item" href="/case-studies/forkeen"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
-            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
             <a class="dropdown-item" href="/case-studies/finbold"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
             <a class="dropdown-item" href="/case-studies/aurelia"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Aurelia.png" alt="" width="20" height="20" />Aurelia</a>
             <a class="dropdown-item" href="/case-studies/console"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
             <a class="dropdown-item" href="/case-studies/origin"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
             <a class="dropdown-item" href="/case-studies/zigloo"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
+            <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/combine"><img class="dropdown-icon dropdown-icon--logo" src="../assets/logos/Combine-2.svg" alt="" width="20" height="20" />Combine</a>
 
           </div>
@@ -239,14 +239,21 @@
       <p id="forkeen-home-embed-label" class="sr-only" data-i18n="content.home.embed.sectionAria">Scrollable capture of forkeen.com</p>
       <div class="prototype-embed__desktop prototype-embed--desktop-only">
         <div class="browser-frame reveal">
-          <div class="browser-frame__chrome" aria-hidden="true">
-            <span class="browser-frame__lights"><span></span><span></span><span></span></span>
+          <div class="browser-frame__chrome">
+            <span class="browser-frame__lights" aria-hidden="true"><span></span><span></span><span></span></span>
             <span class="browser-frame__url" data-i18n="content.home.embed.chromeUrl">forkeen.com</span>
+            <a
+              class="browser-frame__open"
+              href="https://forkeen.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="content.home.embed.openLive"
+            >Open forkeen.com</a>
           </div>
           <div
             class="browser-frame__viewport browser-frame__viewport--scroll browser-frame__viewport--fill"
             data-browser-embed-scroll
-            data-scroll-capture-width="1240"
+            data-scroll-capture-width="1440"
             data-scroll-initial-y="0"
             tabindex="0"
             data-i18n-attr="aria-label:content.home.embed.scrollAria"
@@ -256,19 +263,12 @@
               class="browser-frame__preview browser-frame__preview--scroll"
               src="../assets/forkeen/forkeen-scroll.webp"
               alt="Forkeen agency homepage"
-              width="1240"
-              height="5398"
+              width="1440"
+              height="5422"
               loading="lazy"
               decoding="async"
               data-i18n-attr="alt:content.home.embed.imageAlt"
             />
-            <a
-              class="browser-frame__open"
-              href="https://forkeen.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n="content.home.embed.openLive"
-            >Open forkeen.com</a>
           </div>
         </div>
         <p class="cs-caption cs-caption--tight" data-i18n="content.home.embed.caption">Full homepage capture you can scroll in the frame. Open forkeen.com for the live site.</p>
@@ -328,9 +328,16 @@
       <p id="forkeen-proposal-embed-label" class="sr-only" data-i18n="content.embed.proposal.sectionAria">Scrollable preview: PixelRoads modular proposal on forkeen.com</p>
       <div class="prototype-embed__desktop prototype-embed--desktop-only">
         <div class="browser-frame reveal">
-          <div class="browser-frame__chrome" aria-hidden="true">
-            <span class="browser-frame__lights"><span></span><span></span><span></span></span>
+          <div class="browser-frame__chrome">
+            <span class="browser-frame__lights" aria-hidden="true"><span></span><span></span><span></span></span>
             <span class="browser-frame__url" data-i18n="content.embed.proposal.chromeUrl">PixelRoads modular proposal · interactive embed</span>
+            <a
+              class="browser-frame__open"
+              href="../embeds/proposals/pixelroads#6"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="content.embed.openFull"
+            >Open full proposal</a>
           </div>
           <div class="browser-frame__viewport browser-frame__viewport--proposal">
             <iframe
@@ -341,13 +348,6 @@
               referrerpolicy="strict-origin-when-cross-origin"
               sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
             ></iframe>
-            <a
-              class="browser-frame__open"
-              href="../embeds/proposals/pixelroads#6"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n="content.embed.openFull"
-            >Open full proposal</a>
           </div>
         </div>
         <p class="cs-caption cs-caption--tight" data-i18n="content.embed.proposal.caption">Modular proposal on forkeen.com: scroll inside the preview, or open the live link to toggle modules and pricing.</p>
@@ -506,9 +506,16 @@
         <p id="combine-embed-label" class="sr-only" data-i18n="content.combine.embed.sectionAria">Scrollable capture of combinegr.com</p>
         <div class="prototype-embed__desktop prototype-embed--desktop-only">
           <div class="browser-frame reveal">
-            <div class="browser-frame__chrome" aria-hidden="true">
-              <span class="browser-frame__lights"><span></span><span></span><span></span></span>
+            <div class="browser-frame__chrome">
+              <span class="browser-frame__lights" aria-hidden="true"><span></span><span></span><span></span></span>
               <span class="browser-frame__url">combinegr.com</span>
+              <a
+                class="browser-frame__open"
+                href="https://combinegr.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="content.combine.embed.openLive"
+              >Open live site</a>
             </div>
             <div
               class="browser-frame__viewport browser-frame__viewport--scroll browser-frame__viewport--fill"
@@ -529,13 +536,6 @@
                 decoding="async"
                 data-i18n-attr="alt:content.combine.embed.imageAlt"
               />
-              <a
-                class="browser-frame__open"
-                href="https://combinegr.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="content.combine.embed.openLive"
-              >Open live site</a>
             </div>
           </div>
           <p class="cs-caption cs-caption--tight" data-i18n="content.combine.embed.caption">Homepage capture you can scroll in the frame. Open combinegr.com for the live site and CMS.</p>
@@ -815,6 +815,42 @@
     <p class="cs-caption" data-i18n="content.caption.1">Brands, websites and products shipped under Forkeen.</p>
   </div>
   <p class="cs-label" data-i18n="content.label.outcomes">Outcomes</p>
+
+  <div class="cs-description cs-description--prose text-pretty">
+    <p data-i18n="content.desc.metrics.0">From solo founder to a seven-person studio across three continents, with client outcomes partners cited in the tens of millions.</p>
+  </div>
+
+  <section class="gotherapy-metrics" aria-labelledby="forkeen-metrics-label">
+    <p id="forkeen-metrics-label" class="sr-only" data-i18n="content.metrics.sectionAria">Forkeen studio scale and client impact</p>
+    <ul class="gotherapy-metrics__grid">
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--highlight gotherapy-metrics__card--rose reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.0.label">Client revenue impact</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.0.value">$50M+</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":50,"prefix":"$","suffix":"M","affix":"+","single":true}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.0.context">Cumulative lift partners attributed to design-led conversion and retention work</p>
+      </li>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--lavender reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.1.label">Team growth</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.1.value">1 → 7</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"from":1,"to":7,"affix":" people"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.1.context">Hiring, onboarding and delivery rituals from a solo founder shop</p>
+      </li>
+      <li class="gotherapy-metrics__card gotherapy-metrics__card--mint reveal">
+        <p class="gotherapy-metrics__label sr-only" data-i18n="content.metrics.card.2.label">Client projects</p>
+        <div class="gotherapy-metrics__figure">
+          <span class="sr-only" data-i18n="content.metrics.card.2.value">20+</span>
+          <p class="gotherapy-metrics__value" data-impact-metric='{"to":20,"suffix":"+","single":true,"affix":" projects"}' aria-hidden="true"></p>
+        </div>
+        <p class="gotherapy-metrics__context" data-i18n="content.metrics.card.2.context">US, Europe and Latin America · brands, sites and products before wind-down</p>
+      </li>
+    </ul>
+    <p class="gotherapy-metrics__note" data-i18n="content.metrics.note">Revenue impact figure cited on forkeen.com; studio closed Nov 2026 in the black.</p>
+  </section>
+
   <ul class="signals">
     <li class="reveal"><span class="signal-arrow">↑</span><div><strong data-i18n="content.outcome.0.title">Twenty-plus client projects</strong><span data-i18n="content.outcome.0.body">across the US, Europe and Latin America before wind-down.</span></div></li>
     <li class="reveal"><span class="signal-arrow">+</span><div><strong data-i18n="content.outcome.1.title">A team of seven</strong><span data-i18n="content.outcome.1.body">from a solo founder, with a hiring and onboarding process to match.</span></div></li>
@@ -867,5 +903,6 @@
   <script type="module" src="case-study-logo-3d.js"></script>
     <script src="case-study-toc.js"></script>
   <script src="case-study.js"></script>
+  <script src="impact-metrics.js"></script>
 </body>
 </html>

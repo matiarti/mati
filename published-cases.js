@@ -9,10 +9,10 @@
     'pixelroads',
     'certta',
     'finbold',
-    'aurelia',
   ]);
 
   const DRAFT_CASE_SLUGS = new Set([
+    'aurelia',
     'vrib',
     'console',
     'origin',
@@ -26,8 +26,7 @@
     forkeen: { href: '/case-studies/pixelroads', title: 'PixelRoads' },
     pixelroads: { href: '/case-studies/certta', title: 'Certta Pro' },
     certta: { href: '/case-studies/finbold', title: 'Finbold' },
-    finbold: { href: '/case-studies/aurelia', title: 'Aurelia' },
-    aurelia: { href: '/case-studies/gotherapy', title: 'GoTherapy' },
+    finbold: { href: '/case-studies/gotherapy', title: 'GoTherapy' },
   };
 
   function slugFromCaseHref(href) {

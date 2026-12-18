@@ -90,12 +90,12 @@ document.querySelectorAll('[data-browser-embed-scroll]').forEach((viewport) => {
   const img = viewport.querySelector('img');
   if (!img) return;
 
-  const captureWidth = Number(viewport.dataset.scrollCaptureWidth) || 1440;
+  const getCaptureWidth = () => Number(viewport.dataset.scrollCaptureWidth) || 1440;
   const initialY = Number(viewport.dataset.scrollInitialY) || 0;
 
   const applyInitialScroll = () => {
     if (!initialY || !img.clientWidth) return;
-    const scale = img.clientWidth / captureWidth;
+    const scale = img.clientWidth / getCaptureWidth();
     viewport.scrollTop = Math.round(initialY * scale);
   };
 
@@ -105,6 +105,55 @@ document.querySelectorAll('[data-browser-embed-scroll]').forEach((viewport) => {
   if (typeof ResizeObserver !== 'undefined' && initialY) {
     new ResizeObserver(applyInitialScroll).observe(img);
   }
+});
+
+document.querySelectorAll('[data-browser-embed-theme]').forEach((viewport) => {
+  const img = viewport.querySelector('img[data-preview-light][data-preview-dark]');
+  const frame = viewport.closest('.browser-frame');
+  const buttons = frame?.querySelectorAll('[data-browser-preview-theme]');
+  if (!img || !buttons?.length) return;
+
+  const lightSrc = img.getAttribute('data-preview-light');
+  const darkSrc = img.getAttribute('data-preview-dark');
+  const lightW = Number(img.dataset.previewLightWidth) || 1240;
+  const darkW = Number(img.dataset.previewDarkWidth) || 200;
+  const lightH = Number(img.dataset.previewLightHeight) || 7936;
+  const darkH = Number(img.dataset.previewDarkHeight) || 1024;
+
+  const applyTheme = (mode) => {
+    const isDark = mode === 'dark';
+    const captureWidth = isDark ? darkW : lightW;
+    const scrollY = viewport.scrollTop;
+    const oldCapture = Number(viewport.dataset.scrollCaptureWidth) || captureWidth;
+    const oldScale = img.clientWidth ? img.clientWidth / oldCapture : 1;
+    const docY = scrollY / (oldScale || 1);
+
+    viewport.dataset.scrollCaptureWidth = String(captureWidth);
+    viewport.dataset.browserPreviewTheme = mode;
+    img.src = isDark ? darkSrc : lightSrc;
+    img.width = captureWidth;
+    img.height = isDark ? darkH : lightH;
+    const lightAlt = img.dataset.previewLightAlt;
+    const darkAlt = img.dataset.previewDarkAlt;
+    if (lightAlt && darkAlt) img.alt = isDark ? darkAlt : lightAlt;
+
+    buttons.forEach((btn) => {
+      btn.setAttribute('aria-pressed', String(btn.dataset.browserPreviewTheme === mode));
+    });
+
+    const restoreScroll = () => {
+      if (!img.clientWidth) return;
+      const scale = img.clientWidth / captureWidth;
+      viewport.scrollTop = Math.round(docY * scale);
+    };
+
+    if (img.complete) restoreScroll();
+    else img.addEventListener('load', restoreScroll, { once: true });
+  };
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => applyTheme(btn.dataset.browserPreviewTheme || 'light'));
+  });
 });
 
 const syncDiagramIframes = () => {
@@ -124,3 +173,22 @@ if (typeof MutationObserver !== 'undefined') {
     attributeFilter: ['data-theme'],
   });
 }
+
+document.querySelectorAll('[data-live-site-shell][data-embed-fallback-external]').forEach((shell) => {
+  const iframe = shell.querySelector('[data-live-site-embed]');
+  const fallback = shell.querySelector('[data-live-site-fallback]');
+  const embedOrigin = iframe?.dataset.embedOrigin;
+  if (!iframe || !fallback || !embedOrigin) return;
+
+  let embedOriginUrl;
+  try {
+    embedOriginUrl = new URL(embedOrigin);
+  } catch {
+    return;
+  }
+
+  if (embedOriginUrl.origin === window.location.origin) return;
+
+  shell.setAttribute('data-embed-blocked', '');
+  fallback.hidden = false;
+});
