@@ -145,36 +145,38 @@
   </div>
 
 
-  <section class="prototype-embed" aria-labelledby="prototype-embed-label">
-    <p id="prototype-embed-label" class="sr-only" data-i18n="content.prototype.sectionAria">Interactive prototype preview</p>
-    <div class="prototype-embed__desktop prototype-embed--desktop-only">
-      <div class="browser-frame reveal">
-        <div class="browser-frame__chrome" aria-hidden="true">
-          <span class="browser-frame__lights"><span></span><span></span><span></span></span>
-          <span class="browser-frame__url">pixelroads.vercel.app</span>
+  <div class="full-width-section full-width-section--tight">
+    <section class="prototype-embed" aria-labelledby="prototype-embed-label">
+      <p id="prototype-embed-label" class="sr-only" data-i18n="content.prototype.sectionAria">Interactive prototype preview</p>
+      <div class="prototype-embed__desktop prototype-embed--desktop-only">
+        <div class="browser-frame reveal">
+          <div class="browser-frame__chrome" aria-hidden="true">
+            <span class="browser-frame__lights"><span></span><span></span><span></span></span>
+            <span class="browser-frame__url">pixelroads.vercel.app</span>
+          </div>
+          <h2 class="sr-only" data-i18n="content.prototype.frameTitle">Live prototype</h2>
+          <div class="browser-frame__viewport">
+            <iframe
+              src="https://pixelroads.vercel.app/"
+              title="PixelRoads coded prototype"
+              data-i18n-attr="title:content.prototype.iframeTitle"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
+            ></iframe>
+          </div>
         </div>
-        <h2 class="sr-only" data-i18n="content.prototype.frameTitle">Live prototype</h2>
-        <div class="browser-frame__viewport">
-          <iframe
-            src="https://pixelroads.vercel.app/"
-            title="PixelRoads coded prototype"
-            data-i18n-attr="title:content.prototype.iframeTitle"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
-          ></iframe>
-        </div>
+        <p class="cs-caption cs-caption--tight" data-i18n="content.caption.prototype">The coded prototype: explore the redesign in the browser.</p>
       </div>
-      <p class="cs-caption cs-caption--tight" data-i18n="content.caption.prototype">The coded prototype: explore the redesign in the browser.</p>
-    </div>
-    <p class="prototype-embed__mobile-note" data-i18n="content.prototype.mobileNote">On mobile, use Visit website below to open the prototype.</p>
-  </section>
+      <p class="prototype-embed__mobile-note" data-i18n="content.prototype.mobileNote">On mobile, use Visit website below to open the prototype.</p>
+    </section>
+  </div>
 
-  <div class="cs-description">
+  <div class="cs-description cs-description--intro">
     <p data-i18n="content.intro">PixelRoads runs display, video, native, Meta and Google campaigns in one place. In four weeks I audited the product, built a new system, redesigned every page and handed off a coded prototype, with one decision-maker and 24-hour feedback.</p>
   </div>
 
-  <div class="hats hats--timeline">
+  <div class="hats hats--forkeen hats--stacked">
 
     <div class="hat reveal"><strong data-i18n="content.week.0.title">Week 1 · Audit</strong><span data-i18n="content.week.0.body">Every page, state and path; data, findings and the improvement plan.</span></div>
 
@@ -298,7 +300,7 @@
 
   </div>
 
-  <div class="hats">
+  <div class="hats hats--forkeen">
 
     <div class="hat reveal"><strong data-i18n="content.improvement.0.title">Guided onboarding</strong><span data-i18n="content.improvement.0.body">Business profile and first steps before anything can fail.</span></div>
 
@@ -327,24 +329,26 @@
   </div>
 
   <div class="full-width-section full-width-section--tight">
-    <figure class="wide-shot wide-shot--desktop reveal">
-      <video
-        class="nft-card-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="metadata"
-        poster="../assets/pixelroads/flowchart-event-capture-poster.webp"
-        width="2604"
-        height="1440"
-        data-i18n-attr="aria-label:content.media.journeysProposed.videoAria"
-        aria-label="Flowchart of proposed journeys with completion events mapped"
-      >
-        <source src="../assets/pixelroads/flowchart-event-capture.mp4" type="video/mp4" />
-      </video>
-    </figure>
-    <p class="cs-caption" data-i18n="content.caption.proposed">The proposed journeys, with each improvement and measurement event placed where it happens.</p>
+    <section class="diagram-embed diagram-embed--scroll" aria-labelledby="proposed-journeys-diagram-label">
+      <p id="proposed-journeys-diagram-label" class="sr-only" data-i18n="content.proposedJourney.sectionAria">Proposed journeys flowchart</p>
+      <div class="diagram-embed__frame reveal">
+        <iframe
+          class="diagram-embed__iframe"
+          src="../assets/pixelroads/proposed-journeys-light.svg"
+          data-diagram-light="../assets/pixelroads/proposed-journeys-light.svg"
+          data-diagram-dark="../assets/pixelroads/proposed-journeys-dark.svg"
+          title="PixelRoads proposed journeys flowchart"
+          data-i18n-attr="title:content.media.proposedJourney.iframeTitle"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+      </div>
+      <p
+        class="cs-caption"
+        data-i18n="content.caption.proposed"
+        data-i18n-html
+      >The proposed journeys, with each improvement and measurement event placed where it happens. <a href="https://mermaid.ai/d/fafab6b3-2944-4791-8626-9868fa6f6bd4" target="_blank" rel="noopener noreferrer">Open the live diagram on Mermaid Chart</a>.</p>
+    </section>
   </div>
 
   <p class="cs-label" data-i18n="content.label.redesign">03 · The redesign</p>
@@ -381,8 +385,8 @@
 
   <p class="cs-label cs-label--sub" data-i18n="content.label.components">Components</p>
 
-  <div class="full-width-section full-width-section--compact cs-media-stack">
-    <figure class="media-card reveal">
+  <div class="full-width-section full-width-section--tight cs-media-stack">
+    <figure class="wide-shot wide-shot--desktop reveal">
       <img src="../assets/pixelroads/components.webp" alt="PixelRoads component library: cards, buttons, tables and form fields" width="1920" height="708" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.components.alt" />
     </figure>
     <p class="cs-caption cs-caption--tight" data-i18n="content.caption.components">Priority components and every state the audit flagged.</p>
@@ -390,24 +394,24 @@
 
   <p class="cs-label cs-label--sub" data-i18n="content.label.screens">Screens</p>
 
-  <div class="full-width-section full-width-section--compact cs-media-stack">
-    <figure class="media-card reveal">
+  <div class="full-width-section full-width-section--tight cs-media-stack">
+    <figure class="wide-shot wide-shot--desktop reveal">
       <img src="../assets/pixelroads/sidebar-component.webp" alt="PixelRoads sidebar and header with Create +" width="1920" height="939" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.sidebar.alt" />
     </figure>
     <p class="cs-caption cs-caption--tight" data-i18n="content.caption.sidebar">App chrome: flat nav and fixed Create +.</p>
-    <figure class="media-card reveal">
+    <figure class="wide-shot wide-shot--desktop reveal">
       <img src="../assets/pixelroads/auth-screens.webp" alt="PixelRoads login and password recovery on desktop and mobile" width="1920" height="1187" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.authScreens.alt" />
     </figure>
     <p class="cs-caption cs-caption--tight" data-i18n="content.caption.authScreens">Auth: login, validation and password recovery.</p>
-    <figure class="media-card reveal">
+    <figure class="wide-shot wide-shot--desktop reveal">
       <img src="../assets/pixelroads/auth-components.webp" alt="Auth UI components: captcha, footer, promoting card and Pixie mascot" width="1920" height="908" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.authComponents.alt" />
     </figure>
     <p class="cs-caption cs-caption--tight" data-i18n="content.caption.authComponents">Shared auth UI: captcha, promo card, Pixie.</p>
-    <figure class="media-card media-card--pair reveal">
-      <div class="media-card__grid">
-        <img src="../assets/pixelroads/onboarding.webp" alt="Guided onboarding and business profile setup" width="1440" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.onboarding.alt" />
-        <img src="../assets/pixelroads/cadastro-concluido.webp" alt="Registration complete confirmation" width="1280" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.cadastroConcluido.alt" />
-      </div>
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img src="../assets/pixelroads/onboarding.webp" alt="Guided onboarding and business profile setup" width="1440" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.onboarding.alt" />
+    </figure>
+    <figure class="wide-shot wide-shot--desktop reveal">
+      <img src="../assets/pixelroads/cadastro-concluido.webp" alt="Registration complete confirmation" width="1280" height="900" loading="lazy" decoding="async" data-i18n-attr="alt:content.media.cadastroConcluido.alt" />
     </figure>
     <p class="cs-caption cs-caption--tight" data-i18n="content.caption.onboarding">Onboarding before budget or payment can succeed.</p>
   </div>
@@ -448,8 +452,8 @@
     <p class="cs-caption" data-i18n="content.caption.homeMobile">The home surfaces what blocks delivery, with a single action on each card.</p>
   </section>
 
-  <div class="full-width-section full-width-section--compact cs-media-stack">
-    <figure class="media-card media-card--video reveal">
+  <div class="full-width-section full-width-section--tight cs-media-stack">
+    <figure class="wide-shot wide-shot--desktop reveal">
       <video
         class="nft-card-video"
         autoplay
@@ -482,8 +486,8 @@
     </dl>
   </article>
 
-  <div class="full-width-section full-width-section--compact cs-media-stack">
-    <figure class="media-card media-card--video reveal">
+  <div class="full-width-section full-width-section--tight cs-media-stack">
+    <figure class="wide-shot wide-shot--desktop reveal">
       <video
         class="nft-card-video"
         autoplay

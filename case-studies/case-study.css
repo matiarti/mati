@@ -246,7 +246,7 @@
 .screenshot-layout__container {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px;
+  gap: 20px;
   width: 100%;
   max-width: var(--shot-layout-max-duo);
   padding: 0 var(--page-gutter);
@@ -1192,30 +1192,41 @@ figure.brand-cell { margin: 0; overflow: hidden; }
 }
 
 /* Case study section rhythm (GoTherapy pattern) */
-body[data-i18n-page="case-studies/forkeen"] {
+body[data-i18n-page="case-studies/forkeen"], body[data-i18n-page="case-studies/certta"],
+body[data-i18n-page="case-studies/pixelroads"] {
   --forkeen-rail: min(1120px, calc(100vw - 2 * var(--page-gutter)));
   --forkeen-card-radius: 14px;
   --forkeen-header-bg: #3a3a3a;
   --forkeen-header-fg: #f4f4f5;
 }
 
-:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] {
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"], body[data-i18n-page="case-studies/certta"],
+:root[data-theme="dark"] body[data-i18n-page="case-studies/pixelroads"] {
   --forkeen-header-bg: #262626;
   --forkeen-header-fg: #e8e8ec;
 }
 
 /* One shared content rail (gutter is baked into --forkeen-rail) */
-body[data-i18n-page="case-studies/forkeen"] .hats--forkeen,
-body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes,
-body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors,
-body[data-i18n-page="case-studies/forkeen"] .forkeen-bento,
-body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__grid,
-body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__grid,
-body[data-i18n-page="case-studies/forkeen"] .chips-section,
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen, body[data-i18n-page="case-studies/certta"] .hats--forkeen,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes, body[data-i18n-page="case-studies/certta"] .forkeen-lanes,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors, body[data-i18n-page="case-studies/certta"] .forkeen-anchors,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento, body[data-i18n-page="case-studies/certta"] .forkeen-bento,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__grid, body[data-i18n-page="case-studies/certta"] .forkeen-slack-media__grid,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__grid, body[data-i18n-page="case-studies/certta"] .forkeen-delivery-media__grid,
+body[data-i18n-page="case-studies/forkeen"] .chips-section, body[data-i18n-page="case-studies/certta"] .chips-section,
 body[data-i18n-page="case-studies/forkeen"] .full-width-section > .wide-shot,
+body[data-i18n-page="case-studies/certta"] .full-width-section > .wide-shot,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section > .wide-shot,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section.cs-media-stack,
+body[data-i18n-page="case-studies/certta"] .full-width-section.cs-media-stack,
 body[data-i18n-page="case-studies/forkeen"] .full-width-section > .prototype-embed,
+body[data-i18n-page="case-studies/certta"] .full-width-section > .prototype-embed,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section > .prototype-embed,
 body[data-i18n-page="case-studies/forkeen"] .full-width-section > .forkeen-slack-media__grid,
-body[data-i18n-page="case-studies/forkeen"] .full-width-section > .forkeen-delivery-media__grid {
+body[data-i18n-page="case-studies/certta"] .full-width-section > .forkeen-slack-media__grid,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section > .forkeen-slack-media__grid,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section > .forkeen-delivery-media__grid,
+body[data-i18n-page="case-studies/certta"] .full-width-section > .forkeen-delivery-media__grid {
   width: var(--forkeen-rail);
   max-width: 100%;
   margin-inline: auto;
@@ -1223,11 +1234,13 @@ body[data-i18n-page="case-studies/forkeen"] .full-width-section > .forkeen-deliv
   padding-inline: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .cs-meta-panel--facts {
+body[data-i18n-page="case-studies/forkeen"] .cs-meta-panel--facts, body[data-i18n-page="case-studies/certta"] .cs-meta-panel--facts,
+body[data-i18n-page="case-studies/pixelroads"] .cs-meta-panel--facts {
   width: min(720px, calc(100% - 2 * var(--page-gutter)));
 }
 
-body[data-i18n-page="case-studies/forkeen"] .decision {
+body[data-i18n-page="case-studies/forkeen"] .decision, body[data-i18n-page="case-studies/certta"] .decision,
+body[data-i18n-page="case-studies/pixelroads"] .decision {
   width: var(--forkeen-rail);
   max-width: 100%;
   margin-inline: auto;
@@ -1235,13 +1248,14 @@ body[data-i18n-page="case-studies/forkeen"] .decision {
   padding: clamp(32px, 4vw, var(--space-2xl)) clamp(28px, 4.5vw, 44px);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .decision.vrib-spotlight__decision {
+body[data-i18n-page="case-studies/forkeen"] .decision.vrib-spotlight__decision, body[data-i18n-page="case-studies/certta"] .decision.vrib-spotlight__decision {
   padding: clamp(36px, 5vw, 52px) clamp(28px, 4.5vw, 44px);
   margin-block-start: var(--space-md);
   margin-block-end: var(--space-2xl);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .full-width-section {
+body[data-i18n-page="case-studies/forkeen"] .full-width-section,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1249,102 +1263,191 @@ body[data-i18n-page="case-studies/forkeen"] .full-width-section {
 }
 
 body[data-i18n-page="case-studies/forkeen"] .full-width-section > .cs-caption,
-body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes__caption {
+body[data-i18n-page="case-studies/certta"] .full-width-section > .cs-caption,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes__caption, body[data-i18n-page="case-studies/certta"] .forkeen-lanes__caption {
   width: var(--forkeen-rail);
   max-width: 100%;
   margin-inline: auto;
   padding-inline: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors {
+body[data-i18n-page="case-studies/forkeen"] .full-width-section.cs-media-stack > .cs-caption,
+body[data-i18n-page="case-studies/certta"] .full-width-section.cs-media-stack > .cs-caption,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section.cs-media-stack > .cs-caption,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section > .cs-caption,
+body[data-i18n-page="case-studies/certta"] .full-width-section > .cs-caption {
+  width: auto;
+  max-width: var(--pr-text-max, min(38rem, calc(100% - 2 * var(--page-gutter))));
+  margin-inline: auto;
+  text-align: center;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors, body[data-i18n-page="case-studies/certta"] .forkeen-anchors {
   padding-inline: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-bento {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento, body[data-i18n-page="case-studies/certta"] .forkeen-bento {
   max-width: none;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-bento--zigloo {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento--zigloo, body[data-i18n-page="case-studies/certta"] .forkeen-bento--zigloo {
   width: var(--forkeen-rail);
   max-width: 100%;
   margin-inline: auto;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .chips-section {
+body[data-i18n-page="case-studies/forkeen"] .chips-section, body[data-i18n-page="case-studies/certta"] .chips-section {
   padding-inline: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .chips-section .chips {
+body[data-i18n-page="case-studies/forkeen"] .chips-section .chips,
+body[data-i18n-page="case-studies/certta"] .chips-section .chips {
   max-width: none;
   width: 100%;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-chart {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-chart,
+body[data-i18n-page="case-studies/certta"] .forkeen-anchors .forkeen-anchor-chart {
   max-width: none;
   width: 100%;
 }
 
 @media (max-width: 520px) {
-  body[data-i18n-page="case-studies/forkeen"] .decision {
+  body[data-i18n-page="case-studies/forkeen"] .decision, body[data-i18n-page="case-studies/certta"] .decision,
+  body[data-i18n-page="case-studies/pixelroads"] .decision {
     margin-inline: auto;
     padding: var(--space-xl) var(--space-lg);
   }
 
-  body[data-i18n-page="case-studies/forkeen"] .decision.vrib-spotlight__decision {
+  body[data-i18n-page="case-studies/forkeen"] .decision.vrib-spotlight__decision, body[data-i18n-page="case-studies/certta"] .decision.vrib-spotlight__decision {
     padding: var(--space-xl) var(--space-lg);
   }
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .decision,
-body[data-i18n-page="case-studies/forkeen"] .decision {
+body[data-i18n-page="case-studies/forkeen"] .decision, body[data-i18n-page="case-studies/certta"] .decision,
+body[data-i18n-page="case-studies/pixelroads"] .decision {
   margin-block: var(--space-2xl);
 }
 
+body[data-i18n-page="case-studies/pixelroads"] .decision + .decision {
+  margin-block-start: calc(-1 * var(--space-md));
+}
+
+/* Certta / Forkeen: decision card → evidence → next decision */
+body[data-i18n-page="case-studies/certta"] .decision:has(+ .decision-evidence),
+body[data-i18n-page="case-studies/forkeen"] .decision:has(+ .decision-evidence) {
+  margin-block-end: var(--space-lg);
+}
+
+body[data-i18n-page="case-studies/certta"] .decision-evidence,
+body[data-i18n-page="case-studies/forkeen"] .decision-evidence {
+  margin-block: 0 var(--space-3xl);
+  padding-bottom: clamp(40px, 7vw, 72px);
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout.decision-evidence {
+  margin-block: 0 var(--space-3xl);
+}
+
+body[data-i18n-page="case-studies/certta"] .decision-evidence + .decision,
+body[data-i18n-page="case-studies/forkeen"] .decision-evidence + .decision,
+body[data-i18n-page="case-studies/certta"] .screenshot-layout.decision-evidence + .full-width-section {
+  margin-block-start: 0;
+}
+
+body[data-i18n-page="case-studies/certta"] .decision:has(+ .screenshot-layout.decision-evidence) {
+  margin-block-end: var(--space-lg);
+}
+
+body[data-i18n-page="case-studies/certta"] .decision + .decision,
+body[data-i18n-page="case-studies/forkeen"] .decision + .decision {
+  margin-block-start: calc(-1 * var(--space-md));
+}
+
 body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout,
-body[data-i18n-page="case-studies/forkeen"] .screenshot-layout {
+body[data-i18n-page="case-studies/forkeen"] .screenshot-layout, body[data-i18n-page="case-studies/certta"] .screenshot-layout,
+body[data-i18n-page="case-studies/pixelroads"] .screenshot-layout {
   margin-block: var(--space-2xl) var(--space-3xl);
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .full-width-section,
-body[data-i18n-page="case-studies/forkeen"] .full-width-section {
+body[data-i18n-page="case-studies/forkeen"] .full-width-section,
+body[data-i18n-page="case-studies/certta"] .full-width-section,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section {
   padding-bottom: clamp(56px, 9vw, 88px);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .full-width-section .prototype-embed {
+body[data-i18n-page="case-studies/certta"] .full-width-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-inline: var(--page-gutter);
+  box-sizing: border-box;
+}
+
+body[data-i18n-page="case-studies/certta"] .full-width-section > .wide-shot {
+  width: min(100%, var(--pr-media-rail));
+  max-width: var(--pr-media-rail);
+}
+
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .prototype-embed,
+body[data-i18n-page="case-studies/certta"] .full-width-section .prototype-embed,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section .prototype-embed {
   padding: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .wide-shot,
-body[data-i18n-page="case-studies/forkeen"] .wide-shot--desktop,
-body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed,
-body[data-i18n-page="case-studies/forkeen"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) {
-  max-width: var(--forkeen-rail);
+body[data-i18n-page="case-studies/forkeen"] .wide-shot, body[data-i18n-page="case-studies/certta"] .wide-shot,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--desktop, body[data-i18n-page="case-studies/certta"] .wide-shot--desktop,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed, body[data-i18n-page="case-studies/certta"] .wide-shot--bleed,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot--desktop,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot--bleed,
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]),
+body[data-i18n-page="case-studies/certta"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) {
+  max-width: var(--forkeen-rail, var(--pr-media-rail));
 }
 
-body[data-i18n-page="case-studies/forkeen"] .wide-shot > img,
-body[data-i18n-page="case-studies/forkeen"] .wide-shot > video,
-body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed > img,
-body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed > video {
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot--desktop,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot--bleed,
+body[data-i18n-page="case-studies/certta"] .wide-shot,
+body[data-i18n-page="case-studies/certta"] .wide-shot--desktop,
+body[data-i18n-page="case-studies/certta"] .wide-shot--bleed {
+  max-width: var(--pr-media-rail);
+  width: 100%;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .wide-shot, body[data-i18n-page="case-studies/certta"] .wide-shot > img,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot, body[data-i18n-page="case-studies/certta"] .wide-shot > video,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed, body[data-i18n-page="case-studies/certta"] .wide-shot--bleed > img,
+body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed, body[data-i18n-page="case-studies/certta"] .wide-shot--bleed > video,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot > img,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot > video,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot--bleed > img,
+body[data-i18n-page="case-studies/pixelroads"] .wide-shot--bleed > video {
   box-shadow: none;
   border: 1px solid var(--border);
+  border-radius: var(--forkeen-card-radius);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) > img {
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) > img,
+body[data-i18n-page="case-studies/certta"] .full-width-section .wide-shot--bleed:has(img[src*="services-diagram"]) > img {
   box-shadow: none;
   border: none;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight .wide-shot--vrib {
+body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight, body[data-i18n-page="case-studies/certta"] .vrib-spotlight .wide-shot--vrib {
   max-width: var(--forkeen-rail);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight .wide-shot--vrib > video {
+body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight, body[data-i18n-page="case-studies/certta"] .vrib-spotlight .wide-shot--vrib > video {
   box-shadow: none;
   border: 1px solid var(--border);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .prototype-embed,
-body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed .prototype-embed {
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight, body[data-i18n-page="case-studies/certta"] .combine-spotlight .prototype-embed,
+body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed, body[data-i18n-page="case-studies/certta"] .forkeen-home-embed .prototype-embed {
   width: var(--forkeen-rail);
   max-width: 100%;
   margin-inline: auto;
@@ -1352,36 +1455,46 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed .prototype-embed
   padding: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed .browser-frame,
-body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .browser-frame {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed, body[data-i18n-page="case-studies/certta"] .forkeen-home-embed .browser-frame,
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight, body[data-i18n-page="case-studies/certta"] .combine-spotlight .browser-frame {
   width: 100%;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed .browser-frame__preview--scroll,
-body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .browser-frame__preview--scroll {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-home-embed, body[data-i18n-page="case-studies/certta"] .forkeen-home-embed .browser-frame__preview--scroll,
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight, body[data-i18n-page="case-studies/certta"] .combine-spotlight .browser-frame__preview--scroll {
   width: 100%;
   min-width: 100%;
   max-width: none;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .browser-frame__viewport--fill {
+body[data-i18n-page="case-studies/forkeen"] .browser-frame__viewport--fill, body[data-i18n-page="case-studies/certta"] .browser-frame__viewport--fill {
   max-height: min(78vh, 720px);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .combine-spotlight .browser-frame__viewport--scroll .browser-frame__open {
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight, body[data-i18n-page="case-studies/certta"] .combine-spotlight .browser-frame__viewport--scroll .browser-frame__open {
   pointer-events: auto;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-chart {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors, body[data-i18n-page="case-studies/certta"] .forkeen-anchors .forkeen-anchor-chart {
   max-width: var(--forkeen-rail);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .browser-frame {
+body[data-i18n-page="case-studies/forkeen"] .browser-frame, body[data-i18n-page="case-studies/certta"] .browser-frame,
+body[data-i18n-page="case-studies/pixelroads"] .browser-frame {
   box-shadow: none;
   border-radius: var(--forkeen-card-radius);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .full-width-section .prototype-embed .cs-caption--tight {
+body[data-i18n-page="case-studies/pixelroads"] .prototype-embed {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 0;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .full-width-section .prototype-embed .cs-caption--tight,
+body[data-i18n-page="case-studies/certta"] .full-width-section .prototype-embed .cs-caption--tight,
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section .prototype-embed .cs-caption--tight {
   margin-top: var(--space-sm);
   padding-top: 0;
 }
@@ -1441,7 +1554,7 @@ body[data-i18n-page="case-studies/forkeen"] .full-width-section .prototype-embed
   object-position: top center;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__figcap {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__figcap, body[data-i18n-page="case-studies/certta"] .forkeen-slack-media__figcap {
   margin: var(--space-sm) 0 0;
   padding-top: 0;
   text-align: center;
@@ -1457,7 +1570,7 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__figcap {
 }
 
 @media (max-width: 699px) {
-  body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__grid {
+  body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__grid, body[data-i18n-page="case-studies/certta"] .forkeen-slack-media__grid {
     width: var(--forkeen-rail);
     max-width: 100%;
   }
@@ -1514,7 +1627,7 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-slack-media__figcap {
   box-shadow: none;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__figcap {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__figcap, body[data-i18n-page="case-studies/certta"] .forkeen-delivery-media__figcap {
   margin: var(--space-sm) 0 0;
   padding-top: 0;
   text-align: center;
@@ -1531,7 +1644,7 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__figcap {
 }
 
 @media (max-width: 699px) {
-  body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__grid {
+  body[data-i18n-page="case-studies/forkeen"] .forkeen-delivery-media__grid, body[data-i18n-page="case-studies/certta"] .forkeen-delivery-media__grid {
     width: var(--forkeen-rail);
     max-width: 100%;
   }
@@ -1674,6 +1787,24 @@ body[data-i18n-page="case-studies/gotherapy"] .wide-shot--cursor-code {
 
 .diagram-embed .cs-caption {
   margin-top: var(--space-md);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .full-width-section .diagram-embed {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 0;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .diagram-embed--scroll .diagram-embed__frame {
+  border-radius: var(--forkeen-card-radius);
+  box-shadow: none;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .diagram-embed--scroll .diagram-embed__iframe {
+  height: min(88vh, 960px);
+  min-height: 480px;
+  background: var(--surface-raised);
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .wide-shot--legacy-directory {
@@ -1839,21 +1970,29 @@ body[data-i18n-page="case-studies/gotherapy"] .decision {
   border-radius: var(--gotherapy-card-radius);
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision .decision-title {
+body[data-i18n-page="case-studies/pixelroads"] .decision {
+  border-radius: var(--forkeen-card-radius);
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .decision .decision-title,
+body[data-i18n-page="case-studies/pixelroads"] .decision .decision-title {
   margin: var(--space-2xs) 0 clamp(var(--space-lg), 3vw, var(--space-xl));
   font-size: clamp(20px, 2.2vw, 22px);
   line-height: 1.35;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision:not(:has(.decision-num)) .decision-title {
+body[data-i18n-page="case-studies/gotherapy"] .decision:not(:has(.decision-num)) .decision-title,
+body[data-i18n-page="case-studies/pixelroads"] .decision:not(:has(.decision-num)) .decision-title {
   margin-top: 0;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision dl {
+body[data-i18n-page="case-studies/gotherapy"] .decision dl,
+body[data-i18n-page="case-studies/pixelroads"] .decision dl {
   gap: 0;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision dl > div {
+body[data-i18n-page="case-studies/gotherapy"] .decision dl > div,
+body[data-i18n-page="case-studies/pixelroads"] .decision dl > div {
   grid-template-columns: minmax(6.75rem, 7.5rem) 1fr;
   gap: var(--space-md) clamp(var(--space-xl), 4vw, var(--space-2xl));
   padding: clamp(var(--space-lg), 3vw, var(--space-xl)) 0;
@@ -1861,37 +2000,44 @@ body[data-i18n-page="case-studies/gotherapy"] .decision dl > div {
   align-items: start;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision dl > div:first-child {
+body[data-i18n-page="case-studies/gotherapy"] .decision dl > div:first-child,
+body[data-i18n-page="case-studies/pixelroads"] .decision dl > div:first-child {
   border-top: 0;
   padding-top: 0;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision dl > div:last-child {
+body[data-i18n-page="case-studies/gotherapy"] .decision dl > div:last-child,
+body[data-i18n-page="case-studies/pixelroads"] .decision dl > div:last-child {
   padding-bottom: 0;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision dt {
+body[data-i18n-page="case-studies/gotherapy"] .decision dt,
+body[data-i18n-page="case-studies/pixelroads"] .decision dt {
   padding-top: 0.2em;
   line-height: 1.4;
 }
 
-body[data-i18n-page="case-studies/gotherapy"] .decision dd {
+body[data-i18n-page="case-studies/gotherapy"] .decision dd,
+body[data-i18n-page="case-studies/pixelroads"] .decision dd {
   line-height: 1.7;
 }
 
 @media (max-width: 520px) {
-  body[data-i18n-page="case-studies/gotherapy"] .decision {
+  body[data-i18n-page="case-studies/gotherapy"] .decision,
+  body[data-i18n-page="case-studies/pixelroads"] .decision {
     margin-inline: auto;
     padding: var(--space-xl) var(--space-lg);
   }
 
-  body[data-i18n-page="case-studies/gotherapy"] .decision dl > div {
+  body[data-i18n-page="case-studies/gotherapy"] .decision dl > div,
+  body[data-i18n-page="case-studies/pixelroads"] .decision dl > div {
     grid-template-columns: 1fr;
     gap: var(--space-sm);
     padding: var(--space-lg) 0;
   }
 
-  body[data-i18n-page="case-studies/gotherapy"] .decision dt {
+  body[data-i18n-page="case-studies/gotherapy"] .decision dt,
+  body[data-i18n-page="case-studies/pixelroads"] .decision dt {
     padding-top: 0;
   }
 }
@@ -1950,11 +2096,13 @@ body[data-i18n-page="case-studies/gotherapy"] .screenshot-layout--org-benefit-pl
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .signals,
-body[data-i18n-page="case-studies/forkeen"] .signals {
+body[data-i18n-page="case-studies/forkeen"] .signals, body[data-i18n-page="case-studies/certta"] .signals,
+body[data-i18n-page="case-studies/pixelroads"] .signals {
   margin-top: var(--space-lg);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .signals {
+body[data-i18n-page="case-studies/forkeen"] .signals, body[data-i18n-page="case-studies/certta"] .signals,
+body[data-i18n-page="case-studies/pixelroads"] .signals {
   width: min(640px, calc(100% - 2 * var(--page-gutter)));
   max-width: none;
   margin-inline: auto;
@@ -1966,23 +2114,27 @@ body[data-i18n-page="case-studies/forkeen"] .signals {
   gap: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .signals li {
+body[data-i18n-page="case-studies/forkeen"] .signals, body[data-i18n-page="case-studies/certta"] .signals li,
+body[data-i18n-page="case-studies/pixelroads"] .signals li {
   gap: clamp(var(--space-md), 2.5vw, var(--space-lg));
   padding: clamp(var(--space-lg), 3vw, var(--space-xl)) 0;
   border-top: 1px solid var(--border);
   align-items: flex-start;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .signals li:first-child {
+body[data-i18n-page="case-studies/forkeen"] .signals, body[data-i18n-page="case-studies/certta"] .signals li:first-child,
+body[data-i18n-page="case-studies/pixelroads"] .signals li:first-child {
   border-top: 0;
   padding-top: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .signals li:last-child {
+body[data-i18n-page="case-studies/forkeen"] .signals, body[data-i18n-page="case-studies/certta"] .signals li:last-child,
+body[data-i18n-page="case-studies/pixelroads"] .signals li:last-child {
   padding-bottom: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .signal-arrow {
+body[data-i18n-page="case-studies/forkeen"] .signal-arrow, body[data-i18n-page="case-studies/certta"] .signal-arrow,
+body[data-i18n-page="case-studies/pixelroads"] .signal-arrow {
   display: grid;
   place-items: center;
   flex: none;
@@ -1994,25 +2146,27 @@ body[data-i18n-page="case-studies/forkeen"] .signal-arrow {
   background: color-mix(in srgb, var(--fg) 8%, transparent);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .signals strong {
+body[data-i18n-page="case-studies/forkeen"] .signals, body[data-i18n-page="case-studies/certta"] .signals strong,
+body[data-i18n-page="case-studies/pixelroads"] .signals strong {
   line-height: 1.35;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .signals li > div span {
+body[data-i18n-page="case-studies/forkeen"] .signals, body[data-i18n-page="case-studies/certta"] .signals li > div span,
+body[data-i18n-page="case-studies/pixelroads"] .signals li > div span {
   display: block;
   margin-top: var(--space-xs);
   line-height: 1.65;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-bento {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento, body[data-i18n-page="case-studies/certta"] .forkeen-bento {
   margin-block: var(--space-xl) var(--space-2xl);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors, body[data-i18n-page="case-studies/certta"] .forkeen-anchors {
   margin-block: var(--space-lg) var(--space-2xl);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-chart {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors, body[data-i18n-page="case-studies/certta"] .forkeen-anchors .forkeen-anchor-chart {
   padding: clamp(28px, 5vw, 48px);
   border: 1px solid var(--border);
   border-radius: var(--forkeen-card-radius);
@@ -2176,80 +2330,118 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors .forkeen-anchor-cha
   .forkeen-anchor-chart__leaf:nth-child(4) { grid-column: 2; grid-row: 3; }
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes, body[data-i18n-page="case-studies/certta"] .forkeen-lanes {
   margin-block: 0 var(--space-2xl);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes__caption {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes__caption, body[data-i18n-page="case-studies/certta"] .forkeen-lanes__caption {
   margin: var(--space-md) auto 0;
   text-align: center;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes {
+body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes, body[data-i18n-page="case-studies/certta"] .hats--studio-lanes {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(10px, 1.5vw, 14px);
   margin-bottom: 0;
 }
 
 @media (max-width: 1024px) {
-  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes {
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes, body[data-i18n-page="case-studies/certta"] .hats--studio-lanes {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes .hat:last-child {
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes, body[data-i18n-page="case-studies/certta"] .hats--studio-lanes .hat:last-child {
     grid-column: 1 / -1;
   }
 }
 
 @media (max-width: 560px) {
-  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes {
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes, body[data-i18n-page="case-studies/certta"] .hats--studio-lanes {
     grid-template-columns: 1fr;
   }
 
-  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes .hat:last-child {
+  body[data-i18n-page="case-studies/forkeen"] .hats--studio-lanes, body[data-i18n-page="case-studies/certta"] .hats--studio-lanes .hat:last-child {
     grid-column: auto;
     max-width: none;
   }
 }
 
-body[data-i18n-page="case-studies/forkeen"] .hats--forkeen {
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen, body[data-i18n-page="case-studies/certta"] .hats--forkeen,
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen:not(.hats--stacked) {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(12px, 2vw, 16px);
   margin: 0 auto var(--space-2xl);
   overflow: visible;
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  padding-inline: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .hats--forkeen .hat {
+/* PixelRoads week timeline: same Forkeen cards, stacked (no outer shell). */
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen.hats--stacked {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 2vw, 16px);
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin: 0 auto var(--space-2xl);
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen.hats--stacked .hat span {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen, body[data-i18n-page="case-studies/certta"] .hats--forkeen .hat,
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen .hat {
   padding: var(--space-md) var(--space-lg);
   border-radius: var(--forkeen-card-radius);
   border: 1px solid var(--border);
-  background: var(--surface-raised);
+  background: transparent;
   gap: 6px;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .hats--forkeen .hat strong {
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen, body[data-i18n-page="case-studies/certta"] .hats--forkeen .hat,
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen .hat {
+  background: var(--surface-raised);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen .hat {
+  background: transparent;
+}
+
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen, body[data-i18n-page="case-studies/certta"] .hats--forkeen .hat strong,
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen .hat strong {
   font-size: 14px;
   letter-spacing: -0.01em;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .hats--forkeen .hat span {
+body[data-i18n-page="case-studies/forkeen"] .hats--forkeen, body[data-i18n-page="case-studies/certta"] .hats--forkeen .hat span,
+body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen .hat span {
   font-size: 13px;
   line-height: 1.5;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes .hats--forkeen {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes, body[data-i18n-page="case-studies/certta"] .forkeen-lanes .hats--forkeen {
   padding: 0;
 }
 
 @media (max-width: 900px) {
-  body[data-i18n-page="case-studies/forkeen"] .hats--forkeen:not(.hats--studio-lanes) {
+  body[data-i18n-page="case-studies/forkeen"] .hats--forkeen:not, body[data-i18n-page="case-studies/certta"] .hats--forkeen:not(.hats--studio-lanes),
+  body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen:not(.hats--studio-lanes) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 520px) {
-  body[data-i18n-page="case-studies/forkeen"] .hats--forkeen:not(.hats--studio-lanes) {
+  body[data-i18n-page="case-studies/forkeen"] .hats--forkeen:not, body[data-i18n-page="case-studies/certta"] .hats--forkeen:not(.hats--studio-lanes),
+  body[data-i18n-page="case-studies/pixelroads"] .hats--forkeen:not(.hats--studio-lanes) {
     grid-template-columns: 1fr;
   }
 }
@@ -2258,7 +2450,7 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-lanes .hats--forkeen {
   padding: 0 var(--page-gutter) var(--space-lg);
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors, body[data-i18n-page="case-studies/certta"] .forkeen-anchors {
   padding-left: 0;
   padding-right: 0;
 }
@@ -2506,20 +2698,21 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-anchors {
   padding-top: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight__media.full-width-section,
-body[data-i18n-page="case-studies/forkeen"] .combine-spotlight__media.full-width-section,
-body[data-i18n-page="case-studies/forkeen"] .zigloo-spotlight__media.full-width-section,
-body[data-i18n-page="case-studies/forkeen"] .oper-spotlight__media.full-width-section,
-body[data-i18n-page="case-studies/forkeen"] .aj-spotlight__media.full-width-section,
-body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight__media.full-width-section {
+body[data-i18n-page="case-studies/forkeen"] .vrib-spotlight__media.full-width-section, body[data-i18n-page="case-studies/certta"] .vrib-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .combine-spotlight__media.full-width-section, body[data-i18n-page="case-studies/certta"] .combine-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .zigloo-spotlight__media.full-width-section, body[data-i18n-page="case-studies/certta"] .zigloo-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .oper-spotlight__media.full-width-section, body[data-i18n-page="case-studies/certta"] .oper-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .aj-spotlight__media.full-width-section, body[data-i18n-page="case-studies/certta"] .aj-spotlight__media.full-width-section,
+body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight__media.full-width-section, body[data-i18n-page="case-studies/certta"] .closedbets-spotlight__media.full-width-section {
   padding-bottom: var(--space-sm);
 }
 
-body[data-i18n-page="case-studies/forkeen"] [class$="-spotlight__media"] .prototype-embed {
+body[data-i18n-page="case-studies/forkeen"] [class$="-spotlight__media"] .prototype-embed,
+body[data-i18n-page="case-studies/certta"] [class$="-spotlight__media"] .prototype-embed {
   margin-bottom: 0;
 }
 
-body[data-i18n-page="case-studies/forkeen"] .forkeen-bento.forkeen-bento--aj {
+body[data-i18n-page="case-studies/forkeen"] .forkeen-bento.forkeen-bento--aj, body[data-i18n-page="case-studies/certta"] .forkeen-bento.forkeen-bento--aj {
   width: var(--forkeen-rail);
   max-width: 100%;
   margin-inline: auto;
@@ -2618,8 +2811,8 @@ body[data-i18n-page="case-studies/forkeen"] .forkeen-bento.forkeen-bento--aj {
   }
 }
 
-body[data-i18n-page="case-studies/forkeen"] .oper-spotlight .loom-embed,
-body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight .loom-embed {
+body[data-i18n-page="case-studies/forkeen"] .oper-spotlight, body[data-i18n-page="case-studies/certta"] .oper-spotlight .loom-embed,
+body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight, body[data-i18n-page="case-studies/certta"] .closedbets-spotlight .loom-embed {
   width: var(--forkeen-rail);
   max-width: 100%;
   border: 1px solid var(--border);
@@ -2693,9 +2886,12 @@ body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight .loom-embed {
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
 }
 
-:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot > img,
-:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot > video,
-:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed > img {
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot, body[data-i18n-page="case-studies/certta"] .wide-shot > img,
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot, body[data-i18n-page="case-studies/certta"] .wide-shot > video,
+:root[data-theme="dark"] body[data-i18n-page="case-studies/forkeen"] .wide-shot--bleed, body[data-i18n-page="case-studies/certta"] .wide-shot--bleed > img,
+:root[data-theme="dark"] body[data-i18n-page="case-studies/pixelroads"] .wide-shot > img,
+:root[data-theme="dark"] body[data-i18n-page="case-studies/pixelroads"] .wide-shot > video,
+:root[data-theme="dark"] body[data-i18n-page="case-studies/pixelroads"] .wide-shot--bleed > img {
   box-shadow: none;
 }
 
@@ -2915,30 +3111,44 @@ body[data-i18n-page="case-studies/forkeen"] .closedbets-spotlight .loom-embed {
   .screenshot-layout--recording.screenshot-layout--recording-intrinsic .screenshot-layout__container--single video.screenshot-layout__tall-image {
     aspect-ratio: 400 / 870;
   }
+
+  body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording .screenshot-layout__container:not(.screenshot-layout__container--trio) video.screenshot-layout__tall-image {
+    aspect-ratio: auto;
+  }
+
+  body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording-compact .screenshot-layout__tall-image,
+  body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording-compact video.screenshot-layout__tall-image {
+    max-width: min(100%, var(--phone-shot-display-max));
+    margin-inline: auto;
+  }
 }
 
-/* PixelRoads: compact week timeline (4 bordered cards, square on small viewports). */
-body[data-i18n-page="case-studies/pixelroads"] .hats--timeline {
+/* Certta: compact phase timeline (4 bordered cards, square on small viewports). */
+body[data-i18n-page="case-studies/certta"] .hats--timeline {
   gap: var(--space-sm);
   max-width: min(1040px, 100%);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat {
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat {
   border: 1px solid var(--border);
   background: var(--surface-raised);
-  border-radius: 16px;
+  border-radius: var(--forkeen-card-radius, 14px);
   padding: var(--space-sm) var(--space-md);
   gap: 6px;
   min-height: 0;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat strong {
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat {
+  border-radius: 16px;
+}
+
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat strong {
   font-size: 13px;
   line-height: 1.35;
   letter-spacing: -0.01em;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat span {
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat span {
   font-size: 12px;
   line-height: 1.45;
   display: -webkit-box;
@@ -2948,39 +3158,39 @@ body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat span {
 }
 
 @media (max-width: 820px) {
-  body[data-i18n-page="case-studies/pixelroads"] .hats--timeline {
+body[data-i18n-page="case-studies/certta"] .hats--timeline {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     overflow-x: visible;
   }
 
-  body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat {
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat {
     aspect-ratio: 1;
     justify-content: flex-start;
     padding: var(--space-sm);
   }
 
-  body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat span {
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat span {
     -webkit-line-clamp: 5;
   }
 }
 
 @media (max-width: 380px) {
-  body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat strong {
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat strong {
     font-size: 12px;
   }
 
-  body[data-i18n-page="case-studies/pixelroads"] .hats--timeline .hat span {
+body[data-i18n-page="case-studies/certta"] .hats--timeline .hat span {
     font-size: 11px;
     -webkit-line-clamp: 4;
   }
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding {
+body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding, body[data-i18n-page="case-studies/certta"] .screenshot-row--onboarding {
   max-width: min(1040px, calc(100% - 2 * var(--page-gutter)));
   margin-inline: auto;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding .wide-shot {
+body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding, body[data-i18n-page="case-studies/certta"] .screenshot-row--onboarding .wide-shot {
   margin: 0;
 }
 
@@ -3205,62 +3415,68 @@ body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding .wide
 /* PixelRoads: roomier rhythm, wider copy blocks, bordered media cards. */
 body[data-i18n-page="case-studies/pixelroads"] {
   --pr-text-max: min(720px, calc(100% - 2 * var(--page-gutter)));
+  --pr-media-rail: var(--forkeen-rail);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-label {
+body[data-i18n-page="case-studies/certta"] {
+  --pr-text-max: min(720px, calc(100% - 2 * var(--page-gutter)));
+  --pr-media-rail: min(1120px, calc(100vw - 2 * var(--page-gutter)));
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .cs-label, body[data-i18n-page="case-studies/certta"] .cs-label {
   margin-top: clamp(64px, 9vw, 96px);
   margin-bottom: var(--space-md);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-label--sub {
+body[data-i18n-page="case-studies/pixelroads"] .cs-label--sub, body[data-i18n-page="case-studies/certta"] .cs-label--sub {
   margin-top: clamp(48px, 7vw, 72px);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-description {
+body[data-i18n-page="case-studies/pixelroads"] .cs-description, body[data-i18n-page="case-studies/certta"] .cs-description {
   max-width: var(--pr-text-max);
   padding: var(--space-md) var(--page-gutter) var(--space-lg);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-description p {
+body[data-i18n-page="case-studies/pixelroads"] .cs-description, body[data-i18n-page="case-studies/certta"] .cs-description p {
   font-size: clamp(17px, 2vw, 19px);
   line-height: 1.6;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-caption,
-body[data-i18n-page="case-studies/pixelroads"] .cs-caption--tight {
+body[data-i18n-page="case-studies/pixelroads"] .cs-caption, body[data-i18n-page="case-studies/certta"] .cs-caption,
+body[data-i18n-page="case-studies/pixelroads"] .cs-caption--tight, body[data-i18n-page="case-studies/certta"] .cs-caption--tight {
   max-width: var(--pr-text-max);
   font-size: 14px;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-caption--tight {
+body[data-i18n-page="case-studies/pixelroads"] .cs-caption--tight, body[data-i18n-page="case-studies/certta"] .cs-caption--tight {
   margin-top: 0;
   padding-top: var(--space-sm);
   margin-bottom: var(--space-xl);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .forkeen-slack-media__grid {
+body[data-i18n-page="case-studies/certta"] .forkeen-slack-media__grid {
   max-width: min(1120px, calc(100% - 2 * var(--page-gutter)));
   margin-inline: auto;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot {
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot, body[data-i18n-page="case-studies/certta"] .forkeen-coaching-shot {
   align-items: center;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot__frame--notion {
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot__frame--notion, body[data-i18n-page="case-studies/certta"] .forkeen-coaching-shot__frame--notion {
   aspect-ratio: auto;
   height: auto;
   background: var(--surface-raised);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot__frame--notion img {
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-coaching-shot__frame--notion, body[data-i18n-page="case-studies/certta"] .forkeen-coaching-shot__frame--notion img {
   width: 100%;
   height: auto;
   object-fit: contain;
   object-position: top center;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .forkeen-slack-media__figcap {
+body[data-i18n-page="case-studies/pixelroads"] .forkeen-slack-media__figcap, body[data-i18n-page="case-studies/certta"] .forkeen-slack-media__figcap {
   width: 100%;
   max-width: none;
   margin: var(--space-sm) 0 0;
@@ -3270,56 +3486,86 @@ body[data-i18n-page="case-studies/pixelroads"] .forkeen-slack-media__figcap {
   line-height: 1.55;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .full-width-section--compact {
+body[data-i18n-page="case-studies/certta"] .full-width-section--compact {
   padding-bottom: clamp(var(--space-xl), 5vw, var(--space-2xl));
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .full-width-section--tight {
+body[data-i18n-page="case-studies/certta"] .full-width-section--tight {
   padding-bottom: clamp(var(--space-xl), 5vw, var(--space-2xl));
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .decision {
-  max-width: var(--pr-text-max);
+body[data-i18n-page="case-studies/certta"] .decision {
+  width: var(--pr-media-rail);
+  max-width: 100%;
+  margin-inline: auto;
   margin-block: clamp(var(--space-xl), 5vw, var(--space-2xl));
-  padding: var(--space-xl);
+  box-sizing: border-box;
+  padding: clamp(32px, 4vw, var(--space-2xl)) clamp(28px, 4.5vw, 44px);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .signals {
+body[data-i18n-page="case-studies/certta"] .signals {
   max-width: var(--pr-text-max);
   margin-bottom: clamp(var(--space-xl), 5vw, var(--space-2xl));
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .hats--timeline {
+
+body[data-i18n-page="case-studies/certta"] .hats--timeline {
   margin-bottom: clamp(var(--space-xl), 5vw, var(--space-2xl));
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .hats:not(.hats--timeline) {
+body[data-i18n-page="case-studies/certta"] .hats:not(.hats--timeline) {
   margin-bottom: clamp(var(--space-xl), 5vw, var(--space-2xl));
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .prototype-embed {
+body[data-i18n-page="case-studies/certta"] .prototype-embed {
   margin-bottom: clamp(var(--space-xl), 5vw, var(--space-2xl));
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .audit-board {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin-top: var(--space-lg);
+  margin-bottom: clamp(var(--space-2xl), 6vw, 80px);
+  margin-inline: auto;
+}
+
+body[data-i18n-page="case-studies/certta"] .audit-board {
   margin-top: var(--space-lg);
   margin-bottom: clamp(var(--space-2xl), 6vw, 80px);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack .media-card + .media-card,
-body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack .cs-caption--tight + .media-card {
+body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack, body[data-i18n-page="case-studies/certta"] .cs-media-stack .media-card + .media-card,
+body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack, body[data-i18n-page="case-studies/certta"] .cs-media-stack .cs-caption--tight + .media-card {
   margin-top: var(--space-lg);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack {
+body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack, body[data-i18n-page="case-studies/certta"] .cs-media-stack {
   display: flex;
   flex-direction: column;
   gap: 0;
-  max-width: min(1120px, calc(100% - 2 * var(--page-gutter)));
+  width: var(--pr-media-rail);
+  max-width: 100%;
   margin-inline: auto;
+  box-sizing: border-box;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack .wide-shot,
+body[data-i18n-page="case-studies/certta"] .cs-media-stack .wide-shot,
+body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack .media-card,
+body[data-i18n-page="case-studies/certta"] .cs-media-stack .media-card {
+  width: 100%;
+  max-width: 100%;
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .media-card {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--forkeen-card-radius);
+  overflow: hidden;
+  background: var(--surface-raised);
+}
+
+body[data-i18n-page="case-studies/certta"] .media-card {
   margin: 0;
   border: 1px solid var(--border);
   border-radius: 16px;
@@ -3327,8 +3573,65 @@ body[data-i18n-page="case-studies/pixelroads"] .media-card {
   background: var(--surface-raised);
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .media-card img,
-body[data-i18n-page="case-studies/pixelroads"] .media-card video {
+body[data-i18n-page="case-studies/certta"] .cs-media-stack--motion {
+  width: var(--pr-media-rail);
+  max-width: 100%;
+}
+
+body[data-i18n-page="case-studies/certta"] .media-card--motion {
+  --certta-motion-bg: #07012f;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: none;
+  border-radius: clamp(22px, 3.5vw, 32px);
+  background: var(--certta-motion-bg);
+  box-shadow: none;
+  padding: clamp(52px, 10vw, 96px) clamp(44px, 8vw, 80px);
+}
+
+:root[data-theme="dark"] body[data-i18n-page="case-studies/certta"] .media-card--motion {
+  box-shadow: none;
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-motion-card__stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  width: 100%;
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-motion-card__frame {
+  width: min(100%, 564px);
+  margin: 0 auto;
+  border-radius: clamp(14px, 2.4vw, 22px);
+  overflow: hidden;
+  line-height: 0;
+  isolation: isolate;
+  background: var(--certta-motion-bg, #07012f);
+  box-shadow: none;
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-motion-card__video {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  display: block;
+  border: 0;
+  outline: none;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: cover;
+  object-position: center top;
+  background: transparent;
+  vertical-align: top;
+  transform: translateZ(0);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .media-card, body[data-i18n-page="case-studies/certta"] .media-card img,
+body[data-i18n-page="case-studies/pixelroads"] .media-card, body[data-i18n-page="case-studies/certta"] .media-card video {
   display: block;
   width: 100%;
   height: auto;
@@ -3337,7 +3640,13 @@ body[data-i18n-page="case-studies/pixelroads"] .media-card video {
   vertical-align: top;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .media-card--pair .media-card__grid {
+body[data-i18n-page="case-studies/certta"] .media-card--motion .certta-motion-card__video {
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+body[data-i18n-page="case-studies/certta"] .media-card--pair .media-card__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1px;
@@ -3346,7 +3655,7 @@ body[data-i18n-page="case-studies/pixelroads"] .media-card--pair .media-card__gr
   min-height: 0;
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .media-card__grid img {
+body[data-i18n-page="case-studies/certta"] .media-card__grid img {
   width: 100%;
   height: 100%;
   min-height: 0;
@@ -3356,24 +3665,277 @@ body[data-i18n-page="case-studies/pixelroads"] .media-card__grid img {
 }
 
 @media (max-width: 700px) {
-  body[data-i18n-page="case-studies/pixelroads"] .media-card--pair .media-card__grid {
+  body[data-i18n-page="case-studies/certta"] .media-card--pair .media-card__grid {
     grid-template-columns: 1fr;
     aspect-ratio: auto;
   }
 
-  body[data-i18n-page="case-studies/pixelroads"] .media-card--pair .media-card__grid img {
+  body[data-i18n-page="case-studies/certta"] .media-card--pair .media-card__grid img {
     aspect-ratio: 16 / 10;
     height: auto;
   }
 }
 
-body[data-i18n-page="case-studies/pixelroads"] .decision dd {
+body[data-i18n-page="case-studies/pixelroads"] .cs-media-stack .wide-shot + .wide-shot {
+  margin-top: var(--space-lg);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .decision, body[data-i18n-page="case-studies/certta"] .decision dd {
   font-size: clamp(16px, 1.9vw, 17px);
   line-height: 1.6;
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .screenshot-layout {
+  width: 100%;
+  max-width: var(--forkeen-rail);
+  margin-inline: auto;
+  padding-inline: 0;
+  box-sizing: border-box;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout {
   margin-block: clamp(var(--space-xl), 5vw, var(--space-2xl));
+  width: 100%;
+  max-width: var(--pr-media-rail);
+  margin-inline: auto;
+  padding-inline: 0;
+  box-sizing: border-box;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .screenshot-layout__container,
+body[data-i18n-page="case-studies/certta"] .screenshot-layout__container {
+  width: 100%;
+  max-width: 100%;
+  padding-inline: 0;
+}
+
+/* Certta: consistent rounded media (stack + phone layouts) */
+body[data-i18n-page="case-studies/certta"] {
+  --certta-media-radius: 16px;
+}
+
+/* Certta composited phone WebPs (528×1146 exports). */
+body[data-i18n-page="case-studies/certta"] .screenshot-layout {
+  --phone-shot-radius: 46px;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording {
+  --phone-shot-w: 580;
+  --phone-shot-h: 1210;
+  --phone-shot-radius: 50px;
+}
+
+/* Intro hero pair: ~20% smaller than standard phone recordings. */
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording-compact {
+  --phone-shot-display-max: 422px;
+  --shot-layout-max-duo: 864px;
+  --phone-shot-radius: 40px;
+}
+
+body[data-i18n-page="case-studies/certta"] .media-card img,
+body[data-i18n-page="case-studies/certta"] .media-card video,
+body[data-i18n-page="case-studies/certta"] .wide-shot > img,
+body[data-i18n-page="case-studies/certta"] .wide-shot > video {
+  border-radius: var(--certta-media-radius);
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout__tall-image,
+body[data-i18n-page="case-studies/certta"] .screenshot-layout__tall-tile video.screenshot-layout__tall-image {
+  border-radius: var(--phone-shot-radius);
+  box-shadow: var(--phone-shot-shadow);
+}
+
+/* Certta recordings: radius on the video (GoTherapy), not the full-width column tile. */
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording .screenshot-layout__tall-tile {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording .screenshot-layout__container:not(.screenshot-layout__container--trio) video.screenshot-layout__tall-image {
+  aspect-ratio: auto;
+  width: min(100%, var(--phone-shot-display-max));
+  max-width: var(--phone-shot-display-max);
+  height: auto;
+  object-fit: contain;
+  object-position: top center;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--recording video.screenshot-layout__tall-image {
+  border-radius: var(--phone-shot-radius);
+  box-shadow: var(--phone-shot-shadow);
+  display: block;
+  width: min(100%, var(--phone-shot-display-max));
+  max-width: var(--phone-shot-display-max);
+  height: auto;
+  vertical-align: top;
+}
+
+/* Certta: Hubby chat panels (native 543px frames, variable height) */
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--hubby-chat {
+  --phone-shot-display-max: 308px;
+  --phone-shot-radius: 22px;
+  margin-bottom: 0;
+}
+
+body[data-i18n-page="case-studies/certta"] .cs-hubby-evidence > .screenshot-layout--hubby-chat:first-child {
+  margin-top: 0;
+}
+
+body[data-i18n-page="case-studies/certta"] .cs-hubby-evidence .screenshot-layout--hubby-chat + .screenshot-layout--hubby-chat {
+  margin-top: var(--space-lg);
+}
+
+body[data-i18n-page="case-studies/certta"] .cs-hubby-evidence .wide-shot {
+  margin-top: var(--space-xl);
+}
+
+/* Certta: desktop exception templates (masonry bento) */
+body[data-i18n-page="case-studies/certta"] .cs-states-desktop-stack {
+  padding-top: 0;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout.decision-evidence + .cs-states-desktop-stack {
+  margin-top: calc(-1 * var(--space-md));
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-states-bento.forkeen-bento {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-states-bento .forkeen-bento__grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-states-bento .forkeen-bento__col {
+  gap: clamp(14px, 2vw, 22px);
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-states-bento .forkeen-bento__tile {
+  border-radius: var(--certta-media-radius);
+  background: #fff;
+  box-shadow:
+    0 18px 40px rgba(10, 12, 32, 0.08),
+    0 4px 12px rgba(10, 12, 32, 0.04);
+}
+
+:root[data-theme="dark"] body[data-i18n-page="case-studies/certta"] .certta-states-bento .forkeen-bento__tile {
+  background: var(--surface);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-states-bento .forkeen-bento__tile img {
+  border-radius: inherit;
+}
+
+@media (min-width: 861px) {
+  body[data-i18n-page="case-studies/certta"] .certta-states-bento .forkeen-bento__grid {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 0.92fr) minmax(0, 1.16fr);
+  }
+}
+
+body[data-i18n-page="case-studies/certta"] .certta-states-bento .cs-caption {
+  margin-top: var(--space-xl);
+  text-align: center;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--hubby-chat .screenshot-layout__container--trio {
+  align-items: start;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--hubby-chat .screenshot-layout__tall-tile {
+  align-items: flex-start;
+}
+
+body[data-i18n-page="case-studies/certta"] .screenshot-layout--hubby-chat .screenshot-layout__tall-image {
+  aspect-ratio: auto;
+  width: 100%;
+  max-width: var(--phone-shot-display-max);
+  height: auto;
+  object-fit: contain;
+  object-position: top center;
+}
+
+@media (max-width: 768px) {
+  body[data-i18n-page="case-studies/certta"] .screenshot-layout--hubby-chat {
+    --phone-shot-display-max: min(100%, 360px);
+  }
+
+  body[data-i18n-page="case-studies/certta"] .screenshot-layout--hubby-chat .screenshot-layout__tall-image {
+    max-width: none;
+    margin-inline: auto;
+  }
+}
+
+/* Certta: desktop UI captures (native aspect, no stretch) */
+body[data-i18n-page="case-studies/certta"] .wide-shot--desktop > img,
+body[data-i18n-page="case-studies/certta"] .wide-shot--desktop > video {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: top center;
+}
+
+/* Certta: brand / photo stills */
+body[data-i18n-page="case-studies/certta"] .wide-shot--photo > img {
+  width: 100%;
+  height: auto;
+  max-height: min(72vh, 720px);
+  object-fit: contain;
+  object-position: center center;
+  background: var(--surface-raised);
+}
+
+body[data-i18n-page="case-studies/certta"] .wide-shot--brand-photo {
+  width: 100%;
+  max-width: min(1120px, calc(100vw - 2 * var(--page-gutter)));
+  margin-inline: auto;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.05),
+    0 12px 40px rgba(0, 0, 0, 0.08);
+  background: var(--surface-raised);
+}
+
+body[data-i18n-page="case-studies/certta"] .wide-shot--brand-photo > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(76vh, 780px);
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 0;
+}
+
+:root[data-theme="dark"] body[data-i18n-page="case-studies/certta"] .wide-shot--brand-photo {
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.35),
+    0 16px 48px rgba(0, 0, 0, 0.45);
+}
+
+body[data-i18n-page="case-studies/certta"] .cs-brand-gallery {
+  margin-block: clamp(var(--space-xl), 4vw, var(--space-2xl));
+  padding-bottom: clamp(32px, 5vw, 56px);
+}
+
+body[data-i18n-page="case-studies/certta"] .cs-brand-reflect.cs-label {
+  margin-top: clamp(var(--space-2xl), 6vw, var(--space-3xl));
+  margin-bottom: var(--space-md);
+}
+
+body[data-i18n-page="case-studies/certta"] .cs-brand-reflect.cs-description {
+  margin-bottom: clamp(var(--space-2xl), 6vw, var(--space-3xl));
 }
 
 /* ---------- Case study TOC (panel list styles; shell = shared nav FAB) ---------- */

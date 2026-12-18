@@ -8,6 +8,8 @@
     'forkeen',
     'pixelroads',
     'certta',
+    'finbold',
+    'aurelia',
   ]);
 
   const DRAFT_CASE_SLUGS = new Set([
@@ -17,15 +19,15 @@
     'zigloo',
     'combine',
     'technaujienos',
-    'finbold',
-    'aurelia',
   ]);
 
   const NEXT_CASE = {
     gotherapy: { href: '/case-studies/forkeen', title: 'Forkeen' },
     forkeen: { href: '/case-studies/pixelroads', title: 'PixelRoads' },
     pixelroads: { href: '/case-studies/certta', title: 'Certta Pro' },
-    certta: { href: '/case-studies/gotherapy', title: 'GoTherapy' },
+    certta: { href: '/case-studies/finbold', title: 'Finbold' },
+    finbold: { href: '/case-studies/aurelia', title: 'Aurelia' },
+    aurelia: { href: '/case-studies/gotherapy', title: 'GoTherapy' },
   };
 
   function slugFromCaseHref(href) {

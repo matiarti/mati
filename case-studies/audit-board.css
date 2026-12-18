@@ -14,7 +14,7 @@
 }
 
 @media (max-width: 1180px) {
-  .audit-board {
+  body:not([data-i18n-page="case-studies/pixelroads"]) .audit-board {
     margin-left: var(--page-gutter, 16px);
     margin-right: var(--page-gutter, 16px);
   }

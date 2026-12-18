@@ -106,3 +106,21 @@ document.querySelectorAll('[data-browser-embed-scroll]').forEach((viewport) => {
     new ResizeObserver(applyInitialScroll).observe(img);
   }
 });
+
+const syncDiagramIframes = () => {
+  const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+  document.querySelectorAll('iframe[data-diagram-light][data-diagram-dark]').forEach((frame) => {
+    const src = dark ? frame.getAttribute('data-diagram-dark') : frame.getAttribute('data-diagram-light');
+    if (!src) return;
+    const next = new URL(src, window.location.href).href;
+    if (frame.src !== next) frame.src = src;
+  });
+};
+
+syncDiagramIframes();
+if (typeof MutationObserver !== 'undefined') {
+  new MutationObserver(syncDiagramIframes).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['data-theme'],
+  });
+}

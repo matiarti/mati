@@ -43,7 +43,7 @@
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
 <link href="https://api.fontshare.com/v2/css?f[]=archivo@400,500,600,700,400i&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=20261216-case-card-logo" />
+<link rel="stylesheet" href="styles.css?v=20261218-pixelroads-phone-simple" />
   <link rel="preload" as="image" href="assets/mati-640.webp" type="image/webp" fetchpriority="high" />
 </head>
 <body class="antialiased" data-i18n-page="home">
@@ -65,6 +65,8 @@
             <a class="dropdown-item" href="/case-studies/forkeen"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Forkeen-1.svg" alt="" width="20" height="20" />Forkeen</a>
             <a class="dropdown-item" href="/case-studies/pixelroads"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/PixelRoads-2.svg" alt="" width="20" height="20" />PixelRoads</a>
             <a class="dropdown-item" href="/case-studies/certta"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Certta.svg" alt="" width="20" height="20" />Certta Pro</a>
+            <a class="dropdown-item" href="/case-studies/finbold"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Finbold.svg" alt="" width="20" height="20" />Finbold</a>
+            <a class="dropdown-item" href="/case-studies/aurelia"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/png/Aurelia.png" alt="" width="20" height="20" />Aurelia</a>
             <a class="dropdown-item" href="/case-studies/console"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Console.svg" alt="" width="20" height="20" />Console</a>
             <a class="dropdown-item" href="/case-studies/origin"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Origin.svg" alt="" width="20" height="20" />Origin</a>
             <a class="dropdown-item" href="/case-studies/zigloo"><img class="dropdown-icon dropdown-icon--logo" src="assets/logos/Zigloo.svg" alt="" width="20" height="20" />Zigloo</a>
@@ -148,16 +150,34 @@
 
         <article class="case-card reveal">
           <a class="case-card__link" href="/case-studies/gotherapy">
-            <div class="case-card__media">
-              <img
-                src="assets/gotherapy/home-lg.webp"
-                alt="GoTherapy mobile app daily report with brand visuals"
-                width="1440"
-                height="900"
-                loading="lazy"
-                decoding="async"
-                data-i18n-attr="alt:home.cards.gotherapy.imageAlt"
-              />
+            <div class="case-card__media case-card__media--gotherapy">
+              <div
+                class="gotherapy-cover"
+                role="img"
+                aria-label="GoTherapy mobile app daily report with brand visuals"
+                data-i18n-attr="aria-label:home.cards.gotherapy.imageAlt"
+              >
+                <div class="gotherapy-cover__orb" aria-hidden="true">
+                  <img
+                    src="assets/gotherapy/home-cover-circle.png"
+                    alt=""
+                    width="655"
+                    height="655"
+                    decoding="async"
+                  />
+                </div>
+                <div class="gotherapy-cover__phone" aria-hidden="true">
+                  <div class="gotherapy-cover__phone-backdrop"></div>
+                  <img
+                    class="gotherapy-cover__phone-ui"
+                    src="assets/gotherapy/home-cover-phone.png"
+                    alt=""
+                    width="489"
+                    height="1024"
+                    decoding="async"
+                  />
+                </div>
+              </div>
             </div>
             <div class="case-card__body">
               <div class="case-card__tags-row">
@@ -180,7 +200,7 @@
           <a class="case-card__link" href="/case-studies/forkeen">
             <div class="case-card__media">
               <img
-                src="assets/forkeen/home-lg.webp"
+                src="assets/forkeen/home-lg.webp?v=20261218b"
                 alt="Speaking on a panel at a product design conference"
                 width="1440"
                 height="900"
@@ -207,17 +227,67 @@
         </article>
 
         <article class="case-card reveal">
-          <a class="case-card__link" href="/case-studies/pixelroads">
+          <a class="case-card__link" href="/case-studies/certta">
             <div class="case-card__media">
               <img
-                src="assets/pixelroads/campanhas-single.webp"
-                alt=""
-                width="1430"
-                height="806"
+                src="assets/certta/brand-tote.webp"
+                alt="Person carrying a cream tote bag printed with the Certta Pro logo"
+                width="900"
+                height="599"
                 loading="lazy"
                 decoding="async"
-                data-i18n-attr="alt:home.cards.pixelroads.imageAlt"
+                data-i18n-attr="alt:home.cards.certta.imageAlt"
               />
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__tags-row">
+                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/Certta.svg" alt="" width="32" height="32" decoding="async" /></span>
+                <ul class="case-card__tags" aria-label="Scope" data-i18n-attr="aria-label:home.cards.tagsAria">
+                  <li class="case-card__tag" data-i18n="home.cards.certta.tag0">Audit</li>
+                  <li class="case-card__tag" data-i18n="home.cards.certta.tag1">Visual redesign</li>
+                  <li class="case-card__tag" data-i18n="home.cards.certta.tag2">Design system</li>
+                </ul>
+              </div>
+              <div class="case-card__foot">
+                <h3 class="case-card__title" data-i18n="home.cards.certta.title">New visual layer for an identity platform, on its design system.</h3>
+                <span class="case-card__cta"><span data-i18n="home.cards.certta.cta">View Certta Pro</span> →</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="case-card reveal">
+          <a class="case-card__link" href="/case-studies/pixelroads">
+            <div class="case-card__media case-card__media--pixelroads">
+              <div class="pixelroads-cover" aria-hidden="true">
+                <div class="pixelroads-cover__glow-wrap">
+                  <img
+                    class="pixelroads-cover__glow"
+                    src="assets/pixelroads/home-cover-glow.svg"
+                    alt=""
+                    width="1183"
+                    height="1161"
+                    decoding="async"
+                  />
+                </div>
+                <div class="pixelroads-cover__phone">
+                  <video
+                    class="pixelroads-cover__video nft-card-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="assets/pixelroads/home-cover-filtering-poster.webp"
+                    width="584"
+                    height="1206"
+                    aria-label="PixelRoads mobile dashboard with campaign filters"
+                    data-i18n-attr="aria-label:home.cards.pixelroads.imageAlt"
+                  >
+                    <source src="assets/pixelroads/home-cover-filtering.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
             </div>
             <div class="case-card__body">
               <div class="case-card__tags-row">
@@ -238,30 +308,60 @@
         </article>
 
         <article class="case-card reveal">
-          <a class="case-card__link" href="/case-studies/certta">
+          <a class="case-card__link" href="/case-studies/finbold">
             <div class="case-card__media">
               <img
-                src="assets/certta/home-lg.webp"
-                alt=""
+                src="assets/finbold/home-lg.webp"
+                alt="Finbold product home"
                 width="1440"
-                height="900"
+                height="1000"
                 loading="lazy"
                 decoding="async"
-                data-i18n-attr="alt:home.cards.certta.imageAlt"
+                data-i18n-attr="alt:home.cards.finbold.imageAlt"
               />
             </div>
             <div class="case-card__body">
               <div class="case-card__tags-row">
-                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/Certta.svg" alt="" width="32" height="32" decoding="async" /></span>
+                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/Finbold.svg" alt="" width="32" height="32" decoding="async" /></span>
                 <ul class="case-card__tags" aria-label="Scope" data-i18n-attr="aria-label:home.cards.tagsAria">
-                  <li class="case-card__tag" data-i18n="home.cards.certta.tag0">Audit</li>
-                  <li class="case-card__tag" data-i18n="home.cards.certta.tag1">Visual redesign</li>
-                  <li class="case-card__tag" data-i18n="home.cards.certta.tag2">Design system</li>
+                  <li class="case-card__tag" data-i18n="home.cards.finbold.tag0">Brand</li>
+                  <li class="case-card__tag" data-i18n="home.cards.finbold.tag1">Website</li>
+                  <li class="case-card__tag" data-i18n="home.cards.finbold.tag2">Web app</li>
                 </ul>
               </div>
               <div class="case-card__foot">
-                <h3 class="case-card__title" data-i18n="home.cards.certta.title">New visual layer for an identity platform, on its design system.</h3>
-                <span class="case-card__cta"><span data-i18n="home.cards.certta.cta">View Certta Pro</span> →</span>
+                <h3 class="case-card__title" data-i18n="home.cards.finbold.title">Brand and product for a finance news platform, across six years.</h3>
+                <span class="case-card__cta"><span data-i18n="home.cards.finbold.cta">View Finbold</span> →</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <article class="case-card reveal">
+          <a class="case-card__link" href="/case-studies/aurelia">
+            <div class="case-card__media">
+              <img
+                src="assets/aurelia/social.jpg"
+                alt="Aurelia luxury concierge desk prototype"
+                width="1024"
+                height="576"
+                loading="lazy"
+                decoding="async"
+                data-i18n-attr="alt:home.cards.aurelia.imageAlt"
+              />
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__tags-row">
+                <span class="case-card__logo-wrap" aria-hidden="true"><img class="case-card__logo" src="assets/logos/png/Aurelia.png" alt="" width="32" height="32" decoding="async" /></span>
+                <ul class="case-card__tags" aria-label="Scope" data-i18n-attr="aria-label:home.cards.tagsAria">
+                  <li class="case-card__tag" data-i18n="home.cards.aurelia.tag0">Product design</li>
+                  <li class="case-card__tag" data-i18n="home.cards.aurelia.tag1">Prototype</li>
+                  <li class="case-card__tag" data-i18n="home.cards.aurelia.tag2">Human–AI</li>
+                </ul>
+              </div>
+              <div class="case-card__foot">
+                <h3 class="case-card__title" data-i18n="home.cards.aurelia.title">One-off challenge from a Brazilian unicorn: AI concierge desk for luxury hotels.</h3>
+                <span class="case-card__cta"><span data-i18n="home.cards.aurelia.cta">View Aurelia</span> →</span>
               </div>
             </div>
           </a>
