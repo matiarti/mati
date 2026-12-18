@@ -188,6 +188,10 @@
   margin-top: var(--space-lg);
 }
 
+.cs-description--prose:has(+ .gotherapy-metrics) p {
+  text-wrap: balance;
+}
+
 .cs-description + .cs-description {
   padding-top: 0;
 }
@@ -1836,13 +1840,14 @@ body[data-i18n-page="case-studies/certta"] .gotherapy-metrics__value,
 body[data-i18n-page="case-studies/pixelroads"] .gotherapy-metrics__value,
 body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__value {
   margin: 0;
-  font-size: clamp(34px, 5vw, 52px);
+  font-size: clamp(26px, 3.8vw, 44px);
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.05;
   color: var(--fg);
   font-variant-numeric: tabular-nums;
   text-align: center;
+  max-width: 100%;
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .impact-metric,
@@ -1852,10 +1857,27 @@ body[data-i18n-page="case-studies/certta"] .impact-metric,
 body[data-i18n-page="case-studies/pixelroads"] .impact-metric,
 body[data-i18n-page="case-studies/forkeen"] .impact-metric {
   display: inline-flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: baseline;
   justify-content: center;
-  gap: 0.14em 0.22em;
+  gap: 0.12em 0.18em;
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .impact-metric__from,
+body[data-i18n-page="case-studies/aurelia"] .impact-metric__from,
+body[data-i18n-page="case-studies/finbold"] .impact-metric__from,
+body[data-i18n-page="case-studies/certta"] .impact-metric__from,
+body[data-i18n-page="case-studies/pixelroads"] .impact-metric__from,
+body[data-i18n-page="case-studies/forkeen"] .impact-metric__from,
+body[data-i18n-page="case-studies/gotherapy"] .impact-metric__to,
+body[data-i18n-page="case-studies/aurelia"] .impact-metric__to,
+body[data-i18n-page="case-studies/finbold"] .impact-metric__to,
+body[data-i18n-page="case-studies/certta"] .impact-metric__to,
+body[data-i18n-page="case-studies/pixelroads"] .impact-metric__to,
+body[data-i18n-page="case-studies/forkeen"] .impact-metric__to {
+  white-space: nowrap;
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .impact-metric__from,
@@ -1898,11 +1920,22 @@ body[data-i18n-page="case-studies/pixelroads"] .gotherapy-metrics__context,
 body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__context {
   margin: 0;
   margin-top: auto;
-  font-size: 13px;
-  line-height: 1.45;
-  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: color-mix(in srgb, var(--fg) 72%, var(--muted));
   text-wrap: pretty;
-  text-align: center;
+  text-align: start;
+}
+
+body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__card > .gotherapy-metrics__context:last-child,
+body[data-i18n-page="case-studies/aurelia"] .gotherapy-metrics__card > .gotherapy-metrics__context:last-child,
+body[data-i18n-page="case-studies/finbold"] .gotherapy-metrics__card > .gotherapy-metrics__context:last-child,
+body[data-i18n-page="case-studies/certta"] .gotherapy-metrics__card > .gotherapy-metrics__context:last-child,
+body[data-i18n-page="case-studies/pixelroads"] .gotherapy-metrics__card > .gotherapy-metrics__context:last-child,
+body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__card > .gotherapy-metrics__context:last-child {
+  font-weight: 400;
+  color: var(--muted);
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__detail,
@@ -1911,12 +1944,12 @@ body[data-i18n-page="case-studies/finbold"] .gotherapy-metrics__detail,
 body[data-i18n-page="case-studies/certta"] .gotherapy-metrics__detail,
 body[data-i18n-page="case-studies/pixelroads"] .gotherapy-metrics__detail,
 body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__detail {
-  margin: 0;
-  font-size: var(--cs-text-small);
+  margin: 4px 0 0;
+  font-size: 12px;
   line-height: 1.45;
   color: var(--muted);
   text-wrap: pretty;
-  text-align: center;
+  text-align: start;
 }
 
 body[data-i18n-page="case-studies/gotherapy"] .gotherapy-metrics__economics,
@@ -1930,7 +1963,7 @@ body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__economics {
   line-height: 1.55;
   color: var(--muted);
   text-align: center;
-  text-wrap: pretty;
+  text-wrap: balance;
   max-width: 36rem;
   margin-inline: auto;
 }
@@ -1946,7 +1979,7 @@ body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__note {
   line-height: 1.5;
   color: var(--muted);
   text-align: center;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 body[data-i18n-page="case-studies/finbold"] .gotherapy-metrics__card--highlight,
@@ -1960,7 +1993,7 @@ body[data-i18n-page="case-studies/finbold"] .gotherapy-metrics__card--highlight 
 body[data-i18n-page="case-studies/certta"] .gotherapy-metrics__card--highlight .gotherapy-metrics__value,
 body[data-i18n-page="case-studies/pixelroads"] .gotherapy-metrics__card--highlight .gotherapy-metrics__value,
 body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__card--highlight .gotherapy-metrics__value {
-  font-size: clamp(36px, 5.2vw, 54px);
+  font-size: clamp(28px, 4vw, 46px);
 }
 
 body[data-i18n-page="case-studies/forkeen"] .gotherapy-metrics__card--highlight {

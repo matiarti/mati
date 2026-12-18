@@ -163,6 +163,10 @@ body.antialiased {
   text-wrap: pretty;
 }
 
+.text-balance {
+  text-wrap: balance;
+}
+
 a { color: inherit; text-decoration: none; }
 
 .hero-grid,
@@ -1052,6 +1056,10 @@ body.is-cs-toc-open [data-cs-toc-toggle] .nav-menu-toggle__icon--close {
   object-position: center top;
 }
 
+.case-card__media--forkeen img {
+  object-position: 50% 38%;
+}
+
 /* PixelRoads home card: Figma cover (dark field, noisy gold glow, bordered phone). */
 .case-card__media--pixelroads {
   position: relative;
@@ -1280,79 +1288,75 @@ body.is-cs-toc-open [data-cs-toc-toggle] .nav-menu-toggle__icon--close {
   padding: 6px 10px;
 }
 
-@media (max-width: 959px) and (min-width: 721px) {
-  .case-card__media--finbold .finbold-search-showcase.finbold-search-bento--showcase .finbold-search-bento__layout {
-    grid-template-columns: minmax(0, 0.92fr) minmax(0, 0.88fr) minmax(0, 1.28fr);
-    max-width: none;
-    margin-inline: 0;
-  }
-
-  .case-card__media--finbold .fsm--summary .fsm__split {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  }
-}
-
-/* Home Finbold cover: one panel on narrow viewports so the mock stays legible */
-@media (max-width: 720px) {
+/* Home Finbold cover: one centered panel through tablet so mocks stay legible */
+@media (max-width: 959px) {
   .case-card__media--finbold {
     aspect-ratio: 4 / 3;
   }
 
   .case-card__media--finbold .finbold-home-cover {
-    padding: clamp(12px, 4vw, 18px);
+    padding: clamp(18px, 6vw, 32px);
+  }
+
+  .case-card__media--finbold .finbold-search-bento__content {
+    justify-content: center;
   }
 
   .case-card__media--finbold .finbold-search-stage--topics,
+  .case-card__media--finbold .finbold-search-stage--summary {
+    display: none !important;
+  }
+
   .case-card__media--finbold .finbold-search-stage--ask {
-    display: none;
+    display: block;
+    width: 100%;
+    max-width: min(300px, calc(100% - 8px));
+    margin-inline: auto;
+    align-self: center;
   }
 
   .case-card__media--finbold .finbold-search-showcase.finbold-search-bento--showcase .finbold-search-bento__layout {
     display: flex;
     justify-content: center;
-    align-items: stretch;
-    grid-template-columns: unset;
-    max-width: none;
+    align-items: center;
+    grid-template-columns: unset !important;
+    max-width: none !important;
     margin-inline: 0;
     gap: 0;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
   }
 
-  .case-card__media--finbold .finbold-search-stage--summary {
-    width: 100%;
-    max-width: min(360px, 100%);
-    margin-inline: auto;
+  .case-card__media--finbold .finbold-search-stage--ask .finbold-search-stage__shell--panel,
+  .case-card__media--finbold .finbold-search-stage--ask .fsm--ask {
+    height: auto;
+    max-height: 100%;
   }
 
   .case-card__media--finbold .fsm {
-    font-size: clamp(11px, 3.1vw, 13px);
+    font-size: clamp(11px, 3vw, 13px);
   }
 
-  .case-card__media--finbold .fsm--summary .fsm__split {
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  .case-card__media--finbold .fsm__body--center {
+    padding: clamp(14px, 4vw, 22px) clamp(12px, 3vw, 16px) clamp(10px, 2.5vw, 14px);
   }
 
-  .case-card__media--finbold .fsm__copy {
-    -webkit-line-clamp: 4;
+  .case-card__media--finbold .fsm__orb {
+    width: clamp(52px, 14vw, 64px);
+    height: clamp(52px, 14vw, 64px);
   }
 
-  .case-card__media--finbold .fsm__news li:nth-child(n + 4) {
-    display: none;
+  .case-card__media--finbold .fsm__hero-title {
+    font-size: clamp(1.05rem, 4.2vw, 1.2rem);
+  }
+
+  .case-card__media--finbold .fsm__hero-sub {
+    font-size: clamp(10px, 2.8vw, 12px);
   }
 
   .case-card__media--finbold .fsm__foot {
-    display: none;
-  }
-}
-
-@media (max-width: 400px) {
-  .case-card__media--finbold .fsm--summary .fsm__split {
-    grid-template-columns: 1fr;
-  }
-
-  .case-card__media--finbold .fsm__col--news {
-    border-right: 0;
-    border-top: 1px solid var(--fsm-line, rgba(255, 255, 255, 0.09));
-    padding-top: 12px;
+    padding: 8px 12px;
   }
 }
 

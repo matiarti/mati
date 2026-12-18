@@ -58,7 +58,7 @@
 }
 
 @media (max-width: 959px) {
-  .finbold-search-showcase.finbold-search-bento--showcase .finbold-search-bento__layout {
+  .finbold-search-showcase.finbold-search-bento--showcase:not(.finbold-home-cover) .finbold-search-bento__layout {
     grid-template-columns: 1fr;
     max-width: 420px;
     margin-inline: auto;
