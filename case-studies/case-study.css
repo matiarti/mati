@@ -2169,6 +2169,181 @@ body[data-i18n-page="case-studies/pixelroads"] .diagram-embed--scroll .diagram-e
   background: var(--surface-raised);
 }
 
+/* PixelRoads improvement map (pan/zoom canvas from audit PDF) */
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map {
+  width: var(--forkeen-rail);
+  max-width: 100%;
+  margin: var(--space-xl) auto var(--space-2xl);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map:focus {
+  outline: none;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map:focus-visible {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--fg) 22%, transparent);
+  border-radius: var(--forkeen-card-radius);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__hint {
+  margin: 0 0 var(--space-sm);
+  font-size: 13px;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-bottom: var(--space-md);
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--muted) 10%, transparent);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__zoom {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__btn {
+  min-width: 36px;
+  padding: 6px 10px;
+  border: 0;
+  border-right: 1px solid var(--border);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__btn:last-child {
+  border-right: 0;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__btn:hover {
+  background: color-mix(in srgb, var(--fg) 6%, transparent);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__btn:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--fg) 40%, transparent);
+  outline-offset: -2px;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__lanes {
+  display: inline-flex;
+  gap: 6px;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__lane {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  color: inherit;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__lane[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--fg) 88%, transparent);
+  color: var(--surface);
+  border-color: transparent;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  font-size: 13px;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__jump-label {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__select {
+  max-width: min(280px, 52vw);
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__frame {
+  border: 1px solid var(--border);
+  border-radius: var(--forkeen-card-radius);
+  overflow: hidden;
+  background: #0f1115;
+}
+
+:root[data-theme="light"] body[data-i18n-page="case-studies/pixelroads"] .improvement-map__frame {
+  background: #eef1f6;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__viewport {
+  position: relative;
+  height: min(78vh, 720px);
+  min-height: 360px;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__stage.is-dragging,
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__viewport:has(.improvement-map__stage.is-dragging) {
+  cursor: grabbing;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map__stage img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .improvement-map .cs-caption {
+  margin-top: var(--space-md);
+}
+
+@media (max-width: 640px) {
+  body[data-i18n-page="case-studies/pixelroads"] .improvement-map__jump {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  body[data-i18n-page="case-studies/pixelroads"] .improvement-map__select {
+    flex: 1;
+    max-width: none;
+  }
+}
+
 body[data-i18n-page="case-studies/gotherapy"] .wide-shot--legacy-directory {
   max-width: 1024px;
   background: #fff;
@@ -4314,6 +4489,38 @@ body[data-i18n-page="case-studies/pixelroads"] .audit-board {
   max-width: 100%;
   margin-top: var(--space-lg);
   margin-bottom: clamp(var(--space-2xl), 6vw, 80px);
+  margin-inline: auto;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .cs-label + .cs-description {
+  margin-inline: auto;
+  text-align: center;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .audit-board--chapter .ab-section-title,
+body[data-i18n-page="case-studies/pixelroads"] .audit-board--chapter .ab-table-wrap {
+  max-width: min(720px, 100%);
+  margin-inline: auto;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .audit-board--chapter .ab-grid--2:has(> .ab-card:only-child),
+body[data-i18n-page="case-studies/pixelroads"] .audit-board--chapter .ab-grid--2:has(> .ab-card--wide:only-child) {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .audit-board--chapter .ab-grid--2 > .ab-card:only-child {
+  width: 100%;
+  max-width: min(640px, 100%);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .audit-board--chapter .ab-grid--2 > .ab-card--wide:only-child {
+  width: 100%;
+  max-width: min(720px, 100%);
+}
+
+body[data-i18n-page="case-studies/pixelroads"] .audit-board--chapter > .ab-grid--2:first-of-type:not(:has(> .ab-card:only-child)) {
+  max-width: min(920px, 100%);
   margin-inline: auto;
 }
 

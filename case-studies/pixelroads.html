@@ -283,25 +283,53 @@
   </div>
 
   <div class="full-width-section full-width-section--tight">
-    <section class="diagram-embed diagram-embed--scroll" aria-labelledby="proposed-journeys-diagram-label">
-      <p id="proposed-journeys-diagram-label" class="sr-only" data-i18n="content.proposedJourney.sectionAria">Proposed journeys flowchart</p>
-      <div class="diagram-embed__frame reveal">
-        <iframe
-          class="diagram-embed__iframe"
-          src="../assets/pixelroads/proposed-journeys-light.svg"
-          data-diagram-light="../assets/pixelroads/proposed-journeys-light.svg"
-          data-diagram-dark="../assets/pixelroads/proposed-journeys-dark.svg"
-          title="PixelRoads proposed journeys flowchart"
-          data-i18n-attr="title:content.media.proposedJourney.iframeTitle"
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-        ></iframe>
+    <section
+      class="improvement-map reveal"
+      data-improvement-map
+      data-improvement-map-anchors="../assets/pixelroads/improvement-map-anchors.json"
+      tabindex="0"
+      aria-labelledby="improvement-map-label"
+      data-i18n-attr="aria-label:content.improvementMap.shellAria"
+      aria-label="Navigable improvement map"
+    >
+      <p id="improvement-map-label" class="sr-only" data-i18n="content.improvementMap.sectionAria">Proposed journeys improvement map</p>
+      <p class="improvement-map__hint" data-i18n="content.improvementMap.hint">Drag to pan · scroll or pinch to zoom · jump by lane or improvement</p>
+      <div class="improvement-map__toolbar" role="toolbar" data-i18n-attr="aria-label:content.improvementMap.toolbarAria" aria-label="Map controls">
+        <div class="improvement-map__zoom" role="group" data-i18n-attr="aria-label:content.improvementMap.zoomAria" aria-label="Zoom">
+          <button type="button" class="improvement-map__btn" data-improvement-map-zoom="out" data-i18n-attr="aria-label:content.improvementMap.zoomOut" aria-label="Zoom out">−</button>
+          <button type="button" class="improvement-map__btn" data-improvement-map-fit" data-i18n="content.improvementMap.fit">Fit</button>
+          <button type="button" class="improvement-map__btn" data-improvement-map-zoom="in" data-i18n-attr="aria-label:content.improvementMap.zoomIn" aria-label="Zoom in">+</button>
+        </div>
+        <div class="improvement-map__lanes" role="group" data-i18n-attr="aria-label:content.improvementMap.lanesAria" aria-label="Journey lanes">
+          <button type="button" class="improvement-map__lane" data-improvement-map-lane="A" aria-pressed="false" title="A · Acesso e início">A</button>
+          <button type="button" class="improvement-map__lane" data-improvement-map-lane="B" aria-pressed="false" title="B · Criação e gestão de campanhas">B</button>
+          <button type="button" class="improvement-map__lane" data-improvement-map-lane="C" aria-pressed="false" title="C · Anunciantes, verba e pixels">C</button>
+          <button type="button" class="improvement-map__lane" data-improvement-map-lane="D" aria-pressed="false" title="D · Relatórios, administração e suporte">D</button>
+        </div>
+        <label class="improvement-map__jump">
+          <span class="improvement-map__jump-label" data-i18n="content.improvementMap.jumpLabel">Jump to</span>
+          <select class="improvement-map__select" data-improvement-map-improvement data-i18n-attr="aria-label:content.improvementMap.improvementsAria" aria-label="Improvements">
+            <option value="" data-i18n="content.improvementMap.jumpPlaceholder">Improvement…</option>
+          </select>
+        </label>
       </div>
-      <p
-        class="cs-caption"
-        data-i18n="content.caption.proposed"
-        data-i18n-html
-      >The proposed journeys, with each improvement and measurement event placed where it happens. <a href="https://mermaid.ai/d/fafab6b3-2944-4791-8626-9868fa6f6bd4" target="_blank" rel="noopener noreferrer">Open the live diagram on Mermaid Chart</a>.</p>
+      <div class="improvement-map__frame">
+        <div class="improvement-map__viewport" data-improvement-map-viewport>
+          <div class="improvement-map__stage" data-improvement-map-stage>
+            <img
+              src="../assets/pixelroads/improvement-map.webp"
+              width="5784"
+              height="5784"
+              alt="PixelRoads proposed journeys map with improvements M1 through M12 placed on each flow"
+              data-improvement-map-image
+              decoding="async"
+              draggable="false"
+              data-i18n-attr="alt:content.media.improvementMap.alt"
+            />
+          </div>
+        </div>
+      </div>
+      <p class="cs-caption" data-i18n="content.caption.proposed" data-i18n-html>The client-facing journey map from the audit deck: each improvement and measurement event sits on the flow where it happens. <a href="../assets/pixelroads/improvement-map.pdf" target="_blank" rel="noopener noreferrer">Download the PDF</a>.</p>
     </section>
   </div>
 
@@ -311,7 +339,7 @@
     <p data-i18n="content.bridge.system">Inconsistent UI, a moving shortcut bar, and guidelines that lagged the product all pointed at the same fix: tokens, a shared component set, and app chrome that stays put.</p>
   </div>
 
-  <section class="audit-board" aria-label="System and navigation findings">
+  <section class="audit-board audit-board--chapter" aria-label="System and navigation findings">
 <div class="ab-grid ab-grid--2">
 <article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f6.kicker">Finding 06 · Interface consistency</span></p><h3 class="ab-title" data-i18n="content.ab.f6.title">The same action has a different form on every screen</h3><div class="ab-buttons" aria-hidden="true"><span class="ab-btn ab-btn--a" data-i18n="content.ab.f6.btn">Save</span><span class="ab-btn ab-btn--b" data-i18n="content.ab.f6.btn">Save</span><span class="ab-btn ab-btn--c" data-i18n="content.ab.f6.btn">Save</span><span class="ab-btn ab-btn--d" data-i18n="content.ab.f6.cancel">Cancel</span><span class="ab-btn ab-btn--e" data-i18n="content.ab.f6.btn">Save</span></div><dl class="ab-dl"><div><dt data-i18n="content.ab.f6.d.0.t">Buttons</dt><dd data-i18n="content.ab.f6.d.0.b">5+ styles; Cancel looks primary; low-contrast disabled.</dd></div><div><dt data-i18n="content.ab.f6.d.1.t">Creation</dt><dd data-i18n="content.ab.f6.d.1.b">3 patterns: panel over the table, full page, intro + accordion.</dd></div><div><dt data-i18n="content.ab.f6.d.2.t">States</dt><dd data-i18n="content.ab.f6.d.2.b">Empty tables with only a header; irreversible actions with only warning text.</dd></div><div><dt data-i18n="content.ab.f6.d.3.t">Headers &amp; forms</dt><dd data-i18n="content.ab.f6.d.3.b">Titles centered or left; required fields marked 3 ways.</dd></div></dl></article>
 <article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f3.kicker">Finding 03 · Creation shortcut</span></p><h3 class="ab-title" data-i18n="content.ab.f3.title">"Create campaign" already works as a global shortcut</h3><div class="ab-row3"><div class="ab-stat"><strong data-i18n="content.ab.f3.s0.n">430</strong><span data-i18n="content.ab.f3.s0.l">clicks in 90 days</span></div><div class="ab-stat"><strong data-i18n="content.ab.f3.s1.n">15+</strong><span data-i18n="content.ab.f3.s1.l">source pages</span></div><div class="ab-stat"><strong data-i18n="content.ab.f3.s2.n">30%</strong><span data-i18n="content.ab.f3.s2.l">of Campaigns users click</span></div></div><div class="ab-bars"><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.0">Create campaign</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:100.0%"></span></span><span class="ab-bar__value">160</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.1">Campaigns</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:90.6%"></span></span><span class="ab-bar__value">145</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.2">Edit group</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:20.6%"></span></span><span class="ab-bar__value">33</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.3">My company</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:8.1%"></span></span><span class="ab-bar__value">13</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.4">Ad account</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:6.2%"></span></span><span class="ab-bar__value">10</span></div><div class="ab-bar"><span class="ab-bar__label" data-i18n="content.ab.f3.row.5">Other pages</span><span class="ab-bar__track"><span class="ab-bar__fill" style="--v:37.5%"></span></span><span class="ab-bar__value">60</span></div></div></article>
@@ -379,7 +407,7 @@
     <p data-i18n="content.bridge.onboarding">Budget and payment sat at the center of the product, but the guidelines barely sketched them and failures showed up only at the last step.</p>
   </div>
 
-  <section class="audit-board" aria-label="Budget and payment findings">
+  <section class="audit-board audit-board--chapter" aria-label="Budget and payment findings">
 <div class="ab-grid ab-grid--2">
 <article class="ab-card ab-card--wide reveal"><p class="ab-kicker"><span data-i18n="content.ab.f5.kicker">Finding 05 · Budget &amp; payment</span></p><h3 class="ab-title" data-i18n="content.ab.f5.title">Budget is central, and the guidelines don't design it</h3><ol class="ab-chain"><li class=""><strong data-i18n="content.ab.f5.step.0">Add budget</strong><span data-i18n="content.ab.f5.stepm.0">minimum R$ 500, per advertiser</span></li><li class="is-broken"><strong data-i18n="content.ab.f5.step.1">Payment order</strong><span data-i18n="content.ab.f5.stepm.1">boleto, card or PIX</span></li><li class=""><strong data-i18n="content.ab.f5.step.2">Advertiser balance</strong><span data-i18n="content.ab.f5.stepm.2">available, allocated, pending, invested</span></li><li class=""><strong data-i18n="content.ab.f5.step.3">Campaign budget</strong><span data-i18n="content.ab.f5.stepm.3">part or all of the balance</span></li></ol><div class="ab-grid ab-grid--3 ab-grid--flush"><div class="ab-alert"><strong data-i18n="content.ab.f5.a.0.t">Requires a business profile</strong><span data-i18n="content.ab.f5.a.0.b">Without it, payment fails with a technical error at the last step.</span></div><div class="ab-alert"><strong data-i18n="content.ab.f5.a.1.t">Payment isn't measured</strong><span data-i18n="content.ab.f5.a.1.b">purchase never fires, despite real traffic to the page.</span></div><div class="ab-alert"><strong data-i18n="content.ab.f5.a.2.t">No screens in the guidelines</strong><span data-i18n="content.ab.f5.a.2.b">Finance and Add budget exist only in the current product.</span></div></div></article>
 </div>
@@ -411,7 +439,7 @@
     <p data-i18n="content.bridge.home">Home and Edit strategy both had heavy traffic but weak signals: advertisers had to hunt for what blocked delivery or needed tuning.</p>
   </div>
 
-  <section class="audit-board" aria-label="Home and operations findings">
+  <section class="audit-board audit-board--chapter" aria-label="Home and operations findings">
 <div class="ab-grid ab-grid--2">
 <article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f4.kicker">Finding 04 · Edit strategy</span></p><h3 class="ab-title" data-i18n="content.ab.f4.title">Edit strategy is an operator's screen</h3><div class="ab-row3"><div class="ab-stat"><strong data-i18n="content.ab.f4.s0.n">12</strong><span data-i18n="content.ab.f4.s0.l">views per user</span></div><div class="ab-stat"><strong data-i18n="content.ab.f4.s1.n">4m 08s</strong><span data-i18n="content.ab.f4.s1.l">average engagement</span></div><div class="ab-stat"><strong data-i18n="content.ab.f4.s2.n">36</strong><span data-i18n="content.ab.f4.s2.l">users in 90 days</span></div></div><p class="ab-p" data-i18n="content.ab.f4.p">Few people come back many times to adjust strategies. The usage pattern asks for fast, repeated editing.</p></article>
 </div>
@@ -482,7 +510,7 @@
     <p data-i18n="content.bridge.creation">Create campaign concentrated key events and views, but the flow was one accordion with no finish line and no completion events.</p>
   </div>
 
-  <section class="audit-board" aria-label="Campaign creation findings">
+  <section class="audit-board audit-board--chapter" aria-label="Campaign creation findings">
 <div class="ab-grid ab-grid--2">
 <article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f2.kicker">Finding 02 · Campaign creation</span></p><h3 class="ab-title" data-i18n="content.ab.f2.title">The most important flow has no defined shape</h3><div class="ab-stack"><div class="ab-stack__item"><strong data-i18n="content.ab.f2.lvl.0">Campaign</strong><span data-i18n="content.ab.f2.lvlm.0">Create 971 · Edit 327</span></div><div class="ab-stack__item"><strong data-i18n="content.ab.f2.lvl.1">Group</strong><span data-i18n="content.ab.f2.lvlm.1">Edit 200 · Create 18</span></div><div class="ab-stack__item"><strong data-i18n="content.ab.f2.lvl.2">Strategy</strong><span data-i18n="content.ab.f2.lvlm.2">Edit 432 · Create 87</span></div></div><ul class="ab-list"><li><span data-i18n="content.ab.f2.li.0">37.6% of the year's key events on 4.8% of the views.</span></li><li><span data-i18n="content.ab.f2.li.1">A single-page accordion with two competing primary actions.</span></li><li><span data-i18n="content.ab.f2.li.2">Two creation routes live side by side.</span></li></ul></article>
 </div>
@@ -529,7 +557,7 @@
     <p data-i18n="content.handoff.0">Templates for the remaining pages, measurement plan and a recorded walkthrough for the dev team.</p>
   </div>
 
-  <section class="audit-board" aria-label="Measurement findings">
+  <section class="audit-board audit-board--chapter" aria-label="Measurement findings">
 <div class="ab-grid ab-grid--2">
 <article class="ab-card reveal"><p class="ab-kicker"><span data-i18n="content.ab.f1.kicker">Finding 01 · Measurement</span></p><h3 class="ab-title" data-i18n="content.ab.f1.title">Key events measure intent, not results</h3><ul class="ab-events"><li><code>criar_nova_campanha_click</code><span class="ab-tag ab-tag--intent" data-i18n="content.ab.f1.ev.0">Intent</span></li><li><code>criar_nova_campanha_page_view</code><span class="ab-tag ab-tag--intent" data-i18n="content.ab.f1.ev.1">Intent</span></li><li><code>form_start</code><span class="ab-tag ab-tag--auto" data-i18n="content.ab.f1.ev.2">Automatic</span></li><li><code>purchase</code><span class="ab-tag ab-tag--never" data-i18n="content.ab.f1.ev.3">Never fires</span></li></ul><p class="ab-sub" data-i18n="content.ab.f1.missing.t">What nobody measures</p><ul class="ab-list"><li><span data-i18n="content.ab.f1.missing.0">Step completed, campaign created</span></li><li><span data-i18n="content.ab.f1.missing.1">Campaign activated</span></li><li><span data-i18n="content.ab.f1.missing.2">Creative uploaded, pixel installed</span></li><li><span data-i18n="content.ab.f1.missing.3">Payment completed</span></li><li><span data-i18n="content.ab.f1.missing.4">Errors shown to the user</span></li></ul></article>
 </div>
@@ -662,6 +690,7 @@
 <script src="../script.js?v=20261216-nav-controls"></script>
   <script type="module" src="case-study-logo-3d.js"></script>
     <script src="case-study-toc.js"></script>
+  <script src="pixelroads-improvement-map.js"></script>
   <script src="case-study.js"></script>
   <script src="impact-metrics.js"></script>
 </body>
