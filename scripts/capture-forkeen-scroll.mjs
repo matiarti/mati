@@ -3,6 +3,8 @@ import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
+// Homepage scroll embed uses assets/forkeen/forkeen-home-mockup.jpg (design export).
+// This script captures the live site only when you intentionally refresh from production.
 const VIEWPORT_WIDTH = 1440;
 const OUT_DIR = path.resolve("assets/forkeen");
 const PNG_PATH = path.join(OUT_DIR, "forkeen-scroll.png");

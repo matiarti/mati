@@ -1,0 +1,408 @@
+{
+  "title": "GoTherapy",
+  "items": [
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/legacy-directory-ui.webp",
+      "w": 1024,
+      "h": 728,
+      "alt": "Legacy GoTherapy marketing home: category directory and hero, pre-practice platform",
+      "caption": "First draft of the homepage redesign, pitched to win the deal with GoTherapy's CEO.",
+      "captionI18n": "content.placeholder.before.caption"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/customer-booking-flow.mp4",
+      "w": 582,
+      "h": 1216,
+      "alt": "Client booking flow on mobile",
+      "poster": "/assets/gotherapy/customer-booking-flow-poster.webp",
+      "caption": "Client booking on one side, therapist dashboard on the other: the practice platform that replaced the directory.",
+      "captionI18n": "content.caption.1"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/provider-dashboard.mp4",
+      "w": 582,
+      "h": 1216,
+      "alt": "Therapist dashboard on mobile",
+      "poster": "/assets/gotherapy/provider-dashboard-poster.webp",
+      "caption": "Client booking on one side, therapist dashboard on the other: the practice platform that replaced the directory.",
+      "captionI18n": "content.caption.1"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/what-shipped-recording.mp4",
+      "w": 2006,
+      "h": 1118,
+      "alt": "Homepage redesign prototype: discovery grid and app story",
+      "poster": "/assets/gotherapy/what-shipped-recording-poster.webp",
+      "caption": "Branding in motion: pastel accents and light grey sections for subtle, calm surfaces. In mental health, the product had to feel light and easygoing, not clinical.",
+      "captionI18n": "content.media.whatShipped.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/data-model-flows.png",
+      "w": 1024,
+      "h": 557,
+      "alt": "FigJam boards mapping GoTherapy contracts, order lifecycles, wallet flows, and customer journeys",
+      "caption": "Business contracts and data models mapped first: system architecture, order and wallet flows, B2B paths and customer lifecycles before UI. Pixelated on purpose so strategy details stay private.",
+      "captionI18n": "content.decision.media.0.caption"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/therapist-navigation.mp4",
+      "w": 2564,
+      "h": 1460,
+      "alt": "Therapist walkthrough: dashboard, calendar, settings, customers and sessions",
+      "poster": "/assets/gotherapy/therapist-navigation-poster.webp",
+      "caption": "Therapist walkthrough: filled dashboard, calendar and settings, customers and sessions.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/provider-home-lg.webp",
+      "w": 1440,
+      "h": 1335,
+      "alt": "Therapist workspace on desktop",
+      "caption": "Therapist home in one scroll: payouts, new clients and profile reach, with calendar and services alongside. Insights benchmarked to the platform and a visibility scorecard spell out ranking and what to improve, so the dashboard coaches growth, not just past numbers.",
+      "captionI18n": "content.caption.3"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/therapist-onboarding.mp4",
+      "w": 2564,
+      "h": 1460,
+      "alt": "Therapist onboarding: profile setup and verification steps",
+      "poster": "/assets/gotherapy/therapist-onboarding-poster.webp",
+      "caption": "Onboarding keeps momentum: progress, verification and profile steps before the practice goes public.",
+      "captionI18n": "content.caption.onboarding"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/therapist-onboarding-services.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Therapist onboarding step 7: services, pricing and primary offering",
+      "srcFull": "/assets/gotherapy/therapist-onboarding-services@2x.webp",
+      "caption": "Late onboarding in the app: add services, pass verification, then confirm a ready profile before the practice goes public.",
+      "captionI18n": "content.caption.therapistOnboardingScreens"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/therapist-onboarding-kyc.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Therapist onboarding step 8: identity verification before going public",
+      "srcFull": "/assets/gotherapy/therapist-onboarding-kyc@2x.webp",
+      "caption": "Late onboarding in the app: add services, pass verification, then confirm a ready profile before the practice goes public.",
+      "captionI18n": "content.caption.therapistOnboardingScreens"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/therapist-onboarding-complete.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Therapist onboarding complete: profile summary with verified contact and services",
+      "srcFull": "/assets/gotherapy/therapist-onboarding-complete@2x.webp",
+      "caption": "Late onboarding in the app: add services, pass verification, then confirm a ready profile before the practice goes public.",
+      "captionI18n": "content.caption.therapistOnboardingScreens"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/embed-therapists-scroll.png",
+      "w": 1440,
+      "h": 7339,
+      "alt": "GoTherapy for therapists: why join the platform",
+      "caption": "Therapists page on gotherapy.lt: scroll inside the preview, or use Open live site for the real page.",
+      "captionI18n": "content.embed.therapists.caption"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/home-flow.mp4",
+      "w": 1280,
+      "h": 864,
+      "alt": "Client home from first visit through first booking",
+      "poster": "/assets/gotherapy/home-flow-poster.webp",
+      "caption": "Client home from empty state through first booking.",
+      "captionI18n": "content.caption.7"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/login-dashboard.mp4",
+      "w": 1280,
+      "h": 864,
+      "alt": "Client sign-in, dashboard, filters and therapist discovery",
+      "poster": "/assets/gotherapy/login-dashboard-poster.webp",
+      "caption": "Client sign-in, home dashboard, filters and finding a therapist.",
+      "captionI18n": "content.caption.4"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/client-dashboard-empty.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Client dashboard empty state: explore therapists, filters and benefits cards",
+      "srcFull": "/assets/gotherapy/client-dashboard-empty@2x.webp",
+      "caption": "Client home across the lifecycle: discovery when the dashboard is empty, prep when a first session is booked, then momentum to book again after a visit.",
+      "captionI18n": "content.caption.6"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/client-dashboard-booked.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Client dashboard with an upcoming session: meeting instructions and appointment details",
+      "srcFull": "/assets/gotherapy/client-dashboard-booked@2x.webp",
+      "caption": "Client home across the lifecycle: discovery when the dashboard is empty, prep when a first session is booked, then momentum to book again after a visit.",
+      "captionI18n": "content.caption.6"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/client-dashboard-active.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Client dashboard after a session: rating prompt and book next session call to action",
+      "srcFull": "/assets/gotherapy/client-dashboard-active@2x.webp",
+      "caption": "Client home across the lifecycle: discovery when the dashboard is empty, prep when a first session is booked, then momentum to book again after a visit.",
+      "captionI18n": "content.caption.6"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/embed-clients-scroll.png",
+      "w": 1440,
+      "h": 7669,
+      "alt": "GoTherapy: individual psychologist consultation booking",
+      "caption": "Public service page: scroll the preview or open live on gotherapy.lt.",
+      "captionI18n": "content.embed.clients.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/b2b-org-setup.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Employer dashboard: onboarding checklist for wallet, benefit plan and team invites",
+      "srcFull": "/assets/gotherapy/b2b-org-setup@2x.webp",
+      "caption": "Same onboarding pattern for employers: checklist to launch, first analytics when the benefit goes live, then wallet and engagement once the team is using it.",
+      "captionI18n": "content.caption.b2bJourney"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/b2b-org-live.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Employer dashboard: care benefit live with pending invites and early analytics",
+      "srcFull": "/assets/gotherapy/b2b-org-live@2x.webp",
+      "caption": "Same onboarding pattern for employers: checklist to launch, first analytics when the benefit goes live, then wallet and engagement once the team is using it.",
+      "captionI18n": "content.caption.b2bJourney"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/b2b-org-active.webp",
+      "w": 1056,
+      "h": 2286,
+      "alt": "Employer dashboard: team engagement, wallet balance and recent benefit activity",
+      "srcFull": "/assets/gotherapy/b2b-org-active@2x.webp",
+      "caption": "Same onboarding pattern for employers: checklist to launch, first analytics when the benefit goes live, then wallet and engagement once the team is using it.",
+      "captionI18n": "content.caption.b2bJourney"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/org-benefit-plan-pay.webp",
+      "w": 1056,
+      "h": 2234,
+      "alt": "New benefit plan step 1: plan name and how the employer pays per session",
+      "srcFull": "/assets/gotherapy/org-benefit-plan-pay@2x.webp",
+      "caption": "Creating a benefit plan in the app: choose how the employer pays, set coverage rules, then define who is eligible before the first covered booking.",
+      "captionI18n": "content.caption.orgBenefitPlan"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/org-benefit-plan-cover.webp",
+      "w": 1056,
+      "h": 2234,
+      "alt": "New benefit plan step 2: coverage percentage, session limits and plan dates",
+      "srcFull": "/assets/gotherapy/org-benefit-plan-cover@2x.webp",
+      "caption": "Creating a benefit plan in the app: choose how the employer pays, set coverage rules, then define who is eligible before the first covered booking.",
+      "captionI18n": "content.caption.orgBenefitPlan"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/org-benefit-plan-eligibility.webp",
+      "w": 1056,
+      "h": 2234,
+      "alt": "New benefit plan step 3: eligible emails, company domain and estimated yearly spend",
+      "srcFull": "/assets/gotherapy/org-benefit-plan-eligibility@2x.webp",
+      "caption": "Creating a benefit plan in the app: choose how the employer pays, set coverage rules, then define who is eligible before the first covered booking.",
+      "captionI18n": "content.caption.orgBenefitPlan"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/embed-organizations-scroll.png",
+      "w": 1440,
+      "h": 7075,
+      "alt": "GoTherapy for business: how it works for employers",
+      "caption": "Organizations page on gotherapy.lt: scroll inside the preview, starting at how it works, or use Open live site.",
+      "captionI18n": "content.embed.organizations.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/flux-ui-kit-light.png",
+      "w": 3016,
+      "h": 1720,
+      "alt": "GoTherapy Design System, light mode: pastel surfaces, green accents, booking and journal components",
+      "srcFull": "/assets/gotherapy/flux-ui-kit-light.png",
+      "caption": "Two modes on one system: dark and light tokens and components for booking, journal and therapy preferences.",
+      "captionI18n": "content.caption.fluxKitBA"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/flux-ui-kit-dark.png",
+      "w": 3016,
+      "h": 1720,
+      "alt": "GoTherapy Design System, dark mode: booking, journal and therapy preference components",
+      "srcFull": "/assets/gotherapy/flux-ui-kit-dark.png",
+      "caption": "Two modes on one system: dark and light tokens and components for booking, journal and therapy preferences.",
+      "captionI18n": "content.caption.fluxKitBA"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/cursor-login-blade.png",
+      "w": 2048,
+      "h": 1202,
+      "alt": "Cursor editor: GoTherapy Design System gallery in Blade with Livewire components",
+      "srcFull": "/assets/gotherapy/cursor-login-blade@2x.png",
+      "caption": "Hands-on in Cursor: I built Blade layouts with Livewire so the GoTherapy Design System showed up in the Laravel app, not only in Figma.",
+      "captionI18n": "content.caption.10"
+    },
+    {
+      "type": "video",
+      "src": "/assets/gotherapy/rebrand-youtube-teaser.mp4",
+      "w": 1920,
+      "h": 1080,
+      "alt": "YouTube episode teaser motion graphics for GoTherapy",
+      "poster": "/assets/gotherapy/rebrand-youtube-teaser-poster.webp",
+      "caption": "I built YouTube episode teasers myself in After Effects and shared the templates with production. <a href=\"https://www.youtube.com/@GoTherapyLT\" target=\"_blank\" rel=\"noopener noreferrer\">@GoTherapyLT</a> grew from zero to 3,585 subscribers.",
+      "captionI18n": "content.caption.rebrandEvolution"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/brand-sign.webp",
+      "w": 768,
+      "h": 768,
+      "alt": "GoTherapy blade sign on a building façade",
+      "caption": "Launch and partner visuals: signage, product stories, matching and employer benefits, using the same GoTherapy Design System as the app.",
+      "captionI18n": "content.caption.8"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/brand-product-moments.webp",
+      "w": 768,
+      "h": 768,
+      "alt": "Campaign cards: therapist search and after-session encouragement",
+      "caption": "Launch and partner visuals: signage, product stories, matching and employer benefits, using the same GoTherapy Design System as the app.",
+      "captionI18n": "content.caption.8"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/brand-match.webp",
+      "w": 768,
+      "h": 768,
+      "alt": "Campaign visual: client matched with therapist Evelina and Aistė",
+      "caption": "Launch and partner visuals: signage, product stories, matching and employer benefits, using the same GoTherapy Design System as the app.",
+      "captionI18n": "content.caption.8"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/brand-org-benefits.webp",
+      "w": 768,
+      "h": 768,
+      "alt": "Employer benefits campaign: team care and reimbursement rules",
+      "caption": "Launch and partner visuals: signage, product stories, matching and employer benefits, using the same GoTherapy Design System as the app.",
+      "captionI18n": "content.caption.8"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/embed-home-scroll.png",
+      "w": 1440,
+      "h": 3506,
+      "alt": "GoTherapy marketing homepage",
+      "caption": "Marketing homepage: scroll the preview or open live. Same brand, navigation and paths into booking as the product.",
+      "captionI18n": "content.embed.marketing.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/app-store/app-store-01.webp",
+      "w": 402,
+      "h": 874,
+      "alt": "App Store screen: Find your therapist. Start feeling better.",
+      "caption": "Six listing frames: discovery, booking, staying in touch.",
+      "captionI18n": "content.caption.9"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/app-store/app-store-02.webp",
+      "w": 402,
+      "h": 874,
+      "alt": "App Store screen: Get to know your therapist.",
+      "caption": "Six listing frames: discovery, booking, staying in touch.",
+      "captionI18n": "content.caption.9"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/app-store/app-store-03.webp",
+      "w": 402,
+      "h": 874,
+      "alt": "App Store screen: Choose your session. Make it yours.",
+      "caption": "Six listing frames: discovery, booking, staying in touch.",
+      "captionI18n": "content.caption.9"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/app-store/app-store-04.webp",
+      "w": 402,
+      "h": 874,
+      "alt": "App Store screen: Find a time that works for you.",
+      "caption": "Six listing frames: discovery, booking, staying in touch.",
+      "captionI18n": "content.caption.9"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/app-store/app-store-05.webp",
+      "w": 402,
+      "h": 874,
+      "alt": "App Store screen: Review the details. Then book.",
+      "caption": "Six listing frames: discovery, booking, staying in touch.",
+      "captionI18n": "content.caption.9"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/app-store/app-store-06.webp",
+      "w": 402,
+      "h": 874,
+      "alt": "App Store screen: Stay connected with your therapist.",
+      "caption": "Six listing frames: discovery, booking, staying in touch.",
+      "captionI18n": "content.caption.9"
+    },
+    {
+      "type": "video",
+      "src": "/assets/work/gotherapy-app-home.mp4",
+      "w": 400,
+      "h": 870,
+      "alt": "Native iOS app: client home, therapist discovery and booking",
+      "poster": "/assets/gotherapy/native-ios-app-poster.webp",
+      "caption": "In-app motion beyond store listing art.",
+      "captionI18n": "content.caption.nativeIos"
+    },
+    {
+      "type": "image",
+      "src": "/assets/gotherapy/reflection-laptop.webp",
+      "w": 2048,
+      "h": 1229,
+      "alt": "Laptop on a desk showing GoTherapy marketing creative in a workspace mockup",
+      "srcFull": "/assets/gotherapy/reflection-laptop@2x.webp",
+      "caption": "Organization campaign mockup: therapy for your team without admin-heavy benefits packages.",
+      "captionI18n": "content.caption.reflect"
+    }
+  ]
+}

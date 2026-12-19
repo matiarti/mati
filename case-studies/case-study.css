@@ -1,3 +1,5 @@
+@import url("case-study-gallery.css");
+
 /* 3D hero logos: 96px layout slot; stay hidden until WebGL is ready */
 .cs-icon--logo[data-logo-3d] {
   --logo-display-size: 96px;
@@ -2290,11 +2292,7 @@ body[data-i18n-page="case-studies/pixelroads"] .improvement-map__frame {
   border: 1px solid var(--border);
   border-radius: var(--forkeen-card-radius);
   overflow: hidden;
-  background: #0f1115;
-}
-
-:root[data-theme="light"] body[data-i18n-page="case-studies/pixelroads"] .improvement-map__frame {
-  background: #eef1f6;
+  background: #fff;
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .improvement-map__viewport {
@@ -2304,6 +2302,7 @@ body[data-i18n-page="case-studies/pixelroads"] .improvement-map__viewport {
   overflow: hidden;
   cursor: grab;
   touch-action: none;
+  background: #fff;
 }
 
 body[data-i18n-page="case-studies/pixelroads"] .improvement-map__stage.is-dragging,
@@ -4100,7 +4099,7 @@ body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding, body
   margin: 0;
 }
 
-/* PixelRoads: live prototype embed (desktop only). */
+/* Live prototype / scroll captures in a browser-style frame (all breakpoints). */
 .prototype-embed {
   max-width: min(1120px, calc(100% - 2 * var(--page-gutter)));
   margin: 0 auto var(--space-lg);
@@ -4108,29 +4107,11 @@ body[data-i18n-page="case-studies/pixelroads"] .screenshot-row--onboarding, body
 }
 
 .prototype-embed__desktop.prototype-embed--desktop-only {
-  display: none;
-}
-
-@media (min-width: 821px) {
-  .prototype-embed__desktop.prototype-embed--desktop-only {
-    display: block;
-  }
+  display: block;
 }
 
 .prototype-embed__mobile-note {
   display: none;
-  text-align: center;
-  font-size: 14px;
-  color: var(--muted);
-  margin: var(--space-sm) auto 0;
-  max-width: 360px;
-}
-
-@media (max-width: 820px) {
-  .prototype-embed__mobile-note {
-    display: block;
-    padding: 0 var(--page-gutter) var(--space-md);
-  }
 }
 
 .browser-frame {

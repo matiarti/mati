@@ -1,6 +1,8 @@
 .DS_Store
+.cache/
 node_modules/
 .remote-mati-check/
 .claude/
 vendor/**/.git_vendor_backup/
 case-studies/_backup/
+Claude outputs/

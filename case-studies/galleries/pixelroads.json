@@ -1,0 +1,154 @@
+{
+  "title": "PixelRoads",
+  "items": [
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/notion-roadmap-4-weeks.png",
+      "w": 803,
+      "h": 993,
+      "alt": "Notion document outlining the four-week PixelRoads roadmap and ceremonies",
+      "caption": "Roadmap and ceremonies: goal, premises, and week-by-week deliverables for the four-week sprint.",
+      "captionI18n": "content.media.notionRoadmap.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/notion-project-board.png",
+      "w": 589,
+      "h": 815,
+      "alt": "Notion board with PixelRoads audit and design-system tasks",
+      "caption": "The same workspace as a board: audit tasks, DS foundations, and client approvals moving To do to In progress.",
+      "captionI18n": "content.media.notionBoard.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/old-home.webp",
+      "w": 1430,
+      "h": 806,
+      "alt": "PixelRoads before the redesign",
+      "caption": "The starting point: the home before the redesign.",
+      "captionI18n": "content.caption.before"
+    },
+    {
+      "type": "video",
+      "src": "/assets/pixelroads/auth-walkthrough.mp4",
+      "w": 2600,
+      "h": 1506,
+      "alt": "Screen recording of the current PixelRoads product on staging",
+      "poster": "/assets/pixelroads/auth-walkthrough-poster.webp",
+      "caption": "All ten journeys as they worked, mapped from staging screens and analytics.",
+      "captionI18n": "content.caption.journeys"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/improvement-map.svg",
+      "w": 4214,
+      "h": 9483,
+      "alt": "PixelRoads proposed journeys map with improvements M1 through M12 placed on each flow",
+      "caption": "The client-facing journey map from the audit deck: each improvement and measurement event sits on the flow where it happens. <a href=\"../assets/pixelroads/improvement-map.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Download the SVG</a>.",
+      "captionI18n": "content.caption.proposed"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/foundations.webp",
+      "w": 1920,
+      "h": 1091,
+      "alt": "PixelRoads design tokens for color, type and spacing in dark and light",
+      "caption": "Foundations: tokens for color, type and spacing, in dark and light.",
+      "captionI18n": "content.caption.foundations"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/components.webp",
+      "w": 1920,
+      "h": 708,
+      "alt": "PixelRoads component library: cards, buttons, tables and form fields",
+      "caption": "Priority components and every state the audit flagged.",
+      "captionI18n": "content.caption.components"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/sidebar-component.webp",
+      "w": 1920,
+      "h": 939,
+      "alt": "PixelRoads sidebar and header with Create +",
+      "caption": "App chrome: flat nav and fixed Create +.",
+      "captionI18n": "content.caption.sidebar"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/auth-screens.webp",
+      "w": 1920,
+      "h": 1187,
+      "alt": "PixelRoads login and password recovery on desktop and mobile",
+      "caption": "Auth: login, validation and password recovery.",
+      "captionI18n": "content.caption.authScreens"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/auth-components.webp",
+      "w": 1920,
+      "h": 908,
+      "alt": "Auth UI components: captcha, footer, promoting card and Pixie mascot",
+      "caption": "Shared auth UI: captcha, promo card, Pixie.",
+      "captionI18n": "content.caption.authComponents"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/onboarding.webp",
+      "w": 1440,
+      "h": 900,
+      "alt": "Guided onboarding and business profile setup",
+      "caption": "Onboarding before budget or payment can succeed.",
+      "captionI18n": "content.caption.onboarding"
+    },
+    {
+      "type": "image",
+      "src": "/assets/pixelroads/cadastro-concluido.webp",
+      "w": 1280,
+      "h": 900,
+      "alt": "Registration complete confirmation",
+      "caption": "Onboarding before budget or payment can succeed.",
+      "captionI18n": "content.caption.onboarding"
+    },
+    {
+      "type": "video",
+      "src": "/assets/pixelroads/empty-filled-sm.mp4",
+      "w": 584,
+      "h": 1206,
+      "alt": "PixelRoads home on mobile, empty and filled states",
+      "poster": "/assets/pixelroads/empty-filled-sm-poster.webp",
+      "caption": "Home cards for what blocks delivery.",
+      "captionI18n": "content.caption.homeMobile"
+    },
+    {
+      "type": "video",
+      "src": "/assets/pixelroads/campanha-detalhes.mp4",
+      "w": 3424,
+      "h": 1880,
+      "alt": "Campaign detail on desktop with campaign, group and strategy hierarchy",
+      "poster": "/assets/pixelroads/campanha-detalhes-poster.webp",
+      "caption": "Campaign detail: hierarchy stays visible.",
+      "captionI18n": "content.caption.campanhaDetalhes"
+    },
+    {
+      "type": "video",
+      "src": "/assets/pixelroads/campaign-creation-verba.mp4",
+      "w": 3424,
+      "h": 1880,
+      "alt": "Campaign creation with advertisers and budget handled inside the flow",
+      "poster": "/assets/pixelroads/campaign-creation-verba-poster.webp",
+      "caption": "Creation: advertisers and budget stay in the flow.",
+      "captionI18n": "content.caption.createFlow"
+    },
+    {
+      "type": "video",
+      "src": "/assets/pixelroads/settings-sm.mp4",
+      "w": 584,
+      "h": 1206,
+      "alt": "Mobile account and company settings in the redesign",
+      "poster": "/assets/pixelroads/settings-sm-poster.webp",
+      "caption": "Specs, tokens and the prototype the team builds from.",
+      "captionI18n": "content.caption.handoff"
+    }
+  ]
+}

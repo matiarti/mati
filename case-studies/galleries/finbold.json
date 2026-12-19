@@ -1,0 +1,186 @@
+{
+  "title": "Finbold",
+  "items": [
+    {
+      "type": "image",
+      "src": "/assets/finbold/home-old.jpg",
+      "w": 1440,
+      "h": 2426,
+      "alt": "Legacy Finbold homepage",
+      "caption": "Scroll the legacy homepage: news and ads, with almost no product surface inviting readers back.",
+      "captionI18n": "content.homeLegacy.embed.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/home-light.jpg",
+      "w": 2160,
+      "h": 11876,
+      "alt": "Finbold homepage",
+      "caption": "Scroll the homepage capture in the frame, or open finbold.com for the live site.",
+      "captionI18n": "content.home.embed.caption"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/home-mobile-dark.mp4",
+      "w": 572,
+      "h": 1200,
+      "alt": "Finbold mobile homepage in dark mode: news feed before product upsell",
+      "caption": "Editorial first on mobile: dark-mode home and reading flow on the left, AI agent in the sidebar on the right, both using the same UI system.",
+      "captionI18n": "content.caption.article",
+      "poster": "/assets/finbold/home-mobile-dark-poster.jpg"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/ai-finbold-agent-sidebar.mp4",
+      "w": 572,
+      "h": 1200,
+      "alt": "Finbold AI agent in the mobile sidebar, integrated with market tools",
+      "caption": "Editorial first on mobile: dark-mode home and reading flow on the left, AI agent in the sidebar on the right, both using the same UI system.",
+      "captionI18n": "content.caption.article",
+      "poster": "/assets/finbold/ai-finbold-agent-sidebar-poster.jpg"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/ai-landing-page.jpg",
+      "w": 2880,
+      "h": 9972,
+      "alt": "Finbold AI agent marketing landing page",
+      "caption": "AI agent marketing on finbold.com/ai-agent: co-pilot positioning, feature grid, and the same brand frame as the news product.",
+      "captionI18n": "content.ai.embed.caption"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/ai-live-price.mp4",
+      "w": 381,
+      "h": 800,
+      "alt": "Finbold AI agent answering with a live stock price",
+      "caption": "In the agent: live quotes and stock predictions on the same data layer as ticker search.",
+      "captionI18n": "content.caption.aiDemos.row1",
+      "poster": "/assets/finbold/ai-live-price-poster.jpg"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/ai-predict-stock.mp4",
+      "w": 381,
+      "h": 800,
+      "alt": "Finbold AI agent generating a stock price prediction",
+      "caption": "In the agent: live quotes and stock predictions on the same data layer as ticker search.",
+      "captionI18n": "content.caption.aiDemos.row1",
+      "poster": "/assets/finbold/ai-predict-stock-poster.jpg"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/ai-feature-smart-search.jpg",
+      "w": 936,
+      "h": 717,
+      "alt": "Smart Search: chat recall with keyboard shortcut on the AI agent",
+      "caption": "Smart search, sharing, and prompt shortcuts from the AI agent marketing page: the same modules readers reach from finbold.com.",
+      "captionI18n": "content.ai.features.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/ai-feature-sharing.jpg",
+      "w": 936,
+      "h": 717,
+      "alt": "Seamless Sharing: public link to share predictions and signals",
+      "caption": "Smart search, sharing, and prompt shortcuts from the AI agent marketing page: the same modules readers reach from finbold.com.",
+      "captionI18n": "content.ai.features.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/ai-feature-prompts.jpg",
+      "w": 1920,
+      "h": 855,
+      "alt": "Ask me anything: brainstorm strategies, signal analysis, and portfolio risks",
+      "caption": "Smart search, sharing, and prompt shortcuts from the AI agent marketing page: the same modules readers reach from finbold.com.",
+      "captionI18n": "content.ai.features.caption"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/ai-predict-crypto.mp4",
+      "w": 381,
+      "h": 800,
+      "alt": "Finbold AI agent crypto price prediction",
+      "caption": "Crypto forecasts and alert setup in plain language, handed off to the same alerts product as the rest of Finbold.",
+      "captionI18n": "content.caption.aiDemos.row2",
+      "poster": "/assets/finbold/ai-predict-crypto-poster.jpg"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/ai-alert-msft.mp4",
+      "w": 381,
+      "h": 800,
+      "alt": "Finbold AI agent creating a Microsoft price alert from chat",
+      "caption": "Crypto forecasts and alert setup in plain language, handed off to the same alerts product as the rest of Finbold.",
+      "captionI18n": "content.caption.aiDemos.row2",
+      "poster": "/assets/finbold/ai-alert-msft-poster.jpg"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/signals-landingpage.mp4",
+      "w": 1920,
+      "h": 1211,
+      "alt": "Finbold trading signals marketing hub landing page",
+      "caption": "Trading signals hub: insider, senator, and congress feeds marketed with the same brand frame.",
+      "captionI18n": "content.caption.tradingSignals",
+      "poster": "/assets/finbold/signals-landingpage-poster.jpg"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/signals-feature.mp4",
+      "w": 1920,
+      "h": 1107,
+      "alt": "Finbold trading signals in-product feed and actions",
+      "caption": "In-app motion for the feeds behind the marketing pages: browse filings, open a signal, and save to watchlist or alert.",
+      "captionI18n": "content.caption.signalsFeature",
+      "poster": "/assets/finbold/signals-feature-poster.jpg"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/press-release-article.png",
+      "w": 1024,
+      "h": 935,
+      "alt": "Finbold article with featured press release units",
+      "caption": "Sponsored stories use the same typography and card system as editorial modules.",
+      "captionI18n": "content.caption.pressRelease"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/branding-video.mp4",
+      "w": 1920,
+      "h": 1074,
+      "alt": "Finbold brand in motion: logo, typography, and UI across light and dark",
+      "caption": "Identity across marketing, product, and motion: logo, General Sans, and UI rhythm in light and dark before you scroll the live site.",
+      "captionI18n": "content.caption.branding",
+      "poster": "/assets/finbold/branding-video-poster.jpg"
+    },
+    {
+      "type": "video",
+      "src": "/assets/finbold/illustration-composition-replicable.mp4",
+      "w": 2384,
+      "h": 1504,
+      "alt": "Finbold isometric illustration style base: composition rules for the design team",
+      "caption": "I built a replicable illustration style base: composition rules, an isometric grid, and reusable props so other designers could follow the same look without rework.",
+      "captionI18n": "content.bento.caption",
+      "poster": "/assets/finbold/illustration-composition-replicable-poster.jpg"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/careers-lg.png",
+      "w": 2880,
+      "h": 4344,
+      "alt": "Finbold careers page",
+      "caption": "Careers page on the same type, illustration, and layout grid as finbold.com.",
+      "captionI18n": "content.caption.careers"
+    },
+    {
+      "type": "image",
+      "src": "/assets/finbold/careers-sm.png",
+      "w": 758,
+      "h": 4544,
+      "alt": "Finbold careers page on mobile",
+      "caption": "Careers page on the same type, illustration, and layout grid as finbold.com.",
+      "captionI18n": "content.caption.careers"
+    }
+  ]
+}

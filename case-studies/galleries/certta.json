@@ -1,0 +1,296 @@
+{
+  "title": "Certta Pro",
+  "items": [
+    {
+      "type": "video",
+      "src": "/assets/certta/home-sm.mp4",
+      "w": 584,
+      "h": 1206,
+      "alt": "Certta Pro home on mobile with status counts and recent queries",
+      "poster": "/assets/certta/home-sm-poster.webp",
+      "caption": "Redesigned home and Hubby chat on mobile: one visual language on desktop and mobile.",
+      "captionI18n": "content.caption.hero"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/hubby-sm.mp4",
+      "w": 580,
+      "h": 1210,
+      "alt": "Hubby AI assistant on Certta Pro mobile",
+      "poster": "/assets/certta/hubby-sm-poster.webp",
+      "caption": "Redesigned home and Hubby chat on mobile: one visual language on desktop and mobile.",
+      "captionI18n": "content.caption.hero"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/audit-inventory.webp",
+      "w": 1617,
+      "h": 922,
+      "alt": "Pre-redesign Certta Pro visual inventory: cluttered audit page mapping the same UI component with four different treatments across product areas",
+      "caption": "From the old app: the visual inventory page, one of the weakest screens in the product. The same component carried four treatments across areas.",
+      "captionI18n": "content.caption.audit"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/visual-language.svg",
+      "w": 1267,
+      "h": 768,
+      "alt": "Before and after the Certta Pro visual language, with color roles defined",
+      "caption": "Before and after the visual language, with a single role for each color.",
+      "captionI18n": "content.caption.visual"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/old-home.webp",
+      "w": 1440,
+      "h": 800,
+      "alt": "Previous Certta Pro home: six navigation cards",
+      "caption": "Where we started: a home made of six identical link cards.",
+      "captionI18n": "content.caption.oldHome"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/home-before-after.mp4",
+      "w": 2604,
+      "h": 1500,
+      "alt": "Screen recording of the redesigned Certta Pro home: collapsible sidebar, notification popover, Hubby AI chat, and action plan",
+      "poster": "/assets/certta/home-before-after-poster.webp",
+      "caption": "Micro-interactions on the new home: sidebar, notifications, Hubby and an action plan that surfaces urgency.",
+      "captionI18n": "content.caption.homeBA"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/lang-dark-sm.mp4",
+      "w": 580,
+      "h": 1210,
+      "alt": "Certta Pro mobile dark mode: switching interface language",
+      "poster": "/assets/certta/lang-dark-sm-poster.webp",
+      "caption": "Mobile dark mode: language switch and notifications walkthrough, same shell and motion as desktop.",
+      "captionI18n": "content.caption.homeMobileDark"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/notifications-dark-sm.mp4",
+      "w": 580,
+      "h": 1210,
+      "alt": "Certta Pro mobile dark mode: notifications walkthrough and popover",
+      "poster": "/assets/certta/notifications-dark-sm-poster.webp",
+      "caption": "Mobile dark mode: language switch and notifications walkthrough, same shell and motion as desktop.",
+      "captionI18n": "content.caption.homeMobileDark"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/query-flow-before-after.mp4",
+      "w": 2604,
+      "h": 1500,
+      "alt": "Query model and queries workspace before and after: full flow, grouped services, navigable sources, and desktop query list",
+      "poster": "/assets/certta/query-flow-before-after-poster.webp",
+      "caption": "Query model and queries workspace, before and after: same seven-screen order, with grouping and status made scannable.",
+      "captionI18n": "content.caption.flowBA"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/consultas-sm.mp4",
+      "w": 584,
+      "h": 1216,
+      "alt": "Certta Pro queries list on mobile",
+      "poster": "/assets/certta/consultas-sm-poster.webp",
+      "caption": "Query list on mobile: filters, status and actions match desktop.",
+      "captionI18n": "content.caption.consultasSm"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/auth-before-after.mp4",
+      "w": 2608,
+      "h": 1506,
+      "alt": "Certta Pro login before and after the redesign",
+      "poster": "/assets/certta/auth-before-after-poster.webp",
+      "caption": "Login before and after: clear hierarchy, and a brand that positions itself.",
+      "captionI18n": "content.caption.auth"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/loading-sm.webp",
+      "w": 1056,
+      "h": 2199,
+      "alt": "Mobile home loading state",
+      "caption": "Loading, empty and partial failure on mobile: each state points to one next step.",
+      "captionI18n": "content.caption.states"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/empty-sm.webp",
+      "w": 1056,
+      "h": 2199,
+      "alt": "Mobile home empty state",
+      "caption": "Loading, empty and partial failure on mobile: each state points to one next step.",
+      "captionI18n": "content.caption.states"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/error-sm.webp",
+      "w": 1056,
+      "h": 2199,
+      "alt": "Mobile home with partial data failure",
+      "caption": "Loading, empty and partial failure on mobile: each state points to one next step.",
+      "captionI18n": "content.caption.states"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/states/state-not-found.svg",
+      "w": 684,
+      "h": 544,
+      "alt": "404 not found state with a path back to the console home",
+      "caption": "Desktop templates for 404, access, unstable services, failed queries and partial imports: one next step each.",
+      "captionI18n": "content.caption.errorTemplate"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/states/state-query-failed.svg",
+      "w": 684,
+      "h": 394,
+      "alt": "Query could not complete with recovery actions",
+      "caption": "Desktop templates for 404, access, unstable services, failed queries and partial imports: one next step each.",
+      "captionI18n": "content.caption.errorTemplate"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/states/state-no-access.svg",
+      "w": 684,
+      "h": 431,
+      "alt": "No access to Finance and usage with a clear permission request",
+      "caption": "Desktop templates for 404, access, unstable services, failed queries and partial imports: one next step each.",
+      "captionI18n": "content.caption.errorTemplate"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/states/state-unstable-services.svg",
+      "w": 684,
+      "h": 514,
+      "alt": "Unstable services warning with retry and status guidance",
+      "caption": "Desktop templates for 404, access, unstable services, failed queries and partial imports: one next step each.",
+      "captionI18n": "content.caption.errorTemplate"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/states/state-import-partial.svg",
+      "w": 684,
+      "h": 612,
+      "alt": "Import finished with warnings and a review next step",
+      "caption": "Desktop templates for 404, access, unstable services, failed queries and partial imports: one next step each.",
+      "captionI18n": "content.caption.errorTemplate"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/hubby-chat-welcome.webp",
+      "w": 543,
+      "h": 1113,
+      "alt": "Hubby AI chat welcome with quick-start actions for verification and query models",
+      "caption": "Welcome shortcuts, doc-backed answers when confidence is low, and handoff to support with the thread attached.",
+      "captionI18n": "content.caption.hubbyStates"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/hubby-chat-support.webp",
+      "w": 543,
+      "h": 1113,
+      "alt": "Hubby cites help-center docs, accepts feedback, and offers support handoff for webhook setup",
+      "caption": "Welcome shortcuts, doc-backed answers when confidence is low, and handoff to support with the thread attached.",
+      "captionI18n": "content.caption.hubbyStates"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/hubby-chat-handoff.webp",
+      "w": 543,
+      "h": 1113,
+      "alt": "Hubby transfers the thread to a human agent with conversation history attached",
+      "caption": "Welcome shortcuts, doc-backed answers when confidence is low, and handoff to support with the thread attached.",
+      "captionI18n": "content.caption.hubbyStates"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/hubby-chat-permissions.webp",
+      "w": 543,
+      "h": 1113,
+      "alt": "Hubby permission denial card with admin contact and request-access action",
+      "caption": "Structured cards inside the thread: permission gates, multi-step builders, steppers and live totals.",
+      "captionI18n": "content.caption.hubbyComponents"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/hubby-chat-services.webp",
+      "w": 543,
+      "h": 1626,
+      "alt": "Hubby guided query-model builder on services step with selectable pills and running subtotal",
+      "caption": "Structured cards inside the thread: permission gates, multi-step builders, steppers and live totals.",
+      "captionI18n": "content.caption.hubbyComponents"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/hubby-chat-review.webp",
+      "w": 543,
+      "h": 1935,
+      "alt": "Hubby review step with editable summary cards and suggested model name before save",
+      "caption": "Structured cards inside the thread: permission gates, multi-step builders, steppers and live totals.",
+      "captionI18n": "content.caption.hubbyComponents"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/help-center.mp4",
+      "w": 2600,
+      "h": 1506,
+      "alt": "Certta Pro help center before and after, with Hubby assisting in context",
+      "poster": "/assets/certta/help-center-poster.webp",
+      "caption": "The new help center: Hubby diagnoses a webhook failure and links the exact docs.",
+      "captionI18n": "content.caption.help"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/hubby-lg.webp",
+      "w": 1440,
+      "h": 818,
+      "alt": "Hubby chat open beside the Certta Pro console on desktop",
+      "caption": "Hubby beside the console, not in a separate tab.",
+      "captionI18n": "content.caption.hubbyLg"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/safe-ds-components.webp",
+      "w": 1914,
+      "h": 1216,
+      "alt": "Safe DS components: home modules, tables, Hubby forms and navigation patterns",
+      "caption": "New and revamped components live inside Safe DS, so every squad ships from one catalog.",
+      "captionI18n": "content.caption.ds"
+    },
+    {
+      "type": "video",
+      "src": "/assets/certta/motion-tokens.mp4",
+      "w": 564,
+      "h": 638,
+      "alt": "Screen recording of Certta Pro UI motion: sheets, modals and transitions using Safe DS motion tokens",
+      "poster": "/assets/certta/motion-tokens-poster.webp",
+      "caption": "Motion tokens in practice: sheets, modals and page transitions use the same durations and easing.",
+      "captionI18n": "content.caption.motionTokens"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/brand-tote.webp",
+      "w": 2800,
+      "h": 1866,
+      "alt": "Person carrying a cream tote bag printed with the Certta Pro logo",
+      "srcFull": "/assets/certta/brand-tote@2x.webp",
+      "caption": "Brand in the field: the tote people already recognized, while the product still felt fragmented.",
+      "captionI18n": "content.caption.brandTote"
+    },
+    {
+      "type": "image",
+      "src": "/assets/certta/brand-card-rock.webp",
+      "w": 2800,
+      "h": 1866,
+      "alt": "Certta Pro business card mockup in red rock",
+      "srcFull": "/assets/certta/brand-card-rock@2x.webp",
+      "caption": "Business card on location: navy, green and logo mark aligned with Safe DS and the redesigned console.",
+      "captionI18n": "content.caption.brandCard"
+    }
+  ]
+}

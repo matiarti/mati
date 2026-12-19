@@ -1,0 +1,359 @@
+{
+  "title": "Forkeen",
+  "items": [
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-logo.webp",
+      "w": 742,
+      "h": 742,
+      "alt": "Forkeen logo on a technical grid",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-metrics.webp",
+      "w": 742,
+      "h": 150,
+      "alt": "Studio metrics: startups supported, projects delivered, client revenue impact",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-product.webp",
+      "w": 742,
+      "h": 745,
+      "alt": "Inked Kingdom product packaging mockup",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-phone.webp",
+      "w": 742,
+      "h": 744,
+      "alt": "GoTherapy mobile app daily report screen",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-wordmark.webp",
+      "w": 742,
+      "h": 404,
+      "alt": "Forkeen wordmark on dark brand tile",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-research.webp",
+      "w": 742,
+      "h": 492,
+      "alt": "UX research methods: interviews, session recordings, surveys, heatmaps",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-data.webp",
+      "w": 742,
+      "h": 384,
+      "alt": "Data analysis illustration with phone and pulse chart",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-founder.webp",
+      "w": 742,
+      "h": 986,
+      "alt": "Matheus Martins, Founder and CDO",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-clients.webp",
+      "w": 742,
+      "h": 265,
+      "alt": "Client logo marquee on brand blue",
+      "caption": "Homepage bento: brand, product, data and social proof in one scroll.",
+      "captionI18n": "content.caption.2"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/forkeen-scroll.webp",
+      "w": 1440,
+      "h": 5398,
+      "alt": "Forkeen agency homepage",
+      "caption": "Hiring on LinkedIn: junior role, international clients, and a mentorship-first studio pitch.",
+      "captionI18n": "content.decision.media.0.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/hiring-linkedin-junior-designer.jpg",
+      "w": 772,
+      "h": 670,
+      "alt": "LinkedIn post hiring a junior product designer at Forkeen",
+      "caption": "Hiring on LinkedIn: junior role, international clients, and a mentorship-first studio pitch.",
+      "captionI18n": "content.decision.media.0.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/slack-fundpaw-mentoring.png",
+      "w": 516,
+      "h": 602,
+      "alt": "Slack thread with Figma feedback on the FundPaw donation flow",
+      "caption": "#fundpaw on Slack: async Figma reviews while an early-career designer shipped the FundPaw flow.",
+      "captionI18n": "content.decision.media.0b.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/modular-proposal-phases-a.png",
+      "w": 803,
+      "h": 931,
+      "alt": "Modular proposal Phase 1 discovery and research with scope, timeline, and investment",
+      "caption": "Modular proposal phases: discovery and research scoped with deliverables, timeline, and investment per package.",
+      "captionI18n": "content.decision.media.2.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/modular-proposal-task-modules.png",
+      "w": 583,
+      "h": 860,
+      "alt": "Modular proposal task board with setup, foundations, and design system modules",
+      "caption": "Design system foundation and app shell UI as stackable modules: clients see scope and total before they sign.",
+      "captionI18n": "content.decision.media.2b.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/github-repos.png",
+      "w": 648,
+      "h": 1024,
+      "alt": "GitHub repositories list for Forkeen client projects",
+      "caption": "forkeen-agency on GitHub: private client repos in one org, with activity and language visible in one scroll.",
+      "captionI18n": "content.delivery.media.github.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/vercel-projects.png",
+      "w": 749,
+      "h": 1024,
+      "alt": "Vercel dashboard of Forkeen-linked production and preview deployments",
+      "caption": "Vercel projects on the same repos: preview URLs for design reviews and production deploys without a separate ops stack.",
+      "captionI18n": "content.delivery.media.vercel.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/services-diagram.svg",
+      "w": 1200,
+      "h": 800,
+      "alt": "Forkeen services at the intersection of data and design",
+      "caption": "Capabilities diagram: product innovation and brand storytelling on one page.",
+      "captionI18n": "content.caption.3"
+    },
+    {
+      "type": "video",
+      "src": "/assets/forkeen/vrib-product.mp4",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Screen recording of the VRIB vacation rental product",
+      "poster": "/assets/forkeen/vrib-search-map-poster.jpg",
+      "caption": "Shipped VRIB product walkthrough from forkeen.com.",
+      "captionI18n": "content.vrib.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/combinegr-scroll.webp",
+      "w": 1440,
+      "h": 8138,
+      "alt": "Combine hiring website homepage",
+      "caption": "Homepage capture you can scroll in the frame. Open combinegr.com for the live site and CMS.",
+      "captionI18n": "content.combine.embed.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-logo.jpg",
+      "w": 1484,
+      "h": 1484,
+      "alt": "Zigloo logo on an app icon grid",
+      "caption": "Brand, challenge UI, product mockups, and family story in one board.",
+      "captionI18n": "content.zigloo.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-tabs.jpg",
+      "w": 1484,
+      "h": 320,
+      "alt": "Allowance, savings, and spending segment control",
+      "caption": "Brand, challenge UI, product mockups, and family story in one board.",
+      "captionI18n": "content.zigloo.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-product.jpg",
+      "w": 1484,
+      "h": 1489,
+      "alt": "Zigloo branded kids backpack on a chair",
+      "caption": "Brand, challenge UI, product mockups, and family story in one board.",
+      "captionI18n": "content.zigloo.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-app.jpg",
+      "w": 1484,
+      "h": 1487,
+      "alt": "Zigloo app challenge screen for a swimming pool savings goal",
+      "caption": "Brand, challenge UI, product mockups, and family story in one board.",
+      "captionI18n": "content.zigloo.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-wordmark.jpg",
+      "w": 1484,
+      "h": 808,
+      "alt": "Zigloo wordmark on brand blue",
+      "caption": "Track tab: spending and categories in the home flow.",
+      "captionI18n": "content.oper.video.trackCaption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-mark.jpg",
+      "w": 1484,
+      "h": 983,
+      "alt": "Zigloo logo mark in neutral and brand color",
+      "caption": "Track tab: spending and categories in the home flow.",
+      "captionI18n": "content.oper.video.trackCaption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-money.jpg",
+      "w": 1484,
+      "h": 768,
+      "alt": "Money bag and coins illustration",
+      "caption": "Track tab: spending and categories in the home flow.",
+      "captionI18n": "content.oper.video.trackCaption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-family.jpg",
+      "w": 1484,
+      "h": 1972,
+      "alt": "Child wearing Zigloo shirt with tagline: build money skills one block at a time",
+      "caption": "Track tab: spending and categories in the home flow.",
+      "captionI18n": "content.oper.video.trackCaption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-zigloo-equation.jpg",
+      "w": 1484,
+      "h": 530,
+      "alt": "Zigloo name construction: Z plus dome plus igloo blocks",
+      "caption": "Track tab: spending and categories in the home flow.",
+      "captionI18n": "content.oper.video.trackCaption"
+    },
+    {
+      "type": "video",
+      "src": "/assets/forkeen/oper-home-track.mp4",
+      "w": 390,
+      "h": 844,
+      "alt": "Oper app: Track tab interaction",
+      "caption": "Track tab: spending and categories in the home flow.",
+      "captionI18n": "content.oper.video.trackCaption",
+      "poster": "/assets/forkeen/oper-home-track-poster.jpg"
+    },
+    {
+      "type": "video",
+      "src": "/assets/forkeen/oper-home-assign.mp4",
+      "w": 390,
+      "h": 844,
+      "alt": "Oper app: Assign tab interaction",
+      "caption": "Assign tab: allocate money across goals and envelopes.",
+      "captionI18n": "content.oper.video.assignCaption",
+      "poster": "/assets/forkeen/oper-home-assign-poster.jpg"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-3d-premium.png",
+      "w": 870,
+      "h": 873,
+      "alt": "Premium finance 3D city illustration",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-empires.jpg",
+      "w": 870,
+      "h": 183,
+      "alt": "We build empires brand line on yellow",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-icon-grid.png",
+      "w": 870,
+      "h": 870,
+      "alt": "AJ Currency logo on app icon construction grid",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-wordmark.jpg",
+      "w": 871,
+      "h": 474,
+      "alt": "Adrian Mudronja AJ Currency wordmark",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-calligraphy.jpg",
+      "w": 871,
+      "h": 576,
+      "alt": "AJ Currency circular calligraphy mark",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-mobile.png",
+      "w": 871,
+      "h": 872,
+      "alt": "AJ Currency mobile savings progress UI",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-monogram.jpg",
+      "w": 871,
+      "h": 451,
+      "alt": "AJ Currency yellow calligraphy monogram",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-founder.png",
+      "w": 770,
+      "h": 1024,
+      "alt": "Adrian Mudronja founder photo with tagline own the dream",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    },
+    {
+      "type": "image",
+      "src": "/assets/forkeen/bento/tile-aj-fundex.jpg",
+      "w": 871,
+      "h": 311,
+      "alt": "Fundex partner wordmark",
+      "caption": "Brand, mobile UI, Fundex partner lockup, and founder story in one board.",
+      "captionI18n": "content.aj.bento.caption"
+    }
+  ]
+}

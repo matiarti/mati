@@ -284,6 +284,88 @@ const observer = new IntersectionObserver((entries) => {
 
 revealEls.forEach((el) => observer.observe(el));
 
+document.querySelectorAll('video').forEach((video) => {
+  video.muted = true;
+  video.defaultMuted = true;
+  if (!video.hasAttribute('muted')) video.setAttribute('muted', '');
+});
+
+const primaryVideoSource = (video) => {
+  const source =
+    video.querySelector('source[type^="video/"]') ||
+    video.querySelector('source[src*=".mp4"], source[src*=".webm"], source[src*=".mov"]') ||
+    video.querySelector('source');
+  return source?.getAttribute('src') ?? video.getAttribute('src') ?? '';
+};
+
+const posterCandidatesFromVideo = (videoSrc) => {
+  const base = videoSrc.replace(/\.(mp4|mov|webm)(\?.*)?$/i, '');
+  return [`${base}-poster.webp`, `${base}-poster.jpg`];
+};
+
+const pickExistingPoster = (candidates, done) => {
+  if (!candidates.length) {
+    done(null);
+    return;
+  }
+  const [url, ...rest] = candidates;
+  const probe = new Image();
+  probe.onload = () => done(url);
+  probe.onerror = () => pickExistingPoster(rest, done);
+  probe.src = url;
+};
+
+const replaceVideoWithPosterImg = (video, posterUrl) => {
+  if (video.dataset.videoFallback === '1') return;
+  video.dataset.videoFallback = '1';
+
+  const img = document.createElement('img');
+  img.src = posterUrl;
+  img.className = video.className;
+  if (video.width) img.width = video.width;
+  if (video.height) img.height = video.height;
+  img.loading = 'lazy';
+  img.decoding = 'async';
+
+  const aria = video.getAttribute('aria-label');
+  if (aria) {
+    img.setAttribute('aria-label', aria);
+    img.alt = aria;
+  }
+  const labelledBy = video.getAttribute('aria-labelledby');
+  if (labelledBy) img.setAttribute('aria-labelledby', labelledBy);
+
+  video.replaceWith(img);
+  window.portfolioLightbox?.bind(img);
+};
+
+document.querySelectorAll('video:not([data-video-poster="off"])').forEach((video) => {
+  const customPoster = video.getAttribute('data-video-poster');
+  const declaredPoster = video.getAttribute('poster');
+  const videoSrc = primaryVideoSource(video);
+
+  const autoCandidates = videoSrc ? posterCandidatesFromVideo(videoSrc) : [];
+  const candidates = [
+    ...(customPoster ? [customPoster] : []),
+    ...(declaredPoster ? [declaredPoster] : []),
+    ...autoCandidates.filter((url) => url !== declaredPoster && url !== customPoster),
+  ];
+
+  if (!declaredPoster && !customPoster && autoCandidates[0]) {
+    video.poster = autoCandidates[0];
+  }
+
+  if (!candidates.length) return;
+
+  const swapToPoster = () => {
+    pickExistingPoster(candidates, (url) => {
+      if (url) replaceVideoWithPosterImg(video, url);
+    });
+  };
+
+  video.addEventListener('error', swapToPoster, { once: true });
+});
+
 const nftCardVideos = document.querySelectorAll('.nft-card-video');
 const editorialLottie = document.querySelector('#work-editorial dotlottie-player');
 const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -336,4 +418,14 @@ if (nftCardVideos.length || editorialLottie) {
     }
   }
 }
+
+(function loadLightbox() {
+  const current = document.currentScript;
+  if (!current?.src) return;
+  const base = current.src.replace(/\/[^/]*$/, '/');
+  const el = document.createElement('script');
+  el.src = `${base}lightbox.js?v=20261219c`;
+  el.defer = true;
+  document.head.appendChild(el);
+})();
 

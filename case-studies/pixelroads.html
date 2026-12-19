@@ -317,9 +317,9 @@
         <div class="improvement-map__viewport" data-improvement-map-viewport>
           <div class="improvement-map__stage" data-improvement-map-stage>
             <img
-              src="../assets/pixelroads/improvement-map.webp"
-              width="5784"
-              height="5784"
+              src="../assets/pixelroads/improvement-map.svg"
+              width="4214"
+              height="9483"
               alt="PixelRoads proposed journeys map with improvements M1 through M12 placed on each flow"
               data-improvement-map-image
               decoding="async"
@@ -329,7 +329,7 @@
           </div>
         </div>
       </div>
-      <p class="cs-caption" data-i18n="content.caption.proposed" data-i18n-html>The client-facing journey map from the audit deck: each improvement and measurement event sits on the flow where it happens. <a href="../assets/pixelroads/improvement-map.pdf" target="_blank" rel="noopener noreferrer">Download the PDF</a>.</p>
+      <p class="cs-caption" data-i18n="content.caption.proposed" data-i18n-html>The client-facing journey map from the audit deck: each improvement and measurement event sits on the flow where it happens. <a href="../assets/pixelroads/improvement-map.svg" target="_blank" rel="noopener noreferrer">Download the SVG</a>.</p>
     </section>
   </div>
 
@@ -379,7 +379,7 @@
       <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.shadcn.problem">The new system had to exist in days and match what developers could build.</dd></div>
       <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.shadcn.options">Design a system from scratch · Build on a proven open-source base</dd></div>
       <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.shadcn.call">I built PixelRoads' own design system on top of shadcn, so every component already had a code counterpart, and themed it entirely through tokens.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.shadcn.tradeoff">Less visual uniqueness at the component level, in exchange for speed and design–dev parity.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.shadcn.tradeoff">Less visual uniqueness at the component level, in exchange for speed and design–dev parity. The PM and tech lead signed off before we refactored on shadcn.</dd></div>
     </dl>
   </article>
 
@@ -454,7 +454,7 @@
       <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.home.problem">The home had a lot of views and no key events: advertisers had to dig to find what needed attention, like low balances, broken pixels or unpaid invoices.</dd></div>
       <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.home.options">A static overview · A home that surfaces problems first</dd></div>
       <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.home.call">Balances and active campaigns at the top, then cards for anything blocking delivery, each with a single action.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.home.tradeoff">Alerts need careful rules, or the home turns into noise.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.home.tradeoff">Alerts need careful rules, or the home turns into noise. PM feedback set the thresholds we designed against.</dd></div>
     </dl>
   </article>
 
@@ -525,7 +525,7 @@
       <div><dt data-i18n="meta.labels.problem">Problem</dt><dd data-i18n="content.decision.create.problem">The most important flow was one long accordion with two primary actions, and budget or pixel problems sent people to other areas mid-creation.</dd></div>
       <div><dt data-i18n="meta.labels.options">Options</dt><dd data-i18n="content.decision.create.options">Polish the accordion · Break it into steps with a clear end</dd></div>
       <div><dt data-i18n="meta.labels.call">Call</dt><dd data-i18n="content.decision.create.call">A stepped flow with one primary action per step, budget and pixel handled inline, a summary before confirming, and a completion event at each step so drop-off can finally be measured.</dd></div>
-      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.create.tradeoff">More screens to maintain, in exchange for a flow people can finish and the team can measure.</dd></div>
+      <div><dt data-i18n="meta.labels.tradeoff">Tradeoff</dt><dd data-i18n="content.decision.create.tradeoff">More screens to maintain, in exchange for a flow people can finish and the team can measure. PM and engineering shaped the step count and what we cut.</dd></div>
     </dl>
   </article>
 
@@ -690,8 +690,9 @@
 <script src="../script.js?v=20261216-nav-controls"></script>
   <script type="module" src="case-study-logo-3d.js"></script>
     <script src="case-study-toc.js"></script>
-  <script src="pixelroads-improvement-map.js"></script>
+  <script src="pixelroads-improvement-map.js?v=20261219"></script>
   <script src="case-study.js"></script>
+  <script type="module" src="case-study-gallery.js"></script>
   <script src="impact-metrics.js"></script>
 </body>
 </html>

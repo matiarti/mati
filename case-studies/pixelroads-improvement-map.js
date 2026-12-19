@@ -33,8 +33,8 @@
 })();
 
 function boot(root, viewport, stage, img, anchors) {
-  const minScale = 0.35;
-  const maxScale = 3.5;
+  const minScale = 0.06;
+  const maxScale = 8;
   let scale = 1;
   let tx = 0;
   let ty = 0;
@@ -49,11 +49,26 @@ function boot(root, viewport, stage, img, anchors) {
     stage.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
   };
 
+  const imagePixelSize = () => {
+    const aw = Number(img.getAttribute('width'));
+    const ah = Number(img.getAttribute('height'));
+    if (aw > 0 && ah > 0) return { iw: aw, ih: ah };
+    const nw = img.naturalWidth;
+    const nh = img.naturalHeight;
+    if (nw > 0 && nh > 0) return { iw: nw, ih: nh };
+    return { iw: 1, ih: 1 };
+  };
+
+  const syncImageLayoutSize = () => {
+    const { iw, ih } = imagePixelSize();
+    img.style.width = `${iw}px`;
+    img.style.height = `${ih}px`;
+  };
+
   const getBaseFit = () => {
     const vw = viewport.clientWidth;
     const vh = viewport.clientHeight;
-    const iw = img.naturalWidth || 1;
-    const ih = img.naturalHeight || 1;
+    const { iw, ih } = imagePixelSize();
     const pad = 12;
     const fit = Math.min((vw - pad * 2) / iw, (vh - pad * 2) / ih);
     return { fit, iw, ih, vw, vh };
@@ -138,7 +153,8 @@ function boot(root, viewport, stage, img, anchors) {
   );
 
   root.querySelectorAll('[data-improvement-map-zoom]').forEach((btn) => {
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
       const rect = viewport.getBoundingClientRect();
       const dir = btn.getAttribute('data-improvement-map-zoom');
       zoomAt(rect.left + rect.width / 2, rect.top + rect.height / 2, dir === 'in' ? 1 : -1);
@@ -211,6 +227,7 @@ function boot(root, viewport, stage, img, anchors) {
   });
 
   const onReady = () => {
+    syncImageLayoutSize();
     fitToView();
     root.classList.add('is-ready');
   };

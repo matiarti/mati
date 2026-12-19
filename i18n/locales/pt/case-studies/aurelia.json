@@ -43,7 +43,7 @@
   "content.decision.problem": "Qual modelo mantém o foco em julgamento (orçamento, privacidade, aniversário) sem esconder o que a Aurelia já resolveu?",
   "content.decision.options": "Timeline quando a estadia longa importa dia a dia · Regras + feed quando exceções repetem · Fila ranqueada quando atenção é o recurso escasso",
   "content.decision.call": "Começar com fila ranqueada e um brief por exceção. Trazer log de automação e undo do modelo de regras para o concierge confiar no que fica oculto.",
-  "content.decision.tradeoff": "Menos contexto espacial por hóspede que um board de timeline, em troca de nomear a prioridade em segundos entre quarenta estadias.",
+  "content.decision.tradeoff": "Menos contexto espacial por hóspede que um board de timeline, em troca de nomear a prioridade em segundos entre quarenta estadias. O lead de operações do hotel e engenharia testaram a lista com passagens de turno reais.",
   "content.placeholder.decide.title": "Comparativo da decisão",
   "content.placeholder.decide.hint": "Incluir: slide de comparação (forças, fraquezas, trade-offs) do write-up de decisão.",
   "content.placeholder.decide.caption": "Comparação concisa: por que fila + brief vence neste cenário e o que inverteria a escolha.",
