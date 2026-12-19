@@ -177,16 +177,15 @@ a:hover {
 
 .ph-cover__name {
   margin: 0;
-  font-size: 14pt;
+  font-size: 13pt;
   font-weight: 600;
+  color: var(--muted);
 }
 
 .ph-cover__role {
   margin: 0;
   font-size: 10.5pt;
   color: var(--muted);
-  max-width: 100%;
-  white-space: nowrap;
 }
 
 .ph-cover__link {
@@ -212,6 +211,171 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+.ph-case-cover {
+  position: relative;
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  line-height: 0;
+  flex-shrink: 0;
+}
+
+.ph-case-cover--gotherapy,
+.ph-case-cover--pixelroads {
+  aspect-ratio: 16 / 10;
+}
+
+.ph-case-cover--gotherapy {
+  background: #ffffff;
+}
+
+.ph-case-cover--pixelroads {
+  background: #1c1a17;
+}
+
+.ph-case-cover--finbold {
+  aspect-ratio: 1024 / 446;
+  background: #eef1f4;
+}
+
+.ph-case-cover--forkeen,
+.ph-case-cover--certta {
+  aspect-ratio: 16 / 10;
+}
+
+.ph-case-cover--finbold img,
+.ph-case-cover--forkeen img,
+.ph-case-cover--certta img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.ph-case-cover--gotherapy .ph-case-cover__orb {
+  position: absolute;
+  left: 50%;
+  top: 99%;
+  width: 118%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.ph-case-cover--gotherapy .ph-case-cover__phone-stack {
+  position: absolute;
+  left: 50%;
+  top: 5%;
+  width: 38%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.ph-case-cover--gotherapy .ph-case-cover__phone-glass {
+  position: absolute;
+  inset: 1.1% 3.6% 1.2%;
+  border-radius: 9.5%;
+  background: rgba(255, 255, 255, 0.26);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 0 40px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(28px) saturate(1.4);
+  -webkit-backdrop-filter: blur(28px) saturate(1.4);
+  z-index: 0;
+}
+
+.ph-case-cover--gotherapy .ph-case-cover__phone {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ph-case-cover--pixelroads .ph-case-cover__glow {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  width: 41%;
+  height: auto;
+  transform: translateX(-50%);
+  inset: auto;
+  max-width: none;
+  pointer-events: none;
+}
+
+.ph-case-cover--pixelroads .ph-case-cover__phone {
+  position: absolute;
+  left: 50%;
+  top: 9.5%;
+  width: 40.5%;
+  height: 134%;
+  transform: translateX(-50%);
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: center top;
+  box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.1);
+}
+
+.ph-page--case-intro .ph-case {
+  gap: 0;
+}
+
+.ph-page--case-intro .ph-case-cover {
+  margin-bottom: 22px;
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+
+.ph-page--case-intro .ph-case__head {
+  margin-bottom: 14px;
+}
+
+.ph-page--case-intro .ph-case__tagline {
+  margin-top: 6px;
+}
+
+.ph-page--case-intro .ph-meta {
+  margin-bottom: 24px;
+}
+
+.ph-page--case-intro .ph-block h3 {
+  margin-bottom: 8px;
+}
+
+.ph-page--case-intro .ph-block + .ph-block {
+  margin-top: 20px;
+}
+
+.ph-page--case-intro .ph-metrics {
+  margin-top: 28px;
+}
+
+.ph-page--case-intro .ph-metrics-note {
+  margin-top: 12px;
+}
+
+.ph-page--case-intro .ph-case__cta {
+  margin-top: 18px;
+}
+
+.ph-page--case-intro .ph-case-cover--gotherapy,
+.ph-page--case-intro .ph-case-cover--pixelroads,
+.ph-page--case-intro .ph-case-cover--forkeen,
+.ph-page--case-intro .ph-case-cover--certta {
+  aspect-ratio: 16 / 10;
+}
+
+.ph-page--case-intro .ph-case-cover--finbold {
+  aspect-ratio: 1024 / 446;
 }
 
 .ph-case__head {
@@ -309,6 +473,13 @@ a:hover {
   font-weight: 600;
 }
 
+.ph-metrics-note {
+  margin: 0;
+  font-size: 7.5pt;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
 .ph-metrics {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -349,8 +520,127 @@ a:hover {
 }
 
 /* Visual pages */
-.ph-page--visual-dense {
+.ph-page--visual-dense,
+.ph-page--visual-fill {
   gap: 8px;
+}
+
+.ph-page--visual-fill {
+  display: flex;
+  flex-direction: column;
+}
+
+.ph-page--visual-fill .ph-grid:not(.ph-grid--support),
+.ph-page--visual-fill > .ph-figure {
+  flex: 1;
+  min-height: 0;
+}
+
+.ph-grid--support {
+  align-items: start;
+  gap: 12px;
+  width: 100%;
+}
+
+.ph-figure--support {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ph-figure--support img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 92mm;
+  object-fit: contain;
+  object-position: center top;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.ph-figure--support.ph-figure--portrait img {
+  max-height: 100mm;
+}
+
+.ph-figure--support figcaption {
+  margin-top: 6px;
+  font-size: 8.5pt;
+  color: var(--muted);
+}
+
+.ph-grid--dense {
+  gap: 8px;
+}
+
+.ph-grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.ph-grid--phones {
+  align-items: stretch;
+}
+
+.ph-grid--states {
+  gap: 6px;
+}
+
+.ph-figure--xl img {
+  max-height: 72mm;
+}
+
+.ph-figure--l img {
+  max-height: 58mm;
+}
+
+.ph-page--visual-fill .ph-figure--xl img {
+  max-height: 78mm;
+}
+
+.ph-page--visual-fill .ph-figure--l img {
+  max-height: 62mm;
+}
+
+.ph-figure--state img {
+  max-height: 42mm;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.ph-figure--state figcaption {
+  font-size: 7pt;
+  text-align: center;
+}
+
+.ph-bento--full {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.ph-bento--full .ph-bento__grid {
+  flex: 1;
+  gap: 6px;
+}
+
+.ph-bento--full .ph-bento__col {
+  gap: 6px;
+}
+
+.ph-bento--studio {
+  max-height: none;
+  overflow: visible;
+}
+
+.ph-bento--studio .ph-bento__grid {
+  transform: none;
+}
+
+.ph-grid--zigloo-apps {
+  margin-top: 4px;
 }
 
 .ph-visual-title {
@@ -573,18 +863,9 @@ a:hover {
     page-break-after: auto;
   }
 
-  a[href^="http"]::after {
-    content: " (" attr(href) ")";
-    font-size: 7pt;
-    font-weight: 400;
-    color: var(--muted);
-    word-break: break-all;
-  }
-
-  .ph-cover__link::after,
-  .ph-page__foot a::after,
-  .ph-case__cta a::after {
-    content: none;
+  /* Links already show readable labels; skip print “(url)” suffixes in this deck. */
+  .ph-doc a::after {
+    content: none !important;
   }
 }
 
