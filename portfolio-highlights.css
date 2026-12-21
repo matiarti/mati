@@ -225,7 +225,7 @@ a:hover {
 
 .ph-case-cover--gotherapy,
 .ph-case-cover--pixelroads {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
 }
 
 .ph-case-cover--gotherapy {
@@ -237,13 +237,13 @@ a:hover {
 }
 
 .ph-case-cover--finbold {
-  aspect-ratio: 1024 / 446;
+  aspect-ratio: 16 / 9;
   background: #eef1f4;
 }
 
 .ph-case-cover--forkeen,
 .ph-case-cover--certta {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
 }
 
 .ph-case-cover--finbold img,
@@ -253,7 +253,7 @@ a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center center;
+  object-position: center top;
 }
 
 .ph-case-cover--gotherapy .ph-case-cover__orb {
@@ -277,6 +277,10 @@ a:hover {
   z-index: 1;
 }
 
+.ph-case-cover__print-raster {
+  display: none;
+}
+
 .ph-case-cover--gotherapy .ph-case-cover__phone-glass {
   position: absolute;
   inset: 1.1% 3.6% 1.2%;
@@ -289,6 +293,18 @@ a:hover {
   backdrop-filter: blur(28px) saturate(1.4);
   -webkit-backdrop-filter: blur(28px) saturate(1.4);
   z-index: 0;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .ph-case-cover--gotherapy .ph-case-cover__phone-glass {
+    background:
+      linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.52) 0%,
+        rgba(196, 228, 214, 0.42) 45%,
+        rgba(140, 190, 168, 0.34) 100%
+      );
+  }
 }
 
 .ph-case-cover--gotherapy .ph-case-cover__phone {
@@ -367,15 +383,8 @@ a:hover {
   margin-top: 18px;
 }
 
-.ph-page--case-intro .ph-case-cover--gotherapy,
-.ph-page--case-intro .ph-case-cover--pixelroads,
-.ph-page--case-intro .ph-case-cover--forkeen,
-.ph-page--case-intro .ph-case-cover--certta {
-  aspect-ratio: 16 / 10;
-}
-
-.ph-page--case-intro .ph-case-cover--finbold {
-  aspect-ratio: 1024 / 446;
+.ph-page--case-intro .ph-case-cover {
+  aspect-ratio: 16 / 9;
 }
 
 .ph-case__head {
@@ -538,8 +547,14 @@ a:hover {
 
 .ph-grid--support {
   align-items: start;
+  align-content: start;
   gap: 12px;
   width: 100%;
+}
+
+.ph-grid--support-stack {
+  grid-template-columns: 1fr;
+  gap: 10px;
 }
 
 .ph-figure--support {
@@ -547,22 +562,28 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  width: 100%;
+  align-self: start;
 }
 
 .ph-figure--support img {
   display: block;
   width: 100%;
   height: auto;
+  max-width: 100%;
   max-height: 92mm;
   object-fit: contain;
   object-position: center top;
   border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--surface);
+  vertical-align: top;
 }
 
 .ph-figure--support.ph-figure--portrait img {
   max-height: 100mm;
+  object-fit: contain;
+  object-position: top center;
 }
 
 .ph-figure--support figcaption {
@@ -790,10 +811,34 @@ a:hover {
   line-height: 1.35;
 }
 
-.ph-figure--portrait img {
+.ph-figure--portrait:not(.ph-figure--support) img {
   max-height: 115mm;
   object-fit: cover;
   object-position: top center;
+}
+
+/* Support visuals: hug contents (no stretched grey letterboxing on cards) */
+.ph-page--visual-fill .ph-grid--support {
+  flex: 1;
+  min-height: 0;
+  align-items: start;
+  align-content: start;
+}
+
+.ph-page--visual-fill .ph-figure--support {
+  flex: none;
+}
+
+.ph-page--visual-fill .ph-figure--support.ph-figure--portrait img {
+  width: 100%;
+  height: auto;
+  max-height: calc(297mm - 2 * var(--ph-gutter) - 22mm);
+  object-fit: contain;
+  object-position: top center;
+}
+
+.ph-page--visual-fill .ph-grid--support-stack .ph-figure--support img {
+  max-height: calc((297mm - 2 * var(--ph-gutter) - 30mm) / 2);
 }
 
 /* Contact */
@@ -861,6 +906,67 @@ a:hover {
 
   .ph-page:last-child {
     page-break-after: auto;
+  }
+
+  .ph-page {
+    break-inside: avoid;
+  }
+
+  /* Keep each case intro on one sheet (avoids a stray continuation page with only the footer). */
+  /*
+   * Chrome print/PDF does not composite backdrop-filter. Swap layered cover for a
+   * pre-rendered still (see portfolio-highlights-cover.webp).
+   */
+  .ph-case-cover--gotherapy .ph-case-cover__print-raster {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    border-radius: inherit;
+  }
+
+  .ph-case-cover--gotherapy .ph-case-cover__orb,
+  .ph-case-cover--gotherapy .ph-case-cover__phone-stack {
+    display: none !important;
+  }
+
+  .ph-page--case-intro .ph-case-cover {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 10px;
+  }
+
+  .ph-page--case-intro .ph-meta {
+    margin-bottom: 14px;
+  }
+
+  .ph-page--case-intro .ph-block + .ph-block {
+    margin-top: 14px;
+  }
+
+  .ph-page--case-intro .ph-metrics {
+    margin-top: 16px;
+  }
+
+  .ph-page--case-intro .ph-metrics-note {
+    margin-top: 8px;
+  }
+
+  .ph-page--case-intro .ph-case__cta {
+    margin-top: 12px;
+  }
+
+  .ph-page--visual-fill .ph-grid--support-stack .ph-figure--support img {
+    max-height: calc((297mm - 2 * var(--ph-gutter) - 30mm) / 2);
+  }
+
+  .ph-page--visual-fill {
+    min-height: 297mm;
   }
 
   /* Links already show readable labels; skip print “(url)” suffixes in this deck. */
